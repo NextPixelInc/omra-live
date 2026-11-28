@@ -31,7 +31,7 @@ jobs:
       - name: Relevés
         if: steps.cle.outputs.ok
         run: |
-          sudo apt-get install -y -qq ffmpeg >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           npm install -g --silent @anthropic-ai/claude-code
           git config user.name "releve" && git config user.email "releve@users.noreply.github.com"
           fin=$(( $(date +%s) + 330 * 60 ))
@@ -43,8 +43,9 @@ jobs:
             # jusqu'à la dizaine de minutes suivante
             sleep $(( 600 - $(date +%s) % 600 ))
           done
+      # relance seulement après une boucle complète : un échec immédiat ne doit pas relancer en rafale (l'horaire planifié reprend la main)
       - name: Relance
-        if: always() && steps.cle.outputs.ok
+        if: success() && steps.cle.outputs.ok
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run releve.yml --ref main -R "$GITHUB_REPOSITORY"
