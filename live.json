@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-11-29",
-  "min": 270,
-  "level": 0.88,
-  "from": "04:30",
-  "to": "04:30",
-  "frames": 6,
+  "min": 280,
+  "level": 0.86,
+  "from": "04:40",
+  "to": "04:40",
+  "frames": 4,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.9,
-   "outer": 0.85
+   "inner": 0.82,
+   "middle": 0.88,
+   "outer": 0.86
   },
-  "note": "Mataf plein à craquer sur les six images, sans dalle visible, avec une foule compacte jusqu'aux bords et dans les galeries.",
+  "note": "Mataf plein jusqu'aux bords, dalles presque invisibles, foule compacte qui tourne autour de la Ka‘bah.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -85,6 +85,10 @@
    {
     "min": 270,
     "level": 0.88
+   },
+   {
+    "min": 280,
+    "level": 0.86
    }
   ]
  },
