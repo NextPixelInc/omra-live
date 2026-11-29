@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-11-29",
-  "min": 360,
-  "level": 0.75,
-  "from": "06:00",
-  "to": "06:00",
+  "min": 370,
+  "level": 0.8,
+  "from": "06:10",
+  "to": "06:10",
   "frames": 6,
   "rings": {
-   "inner": 0.72,
-   "middle": 0.76,
-   "outer": 0.74
+   "inner": 0.9,
+   "middle": 0.82,
+   "outer": 0.65
   },
-  "note": "Mataf dense et continu, vu d'en haut puis de plain-pied, avec une foule en mouvement jusqu'aux bords et quelques dalles visibles par endroits.",
+  "note": "Mataf très dense, foule compacte jusqu'aux galeries, un peu plus clairsemée sur le bord droit au premier plan.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -121,6 +121,10 @@
    {
     "min": 360,
     "level": 0.75
+   },
+   {
+    "min": 370,
+    "level": 0.8
    }
   ]
  },
