@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1380,
-  "level": 0.5,
-  "from": "23:00",
-  "to": "23:00",
+  "min": 1390,
+  "level": 0.35,
+  "from": "23:10",
+  "to": "23:10",
   "frames": 6,
   "rings": {
-   "middle": 0.58,
-   "outer": 0.4
+   "middle": 0.6,
+   "outer": 0.15
   },
-  "note": "Plan large sur l'esplanade : seul un coin du Mataf est visible en bas à droite, avec une foule assez compacte mais des dalles dégagées au premier plan, et peu d",
+  "note": "Esplanade extérieure presque vide, quelques passants isolés, avec une foule plus dense groupée à droite sous les ombrelles ; la Ka‘bah n'est pas visible.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -164,6 +164,10 @@
    {
     "min": 1380,
     "level": 0.5
+   },
+   {
+    "min": 1390,
+    "level": 0.35
    }
   ]
  },
