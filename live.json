@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1065,
-  "level": 0.88,
-  "from": "17:44",
-  "to": "17:45",
-  "frames": 5,
+  "min": 1070,
+  "level": 0.82,
+  "from": "17:50",
+  "to": "17:50",
+  "frames": 6,
   "rings": {
    "inner": 0.92,
-   "middle": 0.88,
+   "middle": 0.85,
    "outer": 0.7
   },
-  "note": "Foule en ihram très compacte contre la Ka‘bah, sans dalles visibles ; seul le haut du cadre est un peu plus clairsemé, et les fidèles semblent debout, immobiles",
+  "note": "Mataf plein de fidèles en rangs de prière concentriques serrés autour de la Ka‘bah, avec l'esplanade au-delà des derniers rangs dégagée.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -41,6 +41,10 @@
    {
     "min": 1065,
     "level": 0.88
+   },
+   {
+    "min": 1070,
+    "level": 0.82
    }
   ]
  },
