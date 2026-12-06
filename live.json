@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1154,
-  "level": 0.62,
-  "from": "19:13",
-  "to": "19:14",
-  "frames": 3,
+  "min": 1160,
+  "level": 0.5,
+  "from": "19:20",
+  "to": "19:20",
+  "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.6,
-   "outer": 0.4
+   "inner": 0.5,
+   "middle": 0.4,
+   "outer": 0.35
   },
-  "note": "Foule compacte et blanche contre la Ka‘bah, plus clairsemée vers les bords où les dalles restent visibles ; les gros plans montrent des fidèles debout en prière",
+  "note": "Fidèles alignés en rangs de prière face à la Ka‘bah, dalles visibles entre les rangs et au premier plan, étages bien remplis.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -77,6 +77,10 @@
    {
     "min": 1154,
     "level": 0.62
+   },
+   {
+    "min": 1160,
+    "level": 0.5
    }
   ]
  },
