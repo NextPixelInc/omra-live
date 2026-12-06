@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 0,
-  "level": 0.1,
-  "from": "00:00",
-  "to": "00:00",
+  "min": 80,
+  "level": 0.6,
+  "from": "01:20",
+  "to": "01:20",
   "frames": 6,
   "rings": {
-   "outer": 0.1
+   "inner": 0.85,
+   "middle": 0.6,
+   "outer": 0.35
   },
-  "note": "Esplanade extérieure très clairsemée, quelques petits groupes qui marchent et dalles largement visibles ; la Ka‘bah et le centre du Mataf ne sont pas dans le ch",
+  "note": "Foule dense autour de la Ka‘bah, qui s'éclaircit nettement vers les bords où les dalles blanches sont bien visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -19,6 +21,10 @@
    {
     "min": 0,
     "level": 0.1
+   },
+   {
+    "min": 80,
+    "level": 0.6
    }
   ]
  },
