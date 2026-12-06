@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1331,
-  "level": 0.7,
-  "from": "22:10",
-  "to": "22:11",
+  "min": 1341,
+  "level": 0.72,
+  "from": "22:20",
+  "to": "22:21",
   "frames": 6,
   "rings": {
-   "inner": 0.65,
-   "middle": 0.74,
-   "outer": 0.65
+   "inner": 0.85,
+   "middle": 0.75,
+   "outer": 0.5
   },
-  "note": "Foule dense en vue plongeante, très compressée, avec des zones dégagées au centre et sur la gauche, et une masse plus serrée à droite.",
-  "prayer": false,
+  "note": "Foule dense et compacte autour de la Ka‘bah, avec des rangs bien visibles sur la dernière image, tandis que le bord droit de l'esplanade reste dégagé. Les image",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -145,6 +145,10 @@
    {
     "min": 1331,
     "level": 0.7
+   },
+   {
+    "min": 1341,
+    "level": 0.72
    }
   ]
  },
