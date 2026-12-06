@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1280,
-  "level": 0.5,
-  "from": "21:20",
-  "to": "21:20",
+  "min": 1290,
+  "level": 0.62,
+  "from": "21:30",
+  "to": "21:30",
   "frames": 6,
   "rings": {
-   "middle": 0.65,
+   "inner": 0.8,
+   "middle": 0.62,
    "outer": 0.3
   },
-  "note": "Foule dense à droite vers la Ka‘bah, mais le centre et la gauche du Mataf sont clairsemés avec des dalles bien visibles ; les fidèles circulent.",
+  "note": "Foule dense près de la Ka‘bah qui tourne, s'éclaircissant vers les bords où les dalles blanches restent bien visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -124,6 +125,10 @@
    {
     "min": 1280,
     "level": 0.5
+   },
+   {
+    "min": 1290,
+    "level": 0.62
    }
   ]
  },
