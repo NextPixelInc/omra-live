@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1181,
-  "level": 0.78,
-  "from": "19:40",
-  "to": "19:41",
-  "frames": 4,
+  "min": 1190,
+  "level": 0.5,
+  "from": "19:50",
+  "to": "19:50",
+  "frames": 6,
   "rings": {
-   "middle": 0.72,
-   "outer": 0.85
+   "middle": 0.58,
+   "outer": 0.4
   },
-  "note": "Foule très dense et continue au premier plan et sur les côtés, un peu plus aérée vers le fond près des portiques, fidèles en mouvement.",
+  "note": "Foule modérée en mouvement, plus dense vers le coin inférieur droit, avec des dalles bien visibles et des bords plus clairsemés où certains fidèles sont assis.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -88,6 +88,10 @@
    {
     "min": 1181,
     "level": 0.78
+   },
+   {
+    "min": 1190,
+    "level": 0.5
    }
   ]
  },
