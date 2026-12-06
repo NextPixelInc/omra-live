@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1190,
-  "level": 0.5,
-  "from": "19:50",
-  "to": "19:50",
+  "min": 1201,
+  "level": 0.35,
+  "from": "20:00",
+  "to": "20:01",
   "frames": 6,
   "rings": {
-   "middle": 0.58,
-   "outer": 0.4
+   "outer": 0.35
   },
-  "note": "Foule modérée en mouvement, plus dense vers le coin inférieur droit, avec des dalles bien visibles et des bords plus clairsemés où certains fidèles sont assis.",
+  "note": "Vue en hauteur sur le pourtour du Mataf : fidèles en mouvement et groupes assis le long de la balustrade, dalles bien visibles, foule plutôt clairsemée.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -92,6 +91,10 @@
    {
     "min": 1190,
     "level": 0.5
+   },
+   {
+    "min": 1201,
+    "level": 0.35
    }
   ]
  },
