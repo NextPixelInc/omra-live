@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1350,
-  "level": 0.75,
-  "from": "22:30",
-  "to": "22:30",
+  "min": 1365,
+  "level": 0.3,
+  "from": "22:44",
+  "to": "22:45",
   "frames": 6,
   "rings": {
-   "inner": 0.82,
-   "middle": 0.75,
-   "outer": 0.62
+   "outer": 0.35
   },
-  "note": "Mataf dense avec une foule compacte vers le fond, des premiers plans et des bords plus aérés où l'on distingue des dalles, et une foule en mouvement.",
+  "note": "Seul un coin du bord du Mataf est visible, dalles blanches largement dégagées avec quelques pèlerins dispersés ; Ka‘bah hors champ.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -153,6 +151,10 @@
    {
     "min": 1350,
     "level": 0.75
+   },
+   {
+    "min": 1365,
+    "level": 0.3
    }
   ]
  },
