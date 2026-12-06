@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1370,
-  "level": 0.62,
-  "from": "22:50",
-  "to": "22:50",
+  "min": 1380,
+  "level": 0.5,
+  "from": "23:00",
+  "to": "23:00",
   "frames": 6,
   "rings": {
-   "middle": 0.7,
-   "outer": 0.5
+   "middle": 0.58,
+   "outer": 0.4
   },
-  "note": "Vue en plongée sur le bord du Mataf : foule assez dense en bas de l'image, avec des zones de dalles dégagées vers l'extérieur, et des fidèles qui marchent sur l",
+  "note": "Plan large sur l'esplanade : seul un coin du Mataf est visible en bas à droite, avec une foule assez compacte mais des dalles dégagées au premier plan, et peu d",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -160,6 +160,10 @@
    {
     "min": 1370,
     "level": 0.62
+   },
+   {
+    "min": 1380,
+    "level": 0.5
    }
   ]
  },
