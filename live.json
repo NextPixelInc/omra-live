@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1051,
-  "level": 0.45,
-  "from": "17:30",
-  "to": "17:31",
-  "frames": 6,
+  "min": 1065,
+  "level": 0.88,
+  "from": "17:44",
+  "to": "17:45",
+  "frames": 5,
   "rings": {
-   "middle": 0.4,
-   "outer": 0.55
+   "inner": 0.92,
+   "middle": 0.88,
+   "outer": 0.7
   },
-  "note": "Vue en hauteur sur le bord du Mataf : dalles bien visibles au centre, fidèles assis en rangs serrés au fond et passants plus épars devant la balustrade.",
-  "prayer": false,
+  "note": "Foule en ihram très compacte contre la Ka‘bah, sans dalles visibles ; seul le haut du cadre est un peu plus clairsemé, et les fidèles semblent debout, immobiles",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -36,6 +37,10 @@
    {
     "min": 1051,
     "level": 0.45
+   },
+   {
+    "min": 1065,
+    "level": 0.88
    }
   ]
  },
