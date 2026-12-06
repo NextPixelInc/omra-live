@@ -1,176 +1,24 @@
 {
  "now": {
-  "date": "2026-12-06",
-  "min": 1435,
-  "level": 0.7,
-  "from": "23:54",
-  "to": "23:55",
-  "frames": 2,
+  "date": "2026-12-07",
+  "min": 0,
+  "level": 0.1,
+  "from": "00:00",
+  "to": "00:00",
+  "frames": 6,
   "rings": {
-   "outer": 0.72
+   "outer": 0.1
   },
-  "note": "Plan large de nuit : seul le bord éloigné du Mataf apparaît en bas de l'image, avec une foule dense et sans dalles dégagées.",
+  "note": "Esplanade extérieure très clairsemée, quelques petits groupes qui marchent et dalles largement visibles ; la Ka‘bah et le centre du Mataf ne sont pas dans le ch",
   "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "points": [
    {
-    "min": 1010,
-    "level": 0.8
-   },
-   {
-    "min": 1021,
-    "level": 0.74
-   },
-   {
-    "min": 1030,
-    "level": 0.5
-   },
-   {
-    "min": 1041,
-    "level": 0.7
-   },
-   {
-    "min": 1051,
-    "level": 0.45
-   },
-   {
-    "min": 1065,
-    "level": 0.88
-   },
-   {
-    "min": 1070,
-    "level": 0.82
-   },
-   {
-    "min": 1080,
-    "level": 0.74
-   },
-   {
-    "min": 1090,
-    "level": 0.84
-   },
-   {
-    "min": 1100,
-    "level": 0.85
-   },
-   {
-    "min": 1110,
-    "level": 0.78
-   },
-   {
-    "min": 1120,
-    "level": 0.65
-   },
-   {
-    "min": 1131,
-    "level": 0.82
-   },
-   {
-    "min": 1140,
-    "level": 0.82
-   },
-   {
-    "min": 1154,
-    "level": 0.62
-   },
-   {
-    "min": 1160,
-    "level": 0.5
-   },
-   {
-    "min": 1170,
-    "level": 0.93
-   },
-   {
-    "min": 1181,
-    "level": 0.78
-   },
-   {
-    "min": 1190,
-    "level": 0.5
-   },
-   {
-    "min": 1201,
-    "level": 0.35
-   },
-   {
-    "min": 1215,
-    "level": 0.25
-   },
-   {
-    "min": 1221,
-    "level": 0.66
-   },
-   {
-    "min": 1230,
-    "level": 0.22
-   },
-   {
-    "min": 1252,
-    "level": 0.45
-   },
-   {
-    "min": 1261,
-    "level": 0.72
-   },
-   {
-    "min": 1271,
-    "level": 0.78
-   },
-   {
-    "min": 1280,
-    "level": 0.5
-   },
-   {
-    "min": 1290,
-    "level": 0.62
-   },
-   {
-    "min": 1300,
-    "level": 0.7
-   },
-   {
-    "min": 1315,
-    "level": 0.88
-   },
-   {
-    "min": 1320,
-    "level": 0.82
-   },
-   {
-    "min": 1331,
-    "level": 0.7
-   },
-   {
-    "min": 1341,
-    "level": 0.72
-   },
-   {
-    "min": 1350,
-    "level": 0.75
-   },
-   {
-    "min": 1365,
-    "level": 0.3
-   },
-   {
-    "min": 1370,
-    "level": 0.62
-   },
-   {
-    "min": 1380,
-    "level": 0.5
-   },
-   {
-    "min": 1390,
-    "level": 0.35
-   },
-   {
-    "min": 1435,
-    "level": 0.7
+    "min": 0,
+    "level": 0.1
    }
   ]
  },
