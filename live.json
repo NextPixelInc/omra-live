@@ -1,157 +1,25 @@
 {
  "now": {
-  "date": "2026-11-29",
-  "min": 440,
+  "date": "2026-12-06",
+  "min": 1010,
   "level": 0.8,
-  "from": "07:20",
-  "to": "07:20",
-  "frames": 4,
+  "from": "16:50",
+  "to": "16:50",
+  "frames": 6,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.8,
-   "outer": 0.65
+   "inner": 0.85,
+   "middle": 0.82,
+   "outer": 0.75
   },
-  "note": "Mataf très dense autour de la Ka‘bah et jusqu'aux bords en plan large, avec des bords un peu plus clairsemés en plan rapproché ; la foule tourne.",
+  "note": "Mataf très dense, foule compacte autour de la Ka‘bah et jusqu'aux bords, avec seulement quelques dalles visibles en bas à gauche.",
   "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "points": [
    {
-    "min": 117,
-    "level": 0.7
-   },
-   {
-    "min": 120,
-    "level": 0.72
-   },
-   {
-    "min": 130,
-    "level": 0.7
-   },
-   {
-    "min": 140,
-    "level": 0.72
-   },
-   {
-    "min": 150,
-    "level": 0.68
-   },
-   {
-    "min": 160,
-    "level": 0.78
-   },
-   {
-    "min": 170,
-    "level": 0.8
-   },
-   {
-    "min": 180,
-    "level": 0.8
-   },
-   {
-    "min": 190,
-    "level": 0.68
-   },
-   {
-    "min": 200,
-    "level": 0.72
-   },
-   {
-    "min": 210,
-    "level": 0.62
-   },
-   {
-    "min": 220,
-    "level": 0.72
-   },
-   {
-    "min": 230,
-    "level": 0.86
-   },
-   {
-    "min": 240,
-    "level": 0.8
-   },
-   {
-    "min": 250,
-    "level": 0.8
-   },
-   {
-    "min": 260,
-    "level": 0.85
-   },
-   {
-    "min": 270,
-    "level": 0.88
-   },
-   {
-    "min": 280,
-    "level": 0.86
-   },
-   {
-    "min": 290,
-    "level": 0.82
-   },
-   {
-    "min": 300,
-    "level": 0.92
-   },
-   {
-    "min": 310,
-    "level": 0.72
-   },
-   {
-    "min": 320,
-    "level": 0.72
-   },
-   {
-    "min": 330,
-    "level": 0.85
-   },
-   {
-    "min": 340,
-    "level": 0.82
-   },
-   {
-    "min": 350,
-    "level": 0.88
-   },
-   {
-    "min": 360,
-    "level": 0.75
-   },
-   {
-    "min": 370,
-    "level": 0.8
-   },
-   {
-    "min": 380,
-    "level": 0.8
-   },
-   {
-    "min": 390,
-    "level": 0.8
-   },
-   {
-    "min": 400,
-    "level": 0.72
-   },
-   {
-    "min": 410,
-    "level": 0.62
-   },
-   {
-    "min": 420,
-    "level": 0.72
-   },
-   {
-    "min": 430,
-    "level": 0.62
-   },
-   {
-    "min": 440,
+    "min": 1010,
     "level": 0.8
    }
   ]
