@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1320,
-  "level": 0.82,
-  "from": "22:00",
-  "to": "22:00",
+  "min": 1331,
+  "level": 0.7,
+  "from": "22:10",
+  "to": "22:11",
   "frames": 6,
   "rings": {
-   "middle": 0.83,
-   "outer": 0.8
+   "inner": 0.65,
+   "middle": 0.74,
+   "outer": 0.65
   },
-  "note": "Mataf plein jusqu'aux bords, foule compacte sans dalles visibles, images très compressées et les trois dernières identiques.",
+  "note": "Foule dense en vue plongeante, très compressée, avec des zones dégagées au centre et sur la gauche, et une masse plus serrée à droite.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -140,6 +141,10 @@
    {
     "min": 1320,
     "level": 0.82
+   },
+   {
+    "min": 1331,
+    "level": 0.7
    }
   ]
  },
