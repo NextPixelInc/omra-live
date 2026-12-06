@@ -1,15 +1,16 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1201,
-  "level": 0.35,
-  "from": "20:00",
-  "to": "20:01",
+  "min": 1215,
+  "level": 0.25,
+  "from": "20:14",
+  "to": "20:15",
   "frames": 6,
   "rings": {
-   "outer": 0.35
+   "middle": 0.3,
+   "outer": 0.22
   },
-  "note": "Vue en hauteur sur le pourtour du Mataf : fidèles en mouvement et groupes assis le long de la balustrade, dalles bien visibles, foule plutôt clairsemée.",
+  "note": "Esplanade clairsemée, dalles bien visibles, avec quelques groupes assis ou debout près des structures et des bords. La Ka‘bah n'est pas dans le champ.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -95,6 +96,10 @@
    {
     "min": 1201,
     "level": 0.35
+   },
+   {
+    "min": 1215,
+    "level": 0.25
    }
   ]
  },
