@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1390,
-  "level": 0.35,
-  "from": "23:10",
-  "to": "23:10",
-  "frames": 6,
+  "min": 1435,
+  "level": 0.7,
+  "from": "23:54",
+  "to": "23:55",
+  "frames": 2,
   "rings": {
-   "middle": 0.6,
-   "outer": 0.15
+   "outer": 0.72
   },
-  "note": "Esplanade extérieure presque vide, quelques passants isolés, avec une foule plus dense groupée à droite sous les ombrelles ; la Ka‘bah n'est pas visible.",
+  "note": "Plan large de nuit : seul le bord éloigné du Mataf apparaît en bas de l'image, avec une foule dense et sans dalles dégagées.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -168,6 +167,10 @@
    {
     "min": 1390,
     "level": 0.35
+   },
+   {
+    "min": 1435,
+    "level": 0.7
    }
   ]
  },
