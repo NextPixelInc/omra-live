@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1215,
-  "level": 0.25,
-  "from": "20:14",
-  "to": "20:15",
-  "frames": 6,
+  "min": 1221,
+  "level": 0.66,
+  "from": "20:20",
+  "to": "20:21",
+  "frames": 3,
   "rings": {
-   "middle": 0.3,
-   "outer": 0.22
+   "middle": 0.66
   },
-  "note": "Esplanade clairsemée, dalles bien visibles, avec quelques groupes assis ou debout près des structures et des bords. La Ka‘bah n'est pas dans le champ.",
+  "note": "Foule compacte de pèlerins en ihram qui avancent, quelques dalles visibles à gauche, plus dense dans les images suivantes.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -100,6 +99,10 @@
    {
     "min": 1215,
     "level": 0.25
+   },
+   {
+    "min": 1221,
+    "level": 0.66
    }
   ]
  },
