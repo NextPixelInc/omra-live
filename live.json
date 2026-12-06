@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1315,
-  "level": 0.88,
-  "from": "21:54",
-  "to": "21:55",
+  "min": 1320,
+  "level": 0.82,
+  "from": "22:00",
+  "to": "22:00",
   "frames": 6,
   "rings": {
-   "middle": 0.88,
-   "outer": 0.88
+   "middle": 0.83,
+   "outer": 0.8
   },
-  "note": "Vue plongeante sur une foule très compacte, sans dalle visible, jusqu'aux bords et vers les galeries ; la Ka‘bah n'apparaît pas.",
+  "note": "Mataf plein jusqu'aux bords, foule compacte sans dalles visibles, images très compressées et les trois dernières identiques.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -136,6 +136,10 @@
    {
     "min": 1315,
     "level": 0.88
+   },
+   {
+    "min": 1320,
+    "level": 0.82
    }
   ]
  },
