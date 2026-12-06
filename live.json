@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-06",
-  "min": 1252,
-  "level": 0.45,
-  "from": "20:50",
-  "to": "20:52",
-  "frames": 6,
+  "min": 1261,
+  "level": 0.72,
+  "from": "21:00",
+  "to": "21:01",
+  "frames": 4,
   "rings": {
-   "middle": 0.5,
-   "outer": 0.35
+   "inner": 0.8,
+   "middle": 0.75,
+   "outer": 0.6
   },
-  "note": "Vue plongeante sur l'esplanade : foule modérée en mouvement, plus dense au centre-gauche, dalles bien visibles à droite et sur les bords.",
+  "note": "Mataf dense à gauche et au centre, avec une zone dégagée à droite et des bords plus lâches ; la foule semble circuler.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -112,6 +113,10 @@
    {
     "min": 1252,
     "level": 0.45
+   },
+   {
+    "min": 1261,
+    "level": 0.72
    }
   ]
  },
