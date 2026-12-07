@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 950,
-  "level": 0.5,
-  "from": "15:50",
-  "to": "15:50",
-  "frames": 5,
+  "min": 960,
+  "level": 0.72,
+  "from": "16:00",
+  "to": "16:00",
+  "frames": 6,
   "rings": {
-   "middle": 0.6,
-   "outer": 0.4
+   "inner": 0.9,
+   "middle": 0.75,
+   "outer": 0.55
   },
-  "note": "Fidèles assis en blocs compacts en attendant la prière d'Asr, avec de larges dalles dégagées et quelques personnes qui marchent sur les bords.",
-  "prayer": true,
+  "note": "Mataf dense autour de la Ka‘bah, avec des bords et des zones à gauche plus clairsemés où les dalles se voient.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -212,6 +213,10 @@
    {
     "min": 950,
     "level": 0.5
+   },
+   {
+    "min": 960,
+    "level": 0.72
    }
   ]
  },
