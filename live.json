@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 1070,
-  "level": 0.7,
-  "from": "17:50",
-  "to": "17:50",
-  "frames": 4,
+  "min": 1091,
+  "level": 0.82,
+  "from": "18:10",
+  "to": "18:11",
+  "frames": 6,
   "rings": {
    "inner": 0.88,
-   "middle": 0.8,
-   "outer": 0.5
+   "middle": 0.82,
+   "outer": 0.74
   },
-  "note": "Fidèles en rangs de prière concentriques serrés autour de la Ka‘bah, avec des zones dégagées sur les bords et dans un angle de l'esplanade.",
-  "prayer": true,
+  "note": "Mataf très dense, plein jusqu'aux bords, avec quelques espaces en bas à gauche et une foule compacte près de la Ka‘bah.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -261,6 +261,10 @@
    {
     "min": 1070,
     "level": 0.7
+   },
+   {
+    "min": 1091,
+    "level": 0.82
    }
   ]
  },
