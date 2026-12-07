@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 1421,
-  "level": 0.12,
-  "from": "23:40",
-  "to": "23:41",
-  "frames": 2,
+  "min": 1431,
+  "level": 0.85,
+  "from": "23:50",
+  "to": "23:51",
+  "frames": 5,
   "rings": {
-   "outer": 0.12
+   "inner": 0.92,
+   "middle": 0.86,
+   "outer": 0.75
   },
-  "note": "Les images 1 à 4 sont trop dégradées (flux pixelisé) pour être exploitées ; sur les images 5 et 6, on voit les bords de l'esplanade presque vides, avec de grand",
+  "note": "Mataf très dense, plein autour de la Ka‘bah et jusque dans les premiers plans, avec seulement quelques zones dégagées sur les bords.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -387,6 +389,10 @@
    {
     "min": 1421,
     "level": 0.12
+   },
+   {
+    "min": 1431,
+    "level": 0.85
    }
   ]
  },
