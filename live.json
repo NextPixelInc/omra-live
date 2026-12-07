@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 1330,
-  "level": 0.62,
-  "from": "22:10",
-  "to": "22:10",
+  "min": 1340,
+  "level": 0.76,
+  "from": "22:20",
+  "to": "22:20",
   "frames": 6,
   "rings": {
-   "inner": 0.78,
-   "middle": 0.62,
-   "outer": 0.45
+   "middle": 0.8,
+   "outer": 0.7
   },
-  "note": "Foule dense autour de la Ka‘bah et surtout à droite, avec des dalles bien visibles et un avant-plan gauche clairsemé ; les six images semblent identiques.",
+  "note": "Plan large du Mataf très dense, foule compacte à droite et au centre, quelques dalles visibles en bas à gauche, galeries des étages bien garnies ; les six image",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -357,6 +356,10 @@
    {
     "min": 1330,
     "level": 0.62
+   },
+   {
+    "min": 1340,
+    "level": 0.76
    }
   ]
  },
