@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 210,
-  "level": 0.66,
-  "from": "03:30",
-  "to": "03:30",
+  "min": 220,
+  "level": 0.6,
+  "from": "03:40",
+  "to": "03:40",
   "frames": 6,
   "rings": {
-   "inner": 0.78,
-   "middle": 0.68,
-   "outer": 0.45
+   "inner": 0.75,
+   "middle": 0.6,
+   "outer": 0.4
   },
-  "note": "Mataf bien rempli autour de la Ka‘bah, avec des bords et des dalles blanches dégagés surtout à gauche et à droite ; les six images sont quasi identiques.",
+  "note": "Vue aérienne de nuit : foule compacte près de la Ka‘bah surtout à droite, côté gauche et bords plus clairsemés avec dalles blanches visibles ; les six images so",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -65,6 +65,10 @@
    {
     "min": 210,
     "level": 0.66
+   },
+   {
+    "min": 220,
+    "level": 0.6
    }
   ]
  },
