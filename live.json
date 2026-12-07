@@ -1,15 +1,15 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 1400,
-  "level": 0.75,
-  "from": "23:20",
-  "to": "23:20",
-  "frames": 6,
+  "min": 1421,
+  "level": 0.12,
+  "from": "23:40",
+  "to": "23:41",
+  "frames": 2,
   "rings": {
-   "outer": 0.75
+   "outer": 0.12
   },
-  "note": "Les six images sont identiques (même minuteur, 23:05) : on voit seulement la bordure du Mataf, avec une foule dense et serrée en bas de l'image, sans dalles vis",
+  "note": "Les images 1 à 4 sont trop dégradées (flux pixelisé) pour être exploitées ; sur les images 5 et 6, on voit les bords de l'esplanade presque vides, avec de grand",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -383,6 +383,10 @@
    {
     "min": 1400,
     "level": 0.75
+   },
+   {
+    "min": 1421,
+    "level": 0.12
    }
   ]
  },
