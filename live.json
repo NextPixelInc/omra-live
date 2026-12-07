@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 1290,
-  "level": 0.6,
-  "from": "21:30",
-  "to": "21:30",
+  "min": 1300,
+  "level": 0.5,
+  "from": "21:40",
+  "to": "21:40",
   "frames": 6,
   "rings": {
-   "middle": 0.7,
-   "outer": 0.5
+   "inner": 0.75,
+   "middle": 0.5,
+   "outer": 0.2
   },
-  "note": "Seule la partie extérieure du Mataf apparaît en bas à gauche, avec une foule dense, alors que l'esplanade à droite est presque vide. Les images 1 à 5 semblent i",
+  "note": "Foule dense au pied de la Ka‘bah, plus clairsemée à mi-distance avec des dalles claires visibles, et bords quasi dégagés. Les six images sont identiques.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -340,6 +341,10 @@
    {
     "min": 1290,
     "level": 0.6
+   },
+   {
+    "min": 1300,
+    "level": 0.5
    }
   ]
  },
