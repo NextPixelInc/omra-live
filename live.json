@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 71,
-  "level": 0.85,
-  "from": "01:10",
-  "to": "01:11",
-  "frames": 6,
+  "min": 80,
+  "level": 0.88,
+  "from": "01:20",
+  "to": "01:20",
+  "frames": 4,
   "rings": {
-   "middle": 0.85,
-   "outer": 0.8
+   "inner": 0.85,
+   "middle": 0.9,
+   "outer": 0.88
   },
-  "note": "Foule très dense en vue plongeante, sans dalles visibles, jusqu'aux galeries ; la Ka‘bah n'apparaît pas et la dernière image est floue.",
+  "note": "Mataf saturé de monde, foule compacte et floue en mouvement jusqu'aux bords du cadre, sans dalles visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -48,6 +49,10 @@
    {
     "min": 71,
     "level": 0.85
+   },
+   {
+    "min": 80,
+    "level": 0.88
    }
   ]
  },
