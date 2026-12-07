@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 470,
-  "level": 0.58,
-  "from": "07:50",
-  "to": "07:50",
+  "min": 480,
+  "level": 0.68,
+  "from": "08:00",
+  "to": "08:00",
   "frames": 6,
   "rings": {
-   "middle": 0.6,
-   "outer": 0.55
+   "middle": 0.62,
+   "outer": 0.72
   },
-  "note": "Plan large du Mataf avec une foule assez dense à gauche et plus clairsemée à droite, dalles visibles par endroits, fidèles dispersés sans rangs de prière. Les i",
+  "note": "Mataf dense au premier plan, avec des zones plus claires au centre où les dalles apparaissent, et des fidèles assis sur la droite.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -168,6 +168,10 @@
    {
     "min": 470,
     "level": 0.58
+   },
+   {
+    "min": 480,
+    "level": 0.68
    }
   ]
  },
