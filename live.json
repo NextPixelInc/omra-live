@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 1190,
-  "level": 0.75,
-  "from": "19:50",
-  "to": "19:50",
+  "min": 1200,
+  "level": 0.74,
+  "from": "20:00",
+  "to": "20:00",
   "frames": 6,
   "rings": {
-   "middle": 0.76,
-   "outer": 0.72
+   "middle": 0.7,
+   "outer": 0.8
   },
-  "note": "Plan large du Mataf de nuit, foule dense autour du Maqam Ibrahim et jusqu'aux bords visibles, sans rangs de prière; la Ka‘bah est hors champ, et les images 2 à ",
+  "note": "Vue plongeante sur un Mataf dense, avec une foule en mouvement et quelques espaces plus clairs au centre. Les bords et le portique de gauche sont bien remplis. ",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -300,6 +300,10 @@
    {
     "min": 1190,
     "level": 0.75
+   },
+   {
+    "min": 1200,
+    "level": 0.74
    }
   ]
  },
