@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 140,
-  "level": 0.72,
-  "from": "02:20",
-  "to": "02:20",
+  "min": 150,
+  "level": 0.55,
+  "from": "02:30",
+  "to": "02:30",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.75,
-   "outer": 0.5
+   "outer": 0.55
   },
-  "note": "Mataf dense autour de la Ka‘bah, avec des bords et un premier plan plus clairsemés où les dalles réapparaissent ; les six images sont identiques.",
+  "note": "Seul le bord du Mataf est visible en bas de l'image : foule assez nombreuse en tenue blanche, mais avec des espaces et des barrières visibles ; la Ka‘bah n'est ",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -77,6 +75,10 @@
    {
     "min": 140,
     "level": 0.72
+   },
+   {
+    "min": 150,
+    "level": 0.55
    }
   ]
  },
