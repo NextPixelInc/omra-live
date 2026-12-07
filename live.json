@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 120,
-  "level": 0.58,
-  "from": "02:00",
-  "to": "02:00",
-  "frames": 4,
+  "min": 130,
+  "level": 0.6,
+  "from": "02:10",
+  "to": "02:10",
+  "frames": 6,
   "rings": {
-   "inner": 0.6,
-   "middle": 0.58
+   "inner": 0.75,
+   "middle": 0.65,
+   "outer": 0.4
   },
-  "note": "Foule assez dense en vêtements blancs au pied de la Ka‘bah, vue partielle à travers une arche, bords non visibles.",
+  "note": "Plan large de nuit : foule dense en blanc dans le coin du Mataf près de la Ka‘bah, plus clairsemée vers les bords, esplanades voisines presque vides.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -68,6 +69,10 @@
    {
     "min": 120,
     "level": 0.58
+   },
+   {
+    "min": 130,
+    "level": 0.6
    }
   ]
  },
