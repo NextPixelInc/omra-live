@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 370,
-  "level": 0.84,
-  "from": "06:10",
-  "to": "06:10",
+  "min": 380,
+  "level": 0.72,
+  "from": "06:20",
+  "to": "06:20",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.85,
-   "outer": 0.8
+   "inner": 0.8,
+   "middle": 0.72,
+   "outer": 0.6
   },
-  "note": "Mataf très dense, plein jusqu'aux bords, dalles presque invisibles, avec un peu plus d'espace en bas à gauche. Les images 1 à 4 sont identiques, tout comme les ",
+  "note": "Mataf dense autour de la Ka‘bah, avec quelques dalles visibles au premier plan et un peu plus de vide sur le bord avant. Les six images sont identiques (même pl",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -129,6 +129,10 @@
    {
     "min": 370,
     "level": 0.84
+   },
+   {
+    "min": 380,
+    "level": 0.72
    }
   ]
  },
