@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 944,
-  "level": 0.76,
-  "from": "15:44",
-  "to": "15:44",
-  "frames": 6,
+  "min": 950,
+  "level": 0.5,
+  "from": "15:50",
+  "to": "15:50",
+  "frames": 5,
   "rings": {
-   "middle": 0.75,
-   "outer": 0.8
+   "middle": 0.6,
+   "outer": 0.4
   },
-  "note": "Foule dense sur la zone visible du Mataf, étages supérieurs bondés et quelques vides en avant-plan. Les six images sont identiques et la Ka‘bah n'apparaît pas.",
-  "prayer": false,
+  "note": "Fidèles assis en blocs compacts en attendant la prière d'Asr, avec de larges dalles dégagées et quelques personnes qui marchent sur les bords.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -208,6 +208,10 @@
    {
     "min": 944,
     "level": 0.76
+   },
+   {
+    "min": 950,
+    "level": 0.5
    }
   ]
  },
