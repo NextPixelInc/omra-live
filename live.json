@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 230,
-  "level": 0.65,
-  "from": "03:50",
-  "to": "03:50",
-  "frames": 2,
+  "min": 245,
+  "level": 0.82,
+  "from": "04:04",
+  "to": "04:05",
+  "frames": 3,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.65,
-   "outer": 0.45
+   "inner": 0.85,
+   "middle": 0.82,
+   "outer": 0.76
   },
-  "note": "Foule compacte autour de la Ka‘bah, plus lâche vers les bords où les dalles restent visibles ; les images 3 et 4 sont nettes et identiques, les quatre autres so",
+  "note": "Mataf plein et très dense tout autour de la Ka‘bah jusqu'aux bords, avec seulement un passage plus clair sur la gauche ; les images 4 et 5 montrent un autre lie",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -73,6 +73,10 @@
    {
     "min": 230,
     "level": 0.65
+   },
+   {
+    "min": 245,
+    "level": 0.82
    }
   ]
  },
