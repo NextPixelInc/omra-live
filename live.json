@@ -1,15 +1,15 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 1390,
-  "level": 0.55,
-  "from": "23:10",
-  "to": "23:10",
+  "min": 1400,
+  "level": 0.75,
+  "from": "23:20",
+  "to": "23:20",
   "frames": 6,
   "rings": {
-   "inner": 0.58
+   "outer": 0.75
   },
-  "note": "Plan rapproché au pied de la Ka‘bah : pèlerins en ihram qui circulent, dalles visibles par endroits, un peu plus dense sur la dernière image ; les bords ne sont",
+  "note": "Les six images sont identiques (même minuteur, 23:05) : on voit seulement la bordure du Mataf, avec une foule dense et serrée en bas de l'image, sans dalles vis",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -379,6 +379,10 @@
    {
     "min": 1390,
     "level": 0.55
+   },
+   {
+    "min": 1400,
+    "level": 0.75
    }
   ]
  },
