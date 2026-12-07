@@ -1,15 +1,15 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 150,
-  "level": 0.55,
-  "from": "02:30",
-  "to": "02:30",
+  "min": 160,
+  "level": 0.75,
+  "from": "02:40",
+  "to": "02:40",
   "frames": 6,
   "rings": {
-   "outer": 0.55
+   "outer": 0.75
   },
-  "note": "Seul le bord du Mataf est visible en bas de l'image : foule assez nombreuse en tenue blanche, mais avec des espaces et des barrières visibles ; la Ka‘bah n'est ",
+  "note": "Foule dense en tenue blanche sur le bord du Mataf, avec un espace plus dégagé à droite. La Ka‘bah n'est pas visible, et les images 2 à 6 semblent identiques (im",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -79,6 +79,10 @@
    {
     "min": 150,
     "level": 0.55
+   },
+   {
+    "min": 160,
+    "level": 0.75
    }
   ]
  },
