@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 340,
-  "level": 0.88,
-  "from": "05:40",
-  "to": "05:40",
-  "frames": 6,
+  "min": 350,
+  "level": 0.76,
+  "from": "05:50",
+  "to": "05:50",
+  "frames": 2,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.9,
-   "outer": 0.82
+   "inner": 0.8,
+   "middle": 0.76,
+   "outer": 0.7
   },
-  "note": "Mataf saturé de fidèles en tenue blanche, sans dalle visible jusqu'aux bords, avec une foule qui tourne autour de la Ka‘bah.",
+  "note": "Mataf dense de nuit, foule compacte autour de la Ka‘bah et jusqu'au premier plan, bords un peu plus lâches ; images très dégradées.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -117,6 +117,10 @@
    {
     "min": 340,
     "level": 0.88
+   },
+   {
+    "min": 350,
+    "level": 0.76
    }
   ]
  },
