@@ -1,15 +1,16 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 1284,
-  "level": 0.5,
-  "from": "21:24",
-  "to": "21:24",
+  "min": 1290,
+  "level": 0.6,
+  "from": "21:30",
+  "to": "21:30",
   "frames": 6,
   "rings": {
-   "outer": 0.65
+   "middle": 0.7,
+   "outer": 0.5
   },
-  "note": "Les six images sont identiques (image figée ?) : on ne voit que le bord du Mataf, avec une foule dense en bas à gauche et une esplanade presque vide à droite, s",
+  "note": "Seule la partie extérieure du Mataf apparaît en bas à gauche, avec une foule dense, alors que l'esplanade à droite est presque vide. Les images 1 à 5 semblent i",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -335,6 +336,10 @@
    {
     "min": 1284,
     "level": 0.5
+   },
+   {
+    "min": 1290,
+    "level": 0.6
    }
   ]
  },
