@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 92,
-  "level": 0.82,
-  "from": "01:30",
-  "to": "01:32",
-  "frames": 4,
+  "min": 105,
+  "level": 0.78,
+  "from": "01:44",
+  "to": "01:45",
+  "frames": 6,
   "rings": {
-   "middle": 0.83,
+   "middle": 0.78,
    "outer": 0.8
   },
-  "note": "Mataf très dense, foule compacte jusqu'aux galeries, un peu plus lâche en bas à gauche où quelques dalles se voient.",
+  "note": "Ka‘bah vue à travers une arche, foule très compacte et sans dalles visibles dans la bande du bas et sur les côtés, centre du Mataf masqué.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -56,6 +56,10 @@
    {
     "min": 92,
     "level": 0.82
+   },
+   {
+    "min": 105,
+    "level": 0.78
    }
   ]
  },
