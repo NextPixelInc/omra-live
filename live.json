@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 270,
-  "level": 0.85,
-  "from": "04:30",
-  "to": "04:30",
-  "frames": 1,
+  "min": 285,
+  "level": 0.84,
+  "from": "04:44",
+  "to": "04:45",
+  "frames": 5,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.87,
-   "outer": 0.82
+   "inner": 0.9,
+   "middle": 0.85,
+   "outer": 0.75
   },
-  "note": "Seule la première image montre bien le Mataf : foule très dense tout autour de la Ka‘bah, jusqu'aux bords, sans dalles visibles. Les autres images sont un fondu",
+  "note": "Mataf très dense vu d'en haut, foule serrée autour de la Ka‘bah et jusqu'aux bords, avec une zone un peu plus lâche vers la galerie à gauche ; images 1 à 3 très",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -89,6 +89,10 @@
    {
     "min": 270,
     "level": 0.85
+   },
+   {
+    "min": 285,
+    "level": 0.84
    }
   ]
  },
