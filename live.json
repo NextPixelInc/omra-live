@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-07",
-  "min": 1380,
-  "level": 0.9,
-  "from": "23:00",
-  "to": "23:00",
+  "min": 1390,
+  "level": 0.55,
+  "from": "23:10",
+  "to": "23:10",
   "frames": 6,
   "rings": {
-   "middle": 0.92,
-   "outer": 0.88
+   "inner": 0.58
   },
-  "note": "Foule très dense et compacte sur toute l'esplanade jusqu'au pied des galeries, sans dalles visibles, avec des fidèles qui semblent debout en rangs serrés.",
-  "prayer": true,
+  "note": "Plan rapproché au pied de la Ka‘bah : pèlerins en ihram qui circulent, dalles visibles par endroits, un peu plus dense sur la dernière image ; les bords ne sont",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -376,6 +375,10 @@
    {
     "min": 1380,
     "level": 0.9
+   },
+   {
+    "min": 1390,
+    "level": 0.55
    }
   ]
  },
