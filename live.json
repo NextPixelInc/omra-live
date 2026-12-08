@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 590,
-  "level": 0.82,
-  "from": "09:50",
-  "to": "09:50",
+  "min": 600,
+  "level": 0.85,
+  "from": "10:00",
+  "to": "10:00",
   "frames": 6,
   "rings": {
-   "middle": 0.82,
+   "inner": 0.88,
+   "middle": 0.85,
    "outer": 0.8
   },
-  "note": "Esplanade pleine de pèlerins en blanc jusqu'aux arcades, sans dalles visibles ; la Ka‘bah n'apparaît pas et les six images sont identiques.",
+  "note": "Mataf plein jusqu'aux bords, foule très compacte en robes blanches, sans dalles visibles, avec les cinq premières images quasi identiques.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -244,6 +245,10 @@
    {
     "min": 590,
     "level": 0.82
+   },
+   {
+    "min": 600,
+    "level": 0.85
    }
   ]
  },
