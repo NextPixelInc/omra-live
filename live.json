@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 581,
-  "level": 0.85,
-  "from": "09:40",
-  "to": "09:41",
+  "min": 590,
+  "level": 0.82,
+  "from": "09:50",
+  "to": "09:50",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.86,
-   "outer": 0.78
+   "middle": 0.82,
+   "outer": 0.8
   },
-  "note": "Mataf très dense, foule compacte jusqu'aux bords, dalles presque invisibles, avec un léger flou de mouvement qui indique une circulation autour de la Ka‘bah.",
+  "note": "Esplanade pleine de pèlerins en blanc jusqu'aux arcades, sans dalles visibles ; la Ka‘bah n'apparaît pas et les six images sont identiques.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -241,6 +240,10 @@
    {
     "min": 581,
     "level": 0.85
+   },
+   {
+    "min": 590,
+    "level": 0.82
    }
   ]
  },
