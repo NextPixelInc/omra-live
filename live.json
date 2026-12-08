@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 1331,
-  "level": 0.5,
-  "from": "22:10",
-  "to": "22:11",
-  "frames": 2,
+  "min": 1340,
+  "level": 0.85,
+  "from": "22:20",
+  "to": "22:20",
+  "frames": 6,
   "rings": {
-   "outer": 0.5
+   "middle": 0.9,
+   "outer": 0.72
   },
-  "note": "Seul un coin du Mataf est visible en bas de l'image : foule assez compacte mais dalles encore visibles, Ka‘bah hors champ.",
-  "prayer": false,
+  "note": "Foule très dense et compacte au premier plan, dalles invisibles, avec des bords à droite un peu plus lâches. La Ka‘bah n'est pas visible et la foule semble en r",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -419,6 +420,10 @@
    {
     "min": 1331,
     "level": 0.5
+   },
+   {
+    "min": 1340,
+    "level": 0.85
    }
   ]
  },
