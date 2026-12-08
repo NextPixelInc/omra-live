@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 130,
-  "level": 0.76,
-  "from": "02:10",
-  "to": "02:10",
+  "min": 140,
+  "level": 0.8,
+  "from": "02:20",
+  "to": "02:20",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.76,
-   "outer": 0.6
+   "inner": 0.15,
+   "middle": 0.85,
+   "outer": 0.85
   },
-  "note": "Mataf dense et en mouvement autour de la Ka‘bah, très compact près du mur, avec des bords et des dalles visibles côté gauche et au premier plan.",
-  "prayer": false,
+  "note": "Foule très dense et compacte autour d'un couloir central dégagé près de la Ka‘bah, serrée jusqu'aux bords, sans circulation visible.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -73,6 +73,10 @@
    {
     "min": 130,
     "level": 0.76
+   },
+   {
+    "min": 140,
+    "level": 0.8
    }
   ]
  },
