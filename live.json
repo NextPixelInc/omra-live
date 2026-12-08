@@ -1,18 +1,16 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 140,
-  "level": 0.8,
-  "from": "02:20",
-  "to": "02:20",
-  "frames": 6,
+  "min": 151,
+  "level": 0.65,
+  "from": "02:30",
+  "to": "02:31",
+  "frames": 4,
   "rings": {
-   "inner": 0.15,
-   "middle": 0.85,
-   "outer": 0.85
+   "middle": 0.65
   },
-  "note": "Foule très dense et compacte autour d'un couloir central dégagé près de la Ka‘bah, serrée jusqu'aux bords, sans circulation visible.",
-  "prayer": true,
+  "note": "Plan fixe sur la Ka‘bah ; on ne voit que des bandes de foule blanche assez serrée de part et d'autre, sans dalles visibles, le reste du Mataf étant masqué.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -77,6 +75,10 @@
    {
     "min": 140,
     "level": 0.8
+   },
+   {
+    "min": 151,
+    "level": 0.65
    }
   ]
  },
