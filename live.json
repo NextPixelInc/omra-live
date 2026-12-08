@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 460,
-  "level": 0.68,
-  "from": "07:40",
-  "to": "07:40",
+  "min": 484,
+  "level": 0.1,
+  "from": "08:03",
+  "to": "08:04",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.7,
-   "outer": 0.5
+   "outer": 0.1
   },
-  "note": "Foule dense près de la Ka‘bah et au premier plan, avec des bords à droite plus clairsemés où les dalles se voient.",
+  "note": "Bord extérieur de l'esplanade presque vide, quelques passants isolés et dalles bien visibles ; la Ka‘bah n'est pas visible.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -197,6 +195,10 @@
    {
     "min": 460,
     "level": 0.68
+   },
+   {
+    "min": 484,
+    "level": 0.1
    }
   ]
  },
