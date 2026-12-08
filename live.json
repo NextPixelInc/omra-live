@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 431,
-  "level": 0.9,
-  "from": "07:10",
-  "to": "07:11",
-  "frames": 5,
+  "min": 440,
+  "level": 0.72,
+  "from": "07:20",
+  "to": "07:20",
+  "frames": 6,
   "rings": {
-   "inner": 0.95,
-   "middle": 0.9,
-   "outer": 0.85
+   "middle": 0.75,
+   "outer": 0.62
   },
-  "note": "Mataf saturé autour de la Ka‘bah, foule compacte jusqu'aux bords et galeries des étages occupées.",
+  "note": "Foule dense à gauche et au centre de l'esplanade, plus clairsemée avec des fidèles assis près des arcades à droite ; la Ka‘bah n'est pas visible et les images 2",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -185,6 +184,10 @@
    {
     "min": 431,
     "level": 0.9
+   },
+   {
+    "min": 440,
+    "level": 0.72
    }
   ]
  },
