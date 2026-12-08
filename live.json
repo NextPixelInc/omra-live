@@ -1,15 +1,15 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 484,
-  "level": 0.1,
-  "from": "08:03",
-  "to": "08:04",
+  "min": 490,
+  "level": 0.35,
+  "from": "08:10",
+  "to": "08:10",
   "frames": 6,
   "rings": {
-   "outer": 0.1
+   "outer": 0.35
   },
-  "note": "Bord extérieur de l'esplanade presque vide, quelques passants isolés et dalles bien visibles ; la Ka‘bah n'est pas visible.",
+  "note": "Les six images sont identiques (image figée) : on voit seulement le bord de l'esplanade, avec des fidèles dispersés et assis, des dalles bien visibles et une fo",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -199,6 +199,10 @@
    {
     "min": 484,
     "level": 0.1
+   },
+   {
+    "min": 490,
+    "level": 0.35
    }
   ]
  },
