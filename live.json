@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 1240,
-  "level": 0.72,
-  "from": "20:40",
-  "to": "20:40",
-  "frames": 3,
+  "min": 1250,
+  "level": 0.7,
+  "from": "20:50",
+  "to": "20:50",
+  "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.75,
-   "outer": 0.5
+   "outer": 0.7
   },
-  "note": "Mataf dense autour de la Ka‘bah, avec des dalles claires visibles et des bords plus lâches, surtout à gauche et à droite.",
+  "note": "Foule d'ihrams blancs dense et continue sur le bord du Mataf, qui avance en marchant. Le premier plan est un peu plus clairsemé sur la première image. La Ka‘bah",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -385,6 +383,10 @@
    {
     "min": 1240,
     "level": 0.72
+   },
+   {
+    "min": 1250,
+    "level": 0.7
    }
   ]
  },
