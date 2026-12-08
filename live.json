@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 240,
-  "level": 0.8,
-  "from": "04:00",
-  "to": "04:00",
+  "min": 250,
+  "level": 0.78,
+  "from": "04:10",
+  "to": "04:10",
   "frames": 6,
   "rings": {
-   "inner": 0.92,
-   "middle": 0.85,
+   "inner": 0.88,
+   "middle": 0.8,
    "outer": 0.6
   },
-  "note": "Foule très compacte au premier plan et autour de la Ka‘bah, rangs serrés le long des barrières, mais une zone dégagée à droite de l'esplanade.",
+  "note": "Mataf très dense autour de la Ka‘bah et au premier plan, plus clairsemé sur le bord droit où les dalles sont visibles, avec une foule qui semble en rangs de pri",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -117,6 +117,10 @@
    {
     "min": 240,
     "level": 0.8
+   },
+   {
+    "min": 250,
+    "level": 0.78
    }
   ]
  },
