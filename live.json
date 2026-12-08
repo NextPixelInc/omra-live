@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 340,
-  "level": 0.92,
-  "from": "05:40",
-  "to": "05:40",
-  "frames": 6,
+  "min": 350,
+  "level": 0.6,
+  "from": "05:50",
+  "to": "05:50",
+  "frames": 2,
   "rings": {
-   "inner": 0.93,
-   "middle": 0.92,
-   "outer": 0.9
+   "inner": 0.6,
+   "middle": 0.6
   },
-  "note": "Les six images sont identiques : le Mataf est entièrement rempli de fidèles en habits blancs, serrés en arcs concentriques autour de la Ka‘bah jusqu'aux bords, ",
-  "prayer": true,
+  "note": "Seules les deux premières images (identiques, en fondu avec un plan de la Ka‘bah) montrent le Mataf : des pèlerins en ihram marchent en nombre au pied de la Ka‘",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -157,6 +156,10 @@
    {
     "min": 340,
     "level": 0.92
+   },
+   {
+    "min": 350,
+    "level": 0.6
    }
   ]
  },
