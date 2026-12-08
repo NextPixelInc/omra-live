@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 510,
-  "level": 0.5,
-  "from": "08:30",
-  "to": "08:30",
+  "min": 520,
+  "level": 0.25,
+  "from": "08:40",
+  "to": "08:40",
   "frames": 6,
   "rings": {
-   "inner": 0.7,
-   "middle": 0.5,
-   "outer": 0.3
+   "outer": 0.25
   },
-  "note": "Foule dense à droite et près de la Ka‘bah, côté gauche et bords clairsemés avec dalles bien visibles ; les six images sont identiques.",
+  "note": "Les six images sont identiques (image figée ?) : on voit seulement le bord de l'esplanade, clairsemé, avec des dalles bien visibles et des fidèles dispersés, pl",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -213,6 +211,10 @@
    {
     "min": 510,
     "level": 0.5
+   },
+   {
+    "min": 520,
+    "level": 0.25
    }
   ]
  },
