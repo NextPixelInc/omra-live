@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 230,
-  "level": 0.7,
-  "from": "03:50",
-  "to": "03:50",
+  "min": 240,
+  "level": 0.8,
+  "from": "04:00",
+  "to": "04:00",
   "frames": 6,
   "rings": {
-   "middle": 0.82,
-   "outer": 0.5
+   "inner": 0.92,
+   "middle": 0.85,
+   "outer": 0.6
   },
-  "note": "Foule très dense au premier plan à gauche, zone dégagée derrière les barrières à droite ; Ka‘bah hors champ et images identiques.",
-  "prayer": false,
+  "note": "Foule très compacte au premier plan et autour de la Ka‘bah, rangs serrés le long des barrières, mais une zone dégagée à droite de l'esplanade.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -112,6 +113,10 @@
    {
     "min": 230,
     "level": 0.7
+   },
+   {
+    "min": 240,
+    "level": 0.8
    }
   ]
  },
