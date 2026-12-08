@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 110,
-  "level": 0.6,
-  "from": "01:50",
-  "to": "01:50",
+  "min": 121,
+  "level": 0.5,
+  "from": "02:00",
+  "to": "02:01",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.6,
-   "outer": 0.35
+   "inner": 0.6,
+   "middle": 0.5,
+   "outer": 0.3
   },
-  "note": "Foule compacte autour de la Ka‘bah, qui s'éclaircit vers les bords où les dalles blanches restent bien visibles.",
+  "note": "Foule compacte à gauche et au premier plan, mais dalles bien visibles au centre et sur les bords à droite, avec des zones dégagées derrière les barrières.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -65,6 +65,10 @@
    {
     "min": 110,
     "level": 0.6
+   },
+   {
+    "min": 121,
+    "level": 0.5
    }
   ]
  },
