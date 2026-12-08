@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 81,
-  "level": 0.68,
-  "from": "01:20",
-  "to": "01:21",
+  "min": 90,
+  "level": 0.8,
+  "from": "01:30",
+  "to": "01:30",
   "frames": 6,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.68,
-   "outer": 0.5
+   "inner": 0.82,
+   "middle": 0.8,
+   "outer": 0.74
   },
-  "note": "Foule dense près de la Ka‘bah et à mi-distance, bords plus clairsemés avec des dalles visibles, fidèles en mouvement.",
+  "note": "Mataf très dense, foule en mouvement tout autour de la Ka‘bah, avec quelques espaces dégagés sur la droite et les bords.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -53,6 +53,10 @@
    {
     "min": 81,
     "level": 0.68
+   },
+   {
+    "min": 90,
+    "level": 0.8
    }
   ]
  },
