@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 1050,
-  "level": 0.72,
-  "from": "17:30",
-  "to": "17:30",
+  "min": 1065,
+  "level": 0.45,
+  "from": "17:43",
+  "to": "17:45",
   "frames": 1,
   "rings": {
-   "inner": 0.78,
-   "middle": 0.72
+   "outer": 0.45
   },
-  "note": "Mataf dense autour de la Ka‘bah, vu depuis une galerie ; les autres images montrent seulement des fidèles assis dans les galeries.",
+  "note": "Seul le bord du Mataf est visible : foule moyenne qui circule, dalles dégagées à gauche, Ka‘bah hors champ.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -308,6 +307,10 @@
    {
     "min": 1050,
     "level": 0.72
+   },
+   {
+    "min": 1065,
+    "level": 0.45
    }
   ]
  },
