@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 1320,
-  "level": 0.8,
-  "from": "22:00",
-  "to": "22:00",
-  "frames": 5,
+  "min": 1331,
+  "level": 0.5,
+  "from": "22:10",
+  "to": "22:11",
+  "frames": 2,
   "rings": {
-   "middle": 0.8,
-   "outer": 0.78
+   "outer": 0.5
   },
-  "note": "Foule compacte de pèlerins en ihram sur le Mataf, sans dalle visible jusqu'au premier plan et sur les bords, avec des gens qui marchent dans des directions vari",
+  "note": "Seul un coin du Mataf est visible en bas de l'image : foule assez compacte mais dalles encore visibles, Ka‘bah hors champ.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -416,6 +415,10 @@
    {
     "min": 1320,
     "level": 0.8
+   },
+   {
+    "min": 1331,
+    "level": 0.5
    }
   ]
  },
