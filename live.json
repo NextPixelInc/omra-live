@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 600,
-  "level": 0.85,
-  "from": "10:00",
-  "to": "10:00",
-  "frames": 6,
+  "min": 610,
+  "level": 0.68,
+  "from": "10:10",
+  "to": "10:10",
+  "frames": 1,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.85,
-   "outer": 0.8
+   "middle": 0.78,
+   "outer": 0.5
   },
-  "note": "Mataf plein jusqu'aux bords, foule très compacte en robes blanches, sans dalles visibles, avec les cinq premières images quasi identiques.",
+  "note": "Seule l'image 6 montre l'esplanade : foule très dense à gauche, plus clairsemée à droite avec des dalles visibles, sans rangs de prière nets ; les images 1 à 5,",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -249,6 +248,10 @@
    {
     "min": 600,
     "level": 0.85
+   },
+   {
+    "min": 610,
+    "level": 0.68
    }
   ]
  },
