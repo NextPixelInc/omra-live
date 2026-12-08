@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 670,
-  "level": 0.7,
-  "from": "11:10",
-  "to": "11:10",
+  "min": 680,
+  "level": 0.65,
+  "from": "11:20",
+  "to": "11:20",
   "frames": 6,
   "rings": {
-   "middle": 0.75,
-   "outer": 0.55
+   "inner": 0.85,
+   "middle": 0.65,
+   "outer": 0.4
   },
-  "note": "Vue aérienne d'un Mataf dense à droite et au centre, plus clairsemé vers le bord en haut à gauche, avec des dalles visibles ; la Ka‘bah n'est pas dans le champ.",
+  "note": "Foule compacte au pied de la Ka‘bah, qui se desserre vers la gauche où les dalles blanches restent visibles ; les six images semblent identiques (même heure, 11",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -276,6 +277,10 @@
    {
     "min": 670,
     "level": 0.7
+   },
+   {
+    "min": 680,
+    "level": 0.65
    }
   ]
  },
