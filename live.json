@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 440,
-  "level": 0.72,
-  "from": "07:20",
-  "to": "07:20",
+  "min": 450,
+  "level": 0.66,
+  "from": "07:30",
+  "to": "07:30",
   "frames": 6,
   "rings": {
-   "middle": 0.75,
-   "outer": 0.62
+   "middle": 0.72,
+   "outer": 0.6
   },
-  "note": "Foule dense à gauche et au centre de l'esplanade, plus clairsemée avec des fidèles assis près des arcades à droite ; la Ka‘bah n'est pas visible et les images 2",
+  "note": "Mataf dense à gauche, plus aéré au centre et sur la droite où les dalles se voient, foule en mouvement.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -188,6 +188,10 @@
    {
     "min": 440,
     "level": 0.72
+   },
+   {
+    "min": 450,
+    "level": 0.66
    }
   ]
  },
