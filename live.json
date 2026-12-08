@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-08",
-  "min": 530,
-  "level": 0.55,
-  "from": "08:50",
-  "to": "08:50",
+  "min": 540,
+  "level": 0.8,
+  "from": "09:00",
+  "to": "09:00",
   "frames": 6,
   "rings": {
-   "inner": 0.72,
-   "middle": 0.55,
-   "outer": 0.3
+   "inner": 0.85,
+   "middle": 0.8,
+   "outer": 0.72
   },
-  "note": "Plan large du Mataf : foule dense à droite (côté Ka‘bah, hors champ), mais premiers plans et bord gauche clairsemés, dalles bien visibles ; les images sont pres",
+  "note": "Mataf très dense tout autour de la Ka‘bah, foule en mouvement, quelques dalles visibles seulement dans les coins du premier plan.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -221,6 +221,10 @@
    {
     "min": 530,
     "level": 0.55
+   },
+   {
+    "min": 540,
+    "level": 0.8
    }
   ]
  },
