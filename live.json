@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 630,
-  "level": 0.85,
-  "from": "10:30",
-  "to": "10:30",
-  "frames": 2,
+  "min": 641,
+  "level": 0.15,
+  "from": "10:40",
+  "to": "10:41",
+  "frames": 6,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.88,
-   "outer": 0.88
+   "middle": 0.15,
+   "outer": 0.18
   },
-  "note": "Mataf très dense, vue plongeante : foule compacte tout autour de la Ka‘bah jusqu'aux bords de l'image, seul le cercle de marbre au pied de la Ka‘bah reste dégag",
+  "note": "Esplanade très clairsemée, dalles bien visibles, quelques groupes assis sur des tapis et de rares piétons ; la Ka‘bah n'apparaît pas.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -265,6 +264,10 @@
    {
     "min": 630,
     "level": 0.85
+   },
+   {
+    "min": 641,
+    "level": 0.15
    }
   ]
  },
