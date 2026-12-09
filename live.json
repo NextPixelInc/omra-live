@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 451,
-  "level": 0.6,
-  "from": "07:30",
-  "to": "07:31",
+  "min": 461,
+  "level": 0.62,
+  "from": "07:40",
+  "to": "07:41",
   "frames": 6,
   "rings": {
-   "inner": 0.72,
-   "middle": 0.6,
+   "inner": 0.8,
+   "middle": 0.62,
    "outer": 0.4
   },
-  "note": "Foule dense autour de la Ka‘bah qui circule, mais le côté gauche et les bords restent clairsemés avec des dalles bien visibles.",
+  "note": "Foule dense autour de la Ka‘bah qui tourne, plus clairsemée vers l'avant et les bords gauche, dalles visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -193,6 +193,10 @@
    {
     "min": 451,
     "level": 0.6
+   },
+   {
+    "min": 461,
+    "level": 0.62
    }
   ]
  },
