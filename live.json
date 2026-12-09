@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 1120,
-  "level": 0.85,
-  "from": "18:40",
-  "to": "18:40",
-  "frames": 6,
+  "min": 1130,
+  "level": 0.88,
+  "from": "18:50",
+  "to": "18:50",
+  "frames": 5,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.88,
-   "outer": 0.8
+   "inner": 0.9,
+   "middle": 0.9,
+   "outer": 0.85
   },
-  "note": "Mataf plein et très dense sur toute l'esplanade, foule compacte jusqu'aux bords, avec un léger vide près de la Ka‘bah et un mouvement circulaire.",
-  "prayer": false,
+  "note": "Mataf saturé de fidèles en arcs concentriques serrés autour de la Ka‘bah, jusqu'aux bords et aux galeries, foule quasi immobile d'une image à l'autre.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -461,6 +461,10 @@
    {
     "min": 1120,
     "level": 0.85
+   },
+   {
+    "min": 1130,
+    "level": 0.88
    }
   ]
  },
