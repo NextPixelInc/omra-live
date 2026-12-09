@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 920,
-  "level": 0.25,
-  "from": "15:20",
-  "to": "15:20",
-  "frames": 1,
+  "min": 931,
+  "level": 0.6,
+  "from": "15:30",
+  "to": "15:31",
+  "frames": 3,
   "rings": {
-   "middle": 0.2,
-   "outer": 0.5
+   "inner": 0.7,
+   "middle": 0.6,
+   "outer": 0.4
   },
-  "note": "Seule la frame 6 montre le Mataf : dalles largement dégagées au centre, foule assise et dense derrière les barrières en périphérie ; les frames 2-5 montrent les",
-  "prayer": false,
+  "note": "Fidèles en rangs de prière serrés en arcs autour de la Ka‘bah, avec des dalles dégagées devant la face et sur les bords.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -380,6 +381,10 @@
    {
     "min": 920,
     "level": 0.25
+   },
+   {
+    "min": 931,
+    "level": 0.6
    }
   ]
  },
