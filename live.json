@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 610,
-  "level": 0.4,
-  "from": "10:10",
-  "to": "10:10",
-  "frames": 4,
+  "min": 620,
+  "level": 0.5,
+  "from": "10:20",
+  "to": "10:20",
+  "frames": 3,
   "rings": {
-   "middle": 0.6,
-   "outer": 0.25
+   "middle": 0.68,
+   "outer": 0.3
   },
-  "note": "Vue sur la partie extérieure du Mataf : foule assez dense en bas de l'image, mais dalles bien visibles et bords clairsemés, avec quelques petits groupes assis.",
+  "note": "Vue aérienne du Mataf : foule dense côté droit, bords et dalles dégagés côté gauche et en haut, fidèles dispersés ou assis près des galeries.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -256,6 +256,10 @@
    {
     "min": 610,
     "level": 0.4
+   },
+   {
+    "min": 620,
+    "level": 0.5
    }
   ]
  },
