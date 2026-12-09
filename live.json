@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 600,
-  "level": 0.2,
-  "from": "10:00",
-  "to": "10:00",
-  "frames": 6,
+  "min": 610,
+  "level": 0.4,
+  "from": "10:10",
+  "to": "10:10",
+  "frames": 4,
   "rings": {
-   "middle": 0.22,
-   "outer": 0.15
+   "middle": 0.6,
+   "outer": 0.25
   },
-  "note": "Esplanade clairsemée en vue aérienne, dalles bien visibles, fidèles dispersés qui marchent, bords presque vides ; la Ka‘bah n'apparaît pas.",
+  "note": "Vue sur la partie extérieure du Mataf : foule assez dense en bas de l'image, mais dalles bien visibles et bords clairsemés, avec quelques petits groupes assis.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -252,6 +252,10 @@
    {
     "min": 600,
     "level": 0.2
+   },
+   {
+    "min": 610,
+    "level": 0.4
    }
   ]
  },
