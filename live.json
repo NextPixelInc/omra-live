@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 810,
-  "level": 0.72,
-  "from": "13:30",
-  "to": "13:30",
-  "frames": 4,
+  "min": 820,
+  "level": 0.25,
+  "from": "13:40",
+  "to": "13:40",
+  "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.75,
-   "outer": 0.55
+   "outer": 0.25
   },
-  "note": "Mataf dense autour de la Ka‘bah, foule qui tourne, bords à droite plus clairsemés avec dalles visibles.",
+  "note": "Esplanade en périphérie du Mataf clairsemée, avec des fidèles dispersés et de larges dalles blanches dégagées ; la Ka‘bah n'est pas visible.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -337,6 +335,10 @@
    {
     "min": 810,
     "level": 0.72
+   },
+   {
+    "min": 820,
+    "level": 0.25
    }
   ]
  },
