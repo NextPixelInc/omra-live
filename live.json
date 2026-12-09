@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 200,
-  "level": 0.72,
-  "from": "03:20",
-  "to": "03:20",
+  "min": 220,
+  "level": 0.74,
+  "from": "03:40",
+  "to": "03:40",
   "frames": 6,
   "rings": {
    "inner": 0.85,
-   "middle": 0.72,
-   "outer": 0.5
+   "middle": 0.75,
+   "outer": 0.6
   },
-  "note": "Mataf dense près de la Ka‘bah, foule plus lâche vers les bords, avec de grandes zones de dalles dégagées à gauche et en haut.",
+  "note": "Mataf dense côté Ka‘bah, foule compacte qui tourne, avec un large couloir dégagé au premier plan et des bords plus lâches.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -101,6 +101,10 @@
    {
     "min": 200,
     "level": 0.72
+   },
+   {
+    "min": 220,
+    "level": 0.74
    }
   ]
  },
