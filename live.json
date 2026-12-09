@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 990,
-  "level": 0.82,
-  "from": "16:30",
-  "to": "16:30",
+  "min": 1000,
+  "level": 0.84,
+  "from": "16:40",
+  "to": "16:40",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.83,
-   "outer": 0.78
+   "middle": 0.87,
+   "outer": 0.7
   },
-  "note": "Mataf très dense, foule compacte en mouvement du premier plan jusqu'aux bords, aucune dalle visible, bords un peu plus clairsemés près des barrières à gauche.",
+  "note": "Plan large du Mataf très dense et compact sur toute la partie gauche et centrale, avec une zone plus aérée derrière les barrières à droite ; la Ka‘bah n'est pas",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -409,6 +408,10 @@
    {
     "min": 990,
     "level": 0.82
+   },
+   {
+    "min": 1000,
+    "level": 0.84
    }
   ]
  },
