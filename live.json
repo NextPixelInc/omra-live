@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 1065,
-  "level": 0.9,
-  "from": "17:44",
-  "to": "17:45",
-  "frames": 2,
+  "min": 1070,
+  "level": 0.88,
+  "from": "17:50",
+  "to": "17:50",
+  "frames": 6,
   "rings": {
-   "inner": 0.9
+   "inner": 0.9,
+   "middle": 0.9,
+   "outer": 0.85
   },
-  "note": "Pèlerins en ihram serrés épaule contre épaule contre le drap de la Ka‘bah, dalles invisibles, tous immobiles en prière.",
+  "note": "Mataf plein, fidèles en rangs concentriques serrés autour de la Ka‘bah jusqu'aux bords, sans dalle visible.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -435,6 +437,10 @@
    {
     "min": 1065,
     "level": 0.9
+   },
+   {
+    "min": 1070,
+    "level": 0.88
    }
   ]
  },
