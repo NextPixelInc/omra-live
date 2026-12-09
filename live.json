@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 641,
-  "level": 0.15,
-  "from": "10:40",
-  "to": "10:41",
+  "min": 651,
+  "level": 0.6,
+  "from": "10:50",
+  "to": "10:51",
   "frames": 6,
   "rings": {
-   "middle": 0.15,
-   "outer": 0.18
+   "inner": 0.75,
+   "middle": 0.6,
+   "outer": 0.35
   },
-  "note": "Esplanade très clairsemée, dalles bien visibles, quelques groupes assis sur des tapis et de rares piétons ; la Ka‘bah n'apparaît pas.",
+  "note": "Vue aérienne : foule compacte autour de la Ka‘bah, qui s'éclaircit vers les bords où les dalles blanches restent visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -268,6 +269,10 @@
    {
     "min": 641,
     "level": 0.15
+   },
+   {
+    "min": 651,
+    "level": 0.6
    }
   ]
  },
