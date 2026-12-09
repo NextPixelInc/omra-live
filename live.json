@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 501,
-  "level": 0.62,
-  "from": "08:20",
-  "to": "08:21",
-  "frames": 2,
+  "min": 511,
+  "level": 0.55,
+  "from": "08:30",
+  "to": "08:31",
+  "frames": 6,
   "rings": {
-   "inner": 0.7,
-   "middle": 0.68,
-   "outer": 0.4
+   "inner": 0.75,
+   "middle": 0.6,
+   "outer": 0.3
   },
-  "note": "Foule dense en arc de cercle au sud-ouest de la Ka‘bah, le reste du Mataf et les bords nettement plus clairsemés, dalles visibles.",
+  "note": "Foule dense autour de la Ka‘bah qui tourne, avec bords et premiers plans clairsemés et dalles bien visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -213,6 +213,10 @@
    {
     "min": 501,
     "level": 0.62
+   },
+   {
+    "min": 511,
+    "level": 0.55
    }
   ]
  },
