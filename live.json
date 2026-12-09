@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 1081,
-  "level": 0.9,
-  "from": "18:00",
-  "to": "18:01",
-  "frames": 1,
+  "min": 1090,
+  "level": 0.75,
+  "from": "18:10",
+  "to": "18:10",
+  "frames": 6,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.9,
-   "outer": 0.88
+   "inner": 0.72,
+   "middle": 0.76,
+   "outer": 0.8
   },
-  "note": "Foule en ihram très dense et continue jusqu'aux arcades, sans dalles visibles ; une seule image exploitable, sans rangs de prière nets.",
+  "note": "Mataf dense vu en partie depuis les étages, foule compacte surtout vers les bords, sans rangs de prière visibles ; les images 4 et 5 sont identiques.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -445,6 +445,10 @@
    {
     "min": 1081,
     "level": 0.9
+   },
+   {
+    "min": 1090,
+    "level": 0.75
    }
   ]
  },
