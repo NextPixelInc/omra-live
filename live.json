@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 891,
-  "level": 0.7,
-  "from": "14:50",
-  "to": "14:51",
-  "frames": 4,
+  "min": 901,
+  "level": 0.76,
+  "from": "15:00",
+  "to": "15:01",
+  "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.72,
-   "outer": 0.5
+   "inner": 0.9,
+   "middle": 0.8,
+   "outer": 0.6
   },
-  "note": "Vue aérienne : foule dense autour de la Ka‘bah, bords du Mataf plus clairsemés, esplanade extérieure vide.",
+  "note": "Mataf très dense près de la Ka‘bah et à mi-distance, bords plus lâches avec des dalles dégagées à droite.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -369,6 +369,10 @@
    {
     "min": 891,
     "level": 0.7
+   },
+   {
+    "min": 901,
+    "level": 0.76
    }
   ]
  },
