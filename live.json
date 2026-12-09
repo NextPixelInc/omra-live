@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 1190,
+  "min": 1200,
   "level": 0.8,
-  "from": "19:50",
-  "to": "19:50",
+  "from": "20:00",
+  "to": "20:00",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
+   "inner": 0.88,
    "middle": 0.82,
-   "outer": 0.75
+   "outer": 0.7
   },
-  "note": "Mataf très dense, foule compacte en blanc sur toute l'esplanade, avec un peu plus d'air près du Hijr et sur les bords du premier plan.",
+  "note": "Mataf très dense autour de la Ka‘bah et sur toute l'esplanade, avec seulement un couloir dégagé sur le bord gauche ; la foule circule en tawaf.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -488,6 +488,10 @@
    },
    {
     "min": 1190,
+    "level": 0.8
+   },
+   {
+    "min": 1200,
     "level": 0.8
    }
   ]
