@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 365,
-  "level": 0.8,
-  "from": "06:04",
-  "to": "06:05",
+  "min": 370,
+  "level": 0.75,
+  "from": "06:10",
+  "to": "06:10",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.8,
-   "outer": 0.72
+   "outer": 0.75
   },
-  "note": "Vue aérienne de nuit : Mataf plein de pèlerins en mouvement autour de la Ka‘bah, bords un peu plus clairsemés, rangs de prière visibles seulement dans les cours",
+  "note": "Seul un coin du Mataf est visible en bas à droite, avec une foule dense en blanc sous les arcades, tandis que les esplanades extérieures sont plus aérées.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -161,6 +159,10 @@
    {
     "min": 365,
     "level": 0.8
+   },
+   {
+    "min": 370,
+    "level": 0.75
    }
   ]
  },
