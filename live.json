@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 1100,
-  "level": 0.78,
-  "from": "18:20",
-  "to": "18:20",
+  "min": 1110,
+  "level": 0.88,
+  "from": "18:30",
+  "to": "18:30",
   "frames": 6,
   "rings": {
-   "middle": 0.85,
-   "outer": 0.6
+   "inner": 0.88,
+   "middle": 0.92,
+   "outer": 0.8
   },
-  "note": "Vue en hauteur : foule très dense et compacte à droite, bords et premier plan à gauche plus clairsemés avec des fidèles assis ou dispersés, et une allée dégagée",
+  "note": "Mataf très dense, foule compacte jusqu'aux bords, avec un petit espace dégagé juste au pied de la Ka‘bah, vue plongeante, tous les plans montrent le même niveau",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -452,6 +453,10 @@
    {
     "min": 1100,
     "level": 0.78
+   },
+   {
+    "min": 1110,
+    "level": 0.88
    }
   ]
  },
