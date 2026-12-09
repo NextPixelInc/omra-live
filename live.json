@@ -1,18 +1,16 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 1051,
-  "level": 0.8,
-  "from": "17:30",
-  "to": "17:31",
-  "frames": 6,
+  "min": 1065,
+  "level": 0.9,
+  "from": "17:44",
+  "to": "17:45",
+  "frames": 2,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.8,
-   "outer": 0.7
+   "inner": 0.9
   },
-  "note": "Mataf très dense autour de la Ka‘bah, foule en mouvement circulaire, avec quelques dalles visibles au premier plan à gauche et sur les bords.",
-  "prayer": false,
+  "note": "Pèlerins en ihram serrés épaule contre épaule contre le drap de la Ka‘bah, dalles invisibles, tous immobiles en prière.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -433,6 +431,10 @@
    {
     "min": 1051,
     "level": 0.8
+   },
+   {
+    "min": 1065,
+    "level": 0.9
    }
   ]
  },
