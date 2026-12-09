@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 750,
-  "level": 0.8,
-  "from": "12:30",
-  "to": "12:30",
-  "frames": 6,
+  "min": 760,
+  "level": 0.5,
+  "from": "12:40",
+  "to": "12:40",
+  "frames": 4,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.82,
-   "outer": 0.7
+   "inner": 0.7,
+   "middle": 0.5,
+   "outer": 0.3
   },
-  "note": "Mataf plein de fidèles alignés en rangs de prière concentriques, très denses côté gauche et devant, avec des zones dégagées à droite de la Ka‘bah qui s'élargiss",
-  "prayer": true,
+  "note": "Vue aérienne : foule dense autour de la Ka‘bah, devenant plus clairsemée vers les bords du Mataf où les dalles blanches restent bien visibles.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -313,6 +313,10 @@
    {
     "min": 750,
     "level": 0.8
+   },
+   {
+    "min": 760,
+    "level": 0.5
    }
   ]
  },
