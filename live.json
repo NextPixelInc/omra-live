@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 1090,
-  "level": 0.75,
-  "from": "18:10",
-  "to": "18:10",
+  "min": 1100,
+  "level": 0.78,
+  "from": "18:20",
+  "to": "18:20",
   "frames": 6,
   "rings": {
-   "inner": 0.72,
-   "middle": 0.76,
-   "outer": 0.8
+   "middle": 0.85,
+   "outer": 0.6
   },
-  "note": "Mataf dense vu en partie depuis les étages, foule compacte surtout vers les bords, sans rangs de prière visibles ; les images 4 et 5 sont identiques.",
+  "note": "Vue en hauteur : foule très dense et compacte à droite, bords et premier plan à gauche plus clairsemés avec des fidèles assis ou dispersés, et une allée dégagée",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -449,6 +448,10 @@
    {
     "min": 1090,
     "level": 0.75
+   },
+   {
+    "min": 1100,
+    "level": 0.78
    }
   ]
  },
