@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 590,
-  "level": 0.62,
-  "from": "09:50",
-  "to": "09:50",
+  "min": 600,
+  "level": 0.2,
+  "from": "10:00",
+  "to": "10:00",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.65,
-   "outer": 0.35
+   "middle": 0.22,
+   "outer": 0.15
   },
-  "note": "Foule dense autour de la Ka‘bah qui tourne, devenant plus clairsemée vers les bords où les dalles sont bien visibles.",
+  "note": "Esplanade clairsemée en vue aérienne, dalles bien visibles, fidèles dispersés qui marchent, bords presque vides ; la Ka‘bah n'apparaît pas.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -249,6 +248,10 @@
    {
     "min": 590,
     "level": 0.62
+   },
+   {
+    "min": 600,
+    "level": 0.2
    }
   ]
  },
