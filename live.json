@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 1341,
-  "level": 0.78,
-  "from": "22:20",
-  "to": "22:21",
-  "frames": 5,
+  "min": 1351,
+  "level": 0.72,
+  "from": "22:30",
+  "to": "22:31",
+  "frames": 6,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.8,
-   "outer": 0.62
+   "inner": 0.65,
+   "middle": 0.75,
+   "outer": 0.72
   },
-  "note": "Mataf très dense autour de la Ka‘bah, avec des bords un peu plus lâches et quelques dalles visibles en périphérie ; la foule tourne.",
+  "note": "Plan fixe de la Ka‘bah à travers les arcades : foule dense et compacte au premier plan à gauche et sur la droite, base de la Ka‘bah en partie masquée, sans chan",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -549,6 +549,10 @@
    {
     "min": 1341,
     "level": 0.78
+   },
+   {
+    "min": 1351,
+    "level": 0.72
    }
   ]
  },
