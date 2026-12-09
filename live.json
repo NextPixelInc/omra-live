@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 944,
-  "level": 0.5,
-  "from": "15:44",
-  "to": "15:44",
+  "min": 950,
+  "level": 0.68,
+  "from": "15:50",
+  "to": "15:50",
   "frames": 6,
   "rings": {
-   "middle": 0.55,
-   "outer": 0.45
+   "inner": 0.9,
+   "middle": 0.6,
+   "outer": 0.35
   },
-  "note": "Vue sur le bord du Mataf depuis le côté du bâtiment : foule modérée qui circule, dalles visibles par endroits, zones plus denses près de la structure octogonale",
+  "note": "Foule très dense au pied de la Ka‘bah et à gauche, plus clairsemée vers le centre, avec des dalles bien visibles sur la droite et les bords.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -388,6 +389,10 @@
    {
     "min": 944,
     "level": 0.5
+   },
+   {
+    "min": 950,
+    "level": 0.68
    }
   ]
  },
