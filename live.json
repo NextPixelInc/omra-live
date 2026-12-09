@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 741,
-  "level": 0.85,
-  "from": "12:20",
-  "to": "12:21",
+  "min": 750,
+  "level": 0.8,
+  "from": "12:30",
+  "to": "12:30",
   "frames": 6,
   "rings": {
-   "inner": 0.72,
-   "middle": 0.85,
-   "outer": 0.9
+   "inner": 0.85,
+   "middle": 0.82,
+   "outer": 0.7
   },
-  "note": "Mataf plein jusqu'aux bords, foule serrée en blanc ; d'abord en circulation autour de la Ka‘bah, puis en rangs compacts vus en plongée.",
+  "note": "Mataf plein de fidèles alignés en rangs de prière concentriques, très denses côté gauche et devant, avec des zones dégagées à droite de la Ka‘bah qui s'élargiss",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -309,6 +309,10 @@
    {
     "min": 741,
     "level": 0.85
+   },
+   {
+    "min": 750,
+    "level": 0.8
    }
   ]
  },
