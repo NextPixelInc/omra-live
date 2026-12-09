@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 291,
-  "level": 0.72,
-  "from": "04:50",
-  "to": "04:51",
+  "min": 300,
+  "level": 0.88,
+  "from": "05:00",
+  "to": "05:00",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.75,
-   "outer": 0.55
+   "inner": 0.9,
+   "middle": 0.9,
+   "outer": 0.85
   },
-  "note": "Mataf dense autour de la Ka‘bah, avec des bords plus lâches et des dalles visibles côté extérieur. Les rangs de prière sont dans les cours alentour, pas sur le ",
-  "prayer": false,
+  "note": "Mataf saturé de fidèles en blanc, disposés en rangs concentriques serrés autour de la Ka‘bah, avec quelques petits vides en bas à gauche vers la fin.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -133,6 +133,10 @@
    {
     "min": 291,
     "level": 0.72
+   },
+   {
+    "min": 300,
+    "level": 0.88
    }
   ]
  },
