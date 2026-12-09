@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 400,
-  "level": 0.78,
-  "from": "06:40",
-  "to": "06:40",
+  "min": 410,
+  "level": 0.8,
+  "from": "06:50",
+  "to": "06:50",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.8,
-   "outer": 0.7
+   "middle": 0.85,
+   "outer": 0.68
   },
-  "note": "Vue aérienne de nuit : on n'aperçoit que le coin droit du Mataf, très dense autour de la Ka‘bah et encore bien rempli vers les bords, alors que les rangées de p",
-  "prayer": false,
+  "note": "Vue large du Mataf : foule très compacte à gauche, fidèles inclinés en rangs de prière, tandis que le côté droit est plus dégagé avec des personnes assises.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -173,6 +172,10 @@
    {
     "min": 400,
     "level": 0.78
+   },
+   {
+    "min": 410,
+    "level": 0.8
    }
   ]
  },
