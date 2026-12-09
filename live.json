@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-09",
-  "min": 1070,
-  "level": 0.88,
-  "from": "17:50",
-  "to": "17:50",
-  "frames": 6,
+  "min": 1081,
+  "level": 0.9,
+  "from": "18:00",
+  "to": "18:01",
+  "frames": 1,
   "rings": {
    "inner": 0.9,
    "middle": 0.9,
-   "outer": 0.85
+   "outer": 0.88
   },
-  "note": "Mataf plein, fidèles en rangs concentriques serrés autour de la Ka‘bah jusqu'aux bords, sans dalle visible.",
-  "prayer": true,
+  "note": "Foule en ihram très dense et continue jusqu'aux arcades, sans dalles visibles ; une seule image exploitable, sans rangs de prière nets.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -441,6 +441,10 @@
    {
     "min": 1070,
     "level": 0.88
+   },
+   {
+    "min": 1081,
+    "level": 0.9
    }
   ]
  },
