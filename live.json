@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 940,
-  "level": 0.85,
-  "from": "15:40",
-  "to": "15:40",
+  "min": 951,
+  "level": 0.72,
+  "from": "15:50",
+  "to": "15:51",
   "frames": 6,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.88,
-   "outer": 0.75
+   "inner": 0.85,
+   "middle": 0.75,
+   "outer": 0.6
   },
-  "note": "Fidèles en rangs de prière serrés (prière du Asr) tout autour de la Ka‘bah, dalles visibles seulement dans quelques zones dégagées au fond et près du Hijr, bord",
-  "prayer": true,
+  "note": "Mataf dense autour de la Ka‘bah et sur la gauche, avec des bords et des zones à droite plus dégagés.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -69,6 +69,10 @@
    {
     "min": 940,
     "level": 0.85
+   },
+   {
+    "min": 951,
+    "level": 0.72
    }
   ]
  },
