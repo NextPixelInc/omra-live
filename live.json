@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 1061,
-  "level": 0.82,
-  "from": "17:40",
-  "to": "17:41",
+  "min": 1070,
+  "level": 0.93,
+  "from": "17:50",
+  "to": "17:50",
   "frames": 4,
   "rings": {
-   "inner": 0.92,
-   "middle": 0.83,
-   "outer": 0.72
+   "inner": 0.95,
+   "middle": 0.94,
+   "outer": 0.9
   },
-  "note": "Mataf très dense, fidèles assis en cercles serrés autour de la Ka‘bah avant l'adhan du Maghrib, foule pleine jusqu'aux bords avec quelques passants qui marchent",
-  "prayer": false,
+  "note": "Mataf saturé de fidèles en rangs concentriques serrés pour la prière du Maghrib, dalles invisibles jusqu'aux bords et aux étages.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -117,6 +117,10 @@
    {
     "min": 1061,
     "level": 0.82
+   },
+   {
+    "min": 1070,
+    "level": 0.93
    }
   ]
  },
