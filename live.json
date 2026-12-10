@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 1171,
-  "level": 0.92,
-  "from": "19:30",
-  "to": "19:31",
-  "frames": 5,
+  "min": 1181,
+  "level": 0.78,
+  "from": "19:40",
+  "to": "19:41",
+  "frames": 6,
   "rings": {
-   "inner": 0.94,
-   "middle": 0.92,
-   "outer": 0.88
+   "middle": 0.8,
+   "outer": 0.72
   },
-  "note": "Mataf plein jusqu'aux bords, fidèles serrés en rangs de prière (debout puis en prosternation) autour de la Ka‘bah, sans dalle visible.",
-  "prayer": true,
+  "note": "Plan large de l'esplanade, très dense au centre et à droite, avec des bords et des premiers plans un peu plus lâches. La Ka‘bah n'est pas visible.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -161,6 +160,10 @@
    {
     "min": 1171,
     "level": 0.92
+   },
+   {
+    "min": 1181,
+    "level": 0.78
    }
   ]
  },
