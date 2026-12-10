@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 1131,
+  "min": 1141,
   "level": 0.85,
-  "from": "18:50",
-  "to": "18:51",
+  "from": "19:00",
+  "to": "19:01",
   "frames": 6,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.88,
-   "outer": 0.78
+   "inner": 0.85,
+   "middle": 0.87,
+   "outer": 0.82
   },
-  "note": "Mataf très dense et plein au premier plan, avec quelques zones plus claires au fond et à droite.",
+  "note": "Mataf très dense, foule compacte sur toute l'esplanade jusqu'aux bords, avec quelques zones un peu plus claires au premier plan à droite.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -144,6 +144,10 @@
    },
    {
     "min": 1131,
+    "level": 0.85
+   },
+   {
+    "min": 1141,
     "level": 0.85
    }
   ]
