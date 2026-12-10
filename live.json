@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 1351,
-  "level": 0.82,
-  "from": "22:30",
-  "to": "22:31",
+  "min": 1361,
+  "level": 0.88,
+  "from": "22:40",
+  "to": "22:41",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.83,
-   "outer": 0.75
+   "inner": 0.9,
+   "middle": 0.9,
+   "outer": 0.82
   },
-  "note": "Mataf très dense vu en plongée, foule compacte jusqu'aux abords des galeries, avec quelques zones un peu plus lâches côté gauche et près des escaliers.",
+  "note": "Mataf très dense sur les six images, foule compacte jusqu'aux bords avec seulement quelques dalles visibles en bordure gauche, et les étages du fond occupés.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -233,6 +233,10 @@
    {
     "min": 1351,
     "level": 0.82
+   },
+   {
+    "min": 1361,
+    "level": 0.88
    }
   ]
  },
