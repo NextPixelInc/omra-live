@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 1381,
-  "level": 0.88,
-  "from": "23:00",
-  "to": "23:01",
+  "min": 1391,
+  "level": 0.85,
+  "from": "23:10",
+  "to": "23:11",
   "frames": 6,
   "rings": {
    "inner": 0.9,
-   "middle": 0.9,
-   "outer": 0.85
+   "middle": 0.86,
+   "outer": 0.8
   },
-  "note": "Mataf plein jusqu'aux bords, foule compacte de la Ka‘bah aux galeries, sans dalles visibles et avec des fidèles aux balcons.",
-  "prayer": true,
+  "note": "Mataf plein, foule compacte autour de la Ka‘bah et jusqu'aux bords, avec un parvis extérieur à droite plus clairsemé.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -245,6 +245,10 @@
    {
     "min": 1381,
     "level": 0.88
+   },
+   {
+    "min": 1391,
+    "level": 0.85
    }
   ]
  },
