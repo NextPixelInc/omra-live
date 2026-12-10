@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 1051,
-  "level": 0.84,
-  "from": "17:30",
-  "to": "17:31",
-  "frames": 6,
+  "min": 1061,
+  "level": 0.82,
+  "from": "17:40",
+  "to": "17:41",
+  "frames": 4,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.85,
-   "outer": 0.8
+   "inner": 0.92,
+   "middle": 0.83,
+   "outer": 0.72
   },
-  "note": "Mataf très dense et plein jusqu'aux bords, foule en arcs concentriques autour de la Ka‘bah, avec seulement un couloir dégagé sur la gauche des plans larges.",
+  "note": "Mataf très dense, fidèles assis en cercles serrés autour de la Ka‘bah avant l'adhan du Maghrib, foule pleine jusqu'aux bords avec quelques passants qui marchent",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -113,6 +113,10 @@
    {
     "min": 1051,
     "level": 0.84
+   },
+   {
+    "min": 1061,
+    "level": 0.82
    }
   ]
  },
