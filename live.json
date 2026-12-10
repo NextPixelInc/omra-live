@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 11,
-  "level": 0.74,
-  "from": "00:10",
-  "to": "00:11",
+  "min": 21,
+  "level": 0.72,
+  "from": "00:20",
+  "to": "00:21",
   "frames": 6,
   "rings": {
-   "middle": 0.8,
-   "outer": 0.66
+   "inner": 0.85,
+   "middle": 0.75,
+   "outer": 0.55
   },
-  "note": "Foule dense en marche sur le Mataf, très compacte à mi-distance, plus aérée sur les bords avec quelques dalles visibles près des barrières.",
+  "note": "Mataf très dense autour de la Ka‘bah et à mi-distance, avec des bords plus clairsemés et l'esplanade extérieure dégagée, vue de nuit en plongée.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -24,6 +25,10 @@
    {
     "min": 11,
     "level": 0.74
+   },
+   {
+    "min": 21,
+    "level": 0.72
    }
   ]
  },
