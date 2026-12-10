@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 860,
-  "level": 0.7,
-  "from": "14:20",
-  "to": "14:20",
-  "frames": 6,
+  "min": 871,
+  "level": 0.65,
+  "from": "14:30",
+  "to": "14:31",
+  "frames": 3,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.7,
-   "outer": 0.5
+   "outer": 0.65
   },
-  "note": "Mataf dense côté bas et gauche, plus clairsemé vers le haut et les bords, avec des dalles visibles, et la foule semble plus compacte au fil des images.",
+  "note": "Seule la périphérie du Mataf est visible (pèlerins en ihram qui marchent, assez dense sur l'image 3, plus aéré sur les images 1-2) ; la Ka‘bah n'apparaît pas et",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -37,6 +35,10 @@
    {
     "min": 860,
     "level": 0.7
+   },
+   {
+    "min": 871,
+    "level": 0.65
    }
   ]
  },
