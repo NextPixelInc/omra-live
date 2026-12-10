@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 1231,
-  "level": 0.76,
-  "from": "20:30",
-  "to": "20:31",
-  "frames": 4,
+  "min": 1241,
+  "level": 0.85,
+  "from": "20:40",
+  "to": "20:41",
+  "frames": 6,
   "rings": {
-   "outer": 0.76
+   "inner": 0.85,
+   "middle": 0.87,
+   "outer": 0.82
   },
-  "note": "Seul le bord extérieur du Mataf apparaît en bas du cadre : foule blanche très compacte, sans dalles visibles, qui s'épaissit au fil des images ; la Ka‘bah et le",
+  "note": "Mataf très dense, foule compacte jusqu'aux bords et sans dalles visibles, galeries des étages occupées mais pas saturées.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -183,6 +185,10 @@
    {
     "min": 1231,
     "level": 0.76
+   },
+   {
+    "min": 1241,
+    "level": 0.85
    }
   ]
  },
