@@ -8,7 +8,7 @@ import datetime, html, json, pathlib, re, shutil, subprocess, sys, tempfile, tim
 
 HERE = pathlib.Path(__file__).parent
 OUT = HERE / "live.json"
-DIRECT = "http://m.live.net.sa:1935/live/quran/gmswf.m3u8"  # Quran TV, direct de la Mosquée sacrée, flux du diffuseur saoudien
+DIRECT = "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8"  # Quran TV, direct de la Mosquée sacrée (diffusion Globecast ; l'ancien flux m.live.net.sa répond 404 depuis le 10 déc. 2026)
 YOUTUBE = "https://www.youtube.com/channel/UCos52azQNBgW63_9uDJoPDA/live"  # la même chaîne, en secours : YouTube refuse les machines des hébergeurs
 IMAMS = "https://thegatetoharamain.com/weekly-schedule-for-the-imams-of-the-two-holy-mosques-in-makkah-and-madina/"  # planning des imams de la semaine, avec le tableau du jour
 FRAMES = 6  # une image toutes les 10 s : la régie change de caméra, plusieurs plans valent mieux qu'un
