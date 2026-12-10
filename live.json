@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 1031,
-  "level": 0.7,
-  "from": "17:10",
-  "to": "17:11",
+  "min": 1041,
+  "level": 0.92,
+  "from": "17:20",
+  "to": "17:21",
   "frames": 6,
   "rings": {
-   "inner": 0.82,
-   "middle": 0.7,
-   "outer": 0.55
+   "inner": 0.85,
+   "middle": 0.93,
+   "outer": 0.93
   },
-  "note": "Vue aérienne : le Mataf, en partie masqué par les minarets, est dense autour de la Ka‘bah avec des bords plus clairsemés et des dalles claires visibles ; les ra",
-  "prayer": false,
+  "note": "Mataf saturé de fidèles en blanc jusqu'aux bords du cadre, seul un petit cercle dégagé au pied de la Ka‘bah, foule disposée en arcs concentriques à l'arrêt.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -105,6 +105,10 @@
    {
     "min": 1031,
     "level": 0.7
+   },
+   {
+    "min": 1041,
+    "level": 0.92
    }
   ]
  },
