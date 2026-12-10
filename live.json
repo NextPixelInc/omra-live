@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 1001,
+  "min": 1011,
   "level": 0.88,
-  "from": "16:40",
-  "to": "16:41",
-  "frames": 6,
+  "from": "16:50",
+  "to": "16:51",
+  "frames": 4,
   "rings": {
-   "inner": 0.95,
-   "middle": 0.92,
+   "inner": 0.92,
+   "middle": 0.9,
    "outer": 0.8
   },
-  "note": "Mataf saturé de fidèles jusqu'aux bords, seules quelques dalles libres à droite en bas, étages bien remplis.",
+  "note": "Mataf saturé de fidèles en blanc jusqu'aux abords de la Ka‘bah, avec seulement quelques dalles dégagées sur le bord droit.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -92,6 +92,10 @@
    },
    {
     "min": 1001,
+    "level": 0.88
+   },
+   {
+    "min": 1011,
     "level": 0.88
    }
   ]
