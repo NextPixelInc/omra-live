@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 61,
-  "level": 0.88,
-  "from": "01:00",
-  "to": "01:01",
+  "min": 71,
+  "level": 0.84,
+  "from": "01:10",
+  "to": "01:11",
   "frames": 6,
   "rings": {
-   "inner": 0.95,
-   "middle": 0.9,
-   "outer": 0.7
+   "middle": 0.86,
+   "outer": 0.8
   },
-  "note": "Mataf quasi saturé près de la Ka‘bah et en premier plan, avec un bord droit un peu plus lâche où l'on voit des dalles et des gens qui marchent.",
+  "note": "Mataf vu en plongée, foule compacte en ihram blanc jusqu'au premier plan, avec un peu plus d'air à droite près des barrières.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -45,6 +44,10 @@
    {
     "min": 61,
     "level": 0.88
+   },
+   {
+    "min": 71,
+    "level": 0.84
    }
   ]
  },
