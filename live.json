@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 930,
-  "level": 0.75,
-  "from": "15:30",
-  "to": "15:30",
+  "min": 940,
+  "level": 0.85,
+  "from": "15:40",
+  "to": "15:40",
   "frames": 6,
   "rings": {
-   "inner": 0.6,
-   "middle": 0.82,
-   "outer": 0.8
+   "inner": 0.9,
+   "middle": 0.88,
+   "outer": 0.75
   },
-  "note": "Fidèles en rangs de prière serrés autour de la Ka‘bah, allée dégagée devant la porte et dalles visibles côté haut, bords et étages bien remplis.",
+  "note": "Fidèles en rangs de prière serrés (prière du Asr) tout autour de la Ka‘bah, dalles visibles seulement dans quelques zones dégagées au fond et près du Hijr, bord",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -65,6 +65,10 @@
    {
     "min": 930,
     "level": 0.75
+   },
+   {
+    "min": 940,
+    "level": 0.85
    }
   ]
  },
