@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 991,
+  "min": 1001,
   "level": 0.88,
-  "from": "16:30",
-  "to": "16:31",
+  "from": "16:40",
+  "to": "16:41",
   "frames": 6,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.88,
-   "outer": 0.85
+   "inner": 0.95,
+   "middle": 0.92,
+   "outer": 0.8
   },
-  "note": "Mataf saturé : une masse compacte de fidèles couvre toute l'esplanade jusqu'aux bords, sans dalles visibles, avec du monde aussi aux balcons.",
+  "note": "Mataf saturé de fidèles jusqu'aux bords, seules quelques dalles libres à droite en bas, étages bien remplis.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -88,6 +88,10 @@
    },
    {
     "min": 991,
+    "level": 0.88
+   },
+   {
+    "min": 1001,
     "level": 0.88
    }
   ]
