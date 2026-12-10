@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 1,
-  "level": 0.88,
-  "from": "00:00",
-  "to": "00:01",
+  "min": 11,
+  "level": 0.74,
+  "from": "00:10",
+  "to": "00:11",
   "frames": 6,
   "rings": {
-   "middle": 0.88,
-   "outer": 0.9
+   "middle": 0.8,
+   "outer": 0.66
   },
-  "note": "Foule très dense, plein jusqu'aux bords et jusqu'au pied des galeries, avec du monde aux étages ; la Ka‘bah n'est pas visible, et la foule semble à l'arrêt, pro",
-  "prayer": true,
+  "note": "Foule dense en marche sur le Mataf, très compacte à mi-distance, plus aérée sur les bords avec quelques dalles visibles près des barrières.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -20,6 +20,10 @@
    {
     "min": 1,
     "level": 0.88
+   },
+   {
+    "min": 11,
+    "level": 0.74
    }
   ]
  },
