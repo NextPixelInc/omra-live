@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-10",
-  "min": 1021,
-  "level": 0.62,
-  "from": "17:00",
-  "to": "17:01",
+  "min": 1031,
+  "level": 0.7,
+  "from": "17:10",
+  "to": "17:11",
   "frames": 6,
   "rings": {
-   "middle": 0.68,
+   "inner": 0.82,
+   "middle": 0.7,
    "outer": 0.55
   },
-  "note": "Esplanade vue en plongée avec foule assise dense au centre et à droite, dalles dégagées à gauche et sur les bords ; la Ka‘bah n'est pas visible.",
-  "prayer": true,
+  "note": "Vue aérienne : le Mataf, en partie masqué par les minarets, est dense autour de la Ka‘bah avec des bords plus clairsemés et des dalles claires visibles ; les ra",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -100,6 +101,10 @@
    {
     "min": 1021,
     "level": 0.62
+   },
+   {
+    "min": 1031,
+    "level": 0.7
    }
   ]
  },
