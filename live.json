@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 251,
-  "level": 0.92,
-  "from": "04:10",
-  "to": "04:11",
+  "min": 261,
+  "level": 0.86,
+  "from": "04:20",
+  "to": "04:21",
   "frames": 6,
   "rings": {
-   "inner": 0.95,
-   "middle": 0.93,
-   "outer": 0.86
+   "inner": 0.88,
+   "middle": 0.86,
+   "outer": 0.82
   },
-  "note": "Mataf saturé de fidèles jusque sous les arcades, avec un petit bout de dalle dégagé à droite ; la foule semble immobile pendant la récitation.",
-  "prayer": true,
+  "note": "Mataf très dense et plein jusqu'aux bords, foule compacte autour de la Ka‘bah, avec des rangs assis plus ordonnés sur la gauche.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -121,6 +121,10 @@
    {
     "min": 251,
     "level": 0.92
+   },
+   {
+    "min": 261,
+    "level": 0.86
    }
   ]
  },
