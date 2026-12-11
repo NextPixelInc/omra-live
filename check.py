@@ -141,6 +141,17 @@ def keep(new, post=None):
         UNSENT.write_text(json.dumps(full[-2000:], ensure_ascii=False))
 
 
+def beat():
+    """Signe de vie envoyé au serveur à chaque passage, relevé réussi ou non : sans lui pendant 25 min, le serveur relance le robot (`watchRobot`)."""
+    key = os.environ.get("CROWD_KEY")
+    if not key:
+        return
+    try:
+        urllib.request.urlopen(urllib.request.Request(SERVER + "/crowd/beat", b"", {"X-Crowd-Key": key}), timeout=15)
+    except OSError as e:
+        print("signe de vie non envoyé,", e, flush=True)
+
+
 def self_check():
     t = datetime.datetime(2026, 11, 13, 13, 30)
     a = {"usable": 4, "level": 0.74, "rings": {"inner": 0.9, "middle": 0.7, "outer": None}, "note": "Mataf dense", "prayer": False}
@@ -160,6 +171,8 @@ def self_check():
 
 def main():
     self_check()
+    if "--dry" not in sys.argv:
+        beat()
     makkah = lambda: datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=3)
     dir = pathlib.Path(tempfile.mkdtemp(prefix="omra-live-"))
     try:
