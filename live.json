@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 1255,
-  "level": 0.85,
-  "from": "20:54",
-  "to": "20:55",
+  "min": 1261,
+  "level": 0.68,
+  "from": "21:00",
+  "to": "21:01",
   "frames": 6,
   "rings": {
-   "inner": 0.82,
-   "middle": 0.87,
-   "outer": 0.85
+   "inner": 0.88,
+   "middle": 0.68,
+   "outer": 0.4
   },
-  "note": "Mataf très dense, foule compacte sur toute l'esplanade jusqu'aux bords, seul un petit espace dégagé au pied de la Ka‘bah ; la foule tourne en tawaf.",
+  "note": "Foule très dense près de la Ka‘bah, qui se desserre vers le premier plan et le côté gauche où les dalles apparaissent.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -409,6 +409,10 @@
    {
     "min": 1255,
     "level": 0.85
+   },
+   {
+    "min": 1261,
+    "level": 0.68
    }
   ]
  },
