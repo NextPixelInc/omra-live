@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 761,
-  "level": 0.88,
-  "from": "12:40",
-  "to": "12:41",
-  "frames": 5,
+  "min": 775,
+  "level": 0.8,
+  "from": "12:54",
+  "to": "12:55",
+  "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.92,
-   "outer": 0.88
+   "inner": 0.88,
+   "middle": 0.82,
+   "outer": 0.72
   },
-  "note": "Mataf plein jusqu'aux bords, fidèles assis en rangs concentriques serrés pour la khutbah du vendredi, seul un espace dégagé près de la Ka‘bah ; étages et abords",
-  "prayer": true,
+  "note": "Mataf très dense, plein jusqu'aux arcades, avec un peu plus d'espace sur la rampe en bas à droite ; la foule tourne autour de la Ka‘bah.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -213,6 +213,10 @@
    {
     "min": 761,
     "level": 0.88
+   },
+   {
+    "min": 775,
+    "level": 0.8
    }
   ]
  },
