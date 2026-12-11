@@ -2,15 +2,18 @@
 """Relevé d'affluence au Mataf : capture le direct télévisé de Makkah, fait estimer la foule sur les images, met à jour live.json.
 
 Lancé toutes les 10 min par GitHub Actions (.github/workflows/releve.yml), sans aucun ordinateur allumé. `check.py --dry` : live.json n'est pas modifié.
+Chaque relevé est aussi envoyé au serveur de l'app (`keep`), qui le garde pour toujours : live.json ne contient que le jour en cours.
 live.json : {"now": dernier relevé, "day": {"date", "points": [{"min", "level"}]}, "imams": {"date", "fajr", …, "isha"}} — les formes que lit web/index.html (obs, obsDay, imamDay).
 """
-import datetime, html, json, pathlib, re, shutil, subprocess, sys, tempfile, time, urllib.request
+import datetime, html, json, os, pathlib, re, shutil, subprocess, sys, tempfile, time, urllib.request
 
 HERE = pathlib.Path(__file__).parent
 OUT = HERE / "live.json"
 DIRECT = "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8"  # Quran TV, direct de la Mosquée sacrée (diffusion Globecast ; l'ancien flux m.live.net.sa répond 404 depuis le 10 déc. 2026)
 YOUTUBE = "https://www.youtube.com/channel/UCos52azQNBgW63_9uDJoPDA/live"  # la même chaîne, en secours : YouTube refuse les machines des hébergeurs
 IMAMS = "https://thegatetoharamain.com/weekly-schedule-for-the-imams-of-the-two-holy-mosques-in-makkah-and-madina/"  # planning des imams de la semaine, avec le tableau du jour
+SERVER = "https://mataf-next-pixel-9213f6cb206c.herokuapp.com"  # serveur de l'app : garde tous les relevés, jour par jour (POST /crowd/readings, clé CROWD_KEY)
+UNSENT = HERE / ".unsent.json"  # relevés entiers que le serveur n'a pas encore reçus (hors git)
 FRAMES = 6  # une image toutes les 10 s : la régie change de caméra, plusieurs plans valent mieux qu'un
 tool = lambda name: shutil.which(name) or "/opt/homebrew/bin/" + name  # launchd (Mac) n'a pas le PATH du terminal
 
@@ -107,6 +110,37 @@ def merge(old, a, start, end):
     return {"now": now, "day": day}
 
 
+def batch(new, unsent):
+    """Ce qu'on envoie au serveur : les relevés entiers en attente et celui du moment, puis la courbe du jour en simples points (le serveur ne s'en sert que pour les minutes qu'il n'a pas)."""
+    full = {(r["date"], r["min"]): r for r in unsent + ([new["now"]] if new.get("now") else [])}
+    day = new.get("day") or {}
+    return list(full.values()), [{"date": day["date"], "min": p["min"], "level": p["level"]} for p in day.get("points", []) if (day["date"], p["min"]) not in full]
+
+
+def keep(new, post=None):
+    """Envoie les relevés au serveur de l'app. Un envoi manqué n'arrête rien : les relevés entiers attendent dans UNSENT et repartent au passage suivant."""
+    key = os.environ.get("CROWD_KEY")
+    if not key and not post:
+        return print("affluence : CROWD_KEY absente, relevé non gardé sur le serveur")
+    try:
+        unsent = json.loads(UNSENT.read_text())
+    except (OSError, ValueError):
+        unsent = []
+    full, points = batch(new, unsent)
+    if not full and not points:
+        return
+    def send(readings):
+        req = urllib.request.Request(SERVER + "/crowd/readings", json.dumps({"readings": readings}).encode(), {"Content-Type": "application/json", "X-Crowd-Key": key})
+        return json.loads(urllib.request.urlopen(req, timeout=60).read())
+    try:
+        r = (post or send)(full + points)
+        print("affluence gardée :", r.get("saved"), "nouveau(x),", r.get("total"), "en tout", flush=True)
+        UNSENT.unlink(missing_ok=True)
+    except (OSError, ValueError) as e:
+        print("affluence : envoi au serveur manqué,", e, flush=True)
+        UNSENT.write_text(json.dumps(full[-2000:], ensure_ascii=False))
+
+
 def self_check():
     t = datetime.datetime(2026, 11, 13, 13, 30)
     a = {"usable": 4, "level": 0.74, "rings": {"inner": 0.9, "middle": 0.7, "outer": None}, "note": "Mataf dense", "prayer": False}
@@ -118,6 +152,10 @@ def self_check():
     page = "<p>Makkah & Madinah. Fajr 5:14 AM To be led by Sheikh X</p><td>Fajr</td><td>Sheikh Dr. Al-Waleed Al-Shamsan</td><td>5:14 AM</td> Dhuhr Sheikh A Khayyat 12:06 PM Asr Sheikh B Baleelah 3:16 PM Maghrib Sheikh C 5:38 PM Isha Sheikh D 7:08 PM Madinah Fajr Sheikh Autre 5:20 AM"
     assert parse_imams(page, "2026-11-18") == {"date": "2026-11-18", "source": "The Gate to Haramain", "fajr": "Sheikh Dr. Al-Waleed Al-Shamsan", "dhuhr": "Sheikh A Khayyat", "asr": "Sheikh B Baleelah", "maghrib": "Sheikh C", "isha": "Sheikh D"}
     assert parse_imams("Fajr Sheikh Seul 5:14 AM", "x") is None
+    waiting = dict(m["now"], date="2026-11-12", min=5)
+    full, points = batch(m, [waiting, m["now"]])
+    assert full == [waiting, m["now"]] and points == [{"date": "2026-11-13", "min": 780, "level": 0.6}]  # le relevé du moment n'est pas envoyé deux fois
+    assert batch({}, []) == ([], [])
 
 
 def main():
@@ -130,19 +168,27 @@ def main():
             n = capture(dir)
             end = makkah()
             if n < 3:
-                return print(end.strftime("%Y-%m-%d %H:%M"), "direct indisponible :", n, "image(s)")
+                print(end.strftime("%Y-%m-%d %H:%M"), "direct indisponible :", n, "image(s)", flush=True)
+                return 2  # la boucle de releve.yml compte ces échecs : trois de suite et elle repart sur une autre machine
             a = analyse(dir, n)
             print(end.strftime("%Y-%m-%d %H:%M"), json.dumps(a, ensure_ascii=False), flush=True)
             if a["usable"] or attempt:
                 break
             time.sleep(180)  # la régie montre parfois le ciel ou la ville pendant une minute : un second essai un peu plus tard
-        old = json.loads(OUT.read_text()) if OUT.exists() else {}
+        try:
+            old = json.loads(OUT.read_text()) if OUT.exists() else {}
+        except ValueError:  # fichier abîmé (marques d'un conflit git) : on repart de zéro plutôt que de ne plus rien relever
+            print("live.json illisible, on repart d'un fichier vide", flush=True)
+            old = {}
         who = imams(old, end.strftime("%Y-%m-%d"))
         # aucune image du Mataf : on garde le relevé précédent, l'app retombe d'elle-même sur l'estimation après 2 h
         new = merge(old, a, start, end) or {k: old[k] for k in ("now", "day") if k in old}
         if who:
             new["imams"] = who
-        if new == old or "--dry" in sys.argv:
+        if "--dry" in sys.argv:
+            return
+        keep(new)  # même sans rien de neuf : c'est là que repartent les relevés qu'un passage précédent n'a pas pu envoyer
+        if new == old:
             return
         OUT.parent.mkdir(exist_ok=True)
         OUT.write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n")
@@ -157,4 +203,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main() or 0)

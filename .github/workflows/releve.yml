@@ -17,17 +17,23 @@ concurrency:
 jobs:
   releve:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 355
     env:
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      # clé du serveur de l'app, qui garde chaque relevé (la même que CROWD_KEY sur Heroku) ; sans elle les relevés ne sont que dans live.json
+      CROWD_KEY: ${{ secrets.CROWD_KEY }}
     steps:
       - name: Secret présent ?
         id: cle
         run: |
+          echo "debut=$(date +%s)" >> "$GITHUB_ENV"
           if [ -n "$CLAUDE_CODE_OAUTH_TOKEN$ANTHROPIC_API_KEY" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "Aucun secret : relevé laissé au Mac."; fi
+      # ref: main, pas le commit du déclenchement : une tâche qui a attendu son tour des heures partirait d'un vieux live.json
       - uses: actions/checkout@v4
         if: steps.cle.outputs.ok
+        with:
+          ref: main
       - name: Relevés
         if: steps.cle.outputs.ok
         run: |
@@ -35,17 +41,27 @@ jobs:
           npm install -g --silent @anthropic-ai/claude-code
           git config user.name "releve" && git config user.email "releve@users.noreply.github.com"
           fin=$(( $(date +%s) + 330 * 60 ))
+          rates=0
           while [ "$(date +%s)" -lt "$fin" ]; do
-            python3 check.py || echo "relevé manqué"
+            # toujours repartir de ce qui est publié : le 11 déc. 2026, une tâche partie d'un vieux commit a buté sur un conflit de fusion,
+            # live.json est resté avec les marques du conflit et plus aucun relevé n'est sorti pendant 4 h
+            git rebase --abort 2>/dev/null; timeout 90 git fetch -q origin main && git reset -q --hard origin/main || echo "dépôt non remis à jour"
+            # rien ne peut bloquer la boucle : un relevé qui dépasse 15 min est tué, une publication qui dépasse 90 s aussi
+            if timeout -k 10 900 python3 check.py; then rates=0; else rates=$((rates + 1)); echo "relevé manqué ($rates de suite)"; fi
             if ! git diff --quiet live.json; then
-              git commit -q -m "Relevé" live.json && git pull -q --rebase && git push -q || echo "publication manquée"
+              git commit -q -m "Relevé" live.json && timeout 90 git push -q origin HEAD:main || echo "publication manquée"
             fi
+            # direct injoignable ou analyse en panne trois fois de suite (30 min) : cette machine n'y arrive pas, la relance en prend une autre
+            if [ "$rates" -ge 3 ]; then echo "trois relevés manqués de suite : relance sur une autre machine"; break; fi
             # jusqu'à la dizaine de minutes suivante
             sleep $(( 600 - $(date +%s) % 600 ))
           done
-      # relance seulement après une boucle complète : un échec immédiat ne doit pas relancer en rafale (l'horaire planifié reprend la main)
+      # relance toujours, même après un échec (installation ratée, boucle tuée) : sans cela la chaîne s'arrête jusqu'au prochain passage planifié, des heures plus tard.
+      # Jamais en rafale : une tâche qui a duré moins de 10 min attend d'abord ses 10 min (le 26 nov. 2026, un échec relancé aussitôt a tout bloqué deux jours).
       - name: Relance
-        if: success() && steps.cle.outputs.ok
+        if: always() && !cancelled() && steps.cle.outputs.ok
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run releve.yml --ref main -R "$GITHUB_REPOSITORY"
+        run: |
+          reste=$(( 600 - ($(date +%s) - debut) )); [ "$reste" -gt 0 ] && sleep "$reste"
+          gh workflow run releve.yml --ref main -R "$GITHUB_REPOSITORY"
