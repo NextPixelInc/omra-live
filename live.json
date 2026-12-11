@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 321,
-  "level": 0.62,
-  "from": "05:20",
-  "to": "05:21",
-  "frames": 1,
+  "min": 331,
+  "level": 0.3,
+  "from": "05:30",
+  "to": "05:31",
+  "frames": 3,
   "rings": {
-   "inner": 0.4,
-   "middle": 0.62,
-   "outer": 0.82
+   "outer": 0.3
   },
-  "note": "Vue aérienne de nuit : dalles bien visibles autour de la Ka‘bah, foule compacte sur l'anneau extérieur et les bords.",
+  "note": "Seul le bord du Mataf est visible (images 1 à 3) : dalles largement dégagées, quelques groupes de fidèles et une foule plus compacte sur la droite ; la Ka‘bah n",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -149,6 +147,10 @@
    {
     "min": 321,
     "level": 0.62
+   },
+   {
+    "min": 331,
+    "level": 0.3
    }
   ]
  },
