@@ -1,16 +1,18 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 361,
+  "min": 371,
   "level": 0.8,
-  "from": "06:00",
-  "to": "06:01",
-  "frames": 1,
+  "from": "06:10",
+  "to": "06:11",
+  "frames": 6,
   "rings": {
-   "outer": 0.8
+   "inner": 0.72,
+   "middle": 0.82,
+   "outer": 0.85
   },
-  "note": "Plan de nuit sur les minarets ; seul le bord du Mataf apparaît en bas, rempli de fidèles en rangs serrés, la Ka‘bah et les anneaux intérieurs restant hors champ",
-  "prayer": true,
+  "note": "Mataf très dense, foule en mouvement jusqu'aux bords, avec seulement quelques dalles visibles au centre.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -162,6 +164,10 @@
    },
    {
     "min": 361,
+    "level": 0.8
+   },
+   {
+    "min": 371,
     "level": 0.8
    }
   ]
