@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 741,
-  "level": 0.88,
-  "from": "12:20",
-  "to": "12:21",
-  "frames": 2,
+  "min": 751,
+  "level": 0.95,
+  "from": "12:30",
+  "to": "12:31",
+  "frames": 1,
   "rings": {
-   "inner": 0.82,
-   "middle": 0.9,
-   "outer": 0.88
+   "inner": 0.95,
+   "middle": 0.95,
+   "outer": 0.93
   },
-  "note": "Mataf plein jusqu'aux bords, fidèles en rangs serrés pour la prière du vendredi, seul un couloir de dalles dégagé devant la Ka‘bah.",
+  "note": "Plan large du Mataf et des étages, saturé de fidèles serrés en rangs pour la prière du vendredi, sans dalle visible.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -205,6 +205,10 @@
    {
     "min": 741,
     "level": 0.88
+   },
+   {
+    "min": 751,
+    "level": 0.95
    }
   ]
  },
