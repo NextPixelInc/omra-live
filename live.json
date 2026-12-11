@@ -1,18 +1,16 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 1060,
-  "level": 0.82,
-  "from": "17:40",
-  "to": "17:40",
-  "frames": 3,
+  "min": 1070,
+  "level": 0.9,
+  "from": "17:50",
+  "to": "17:50",
+  "frames": 2,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.85,
-   "outer": 0.78
+   "middle": 0.9
   },
-  "note": "Mataf très dense autour de la Ka‘bah, avec des cercles de tawaf serrés et des bords un peu plus lâches, surtout en bas à droite ; vue éloignée moins serrée.",
-  "prayer": false,
+  "note": "Foule en ihram très serrée, alignée en rangs de prière (Maghrib), sans dalle visible ; vue rapprochée, on ne distingue ni la Ka‘bah ni les bords.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -333,6 +331,10 @@
    {
     "min": 1060,
     "level": 0.82
+   },
+   {
+    "min": 1070,
+    "level": 0.9
    }
   ]
  },
