@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 51,
-  "level": 0.85,
-  "from": "00:50",
-  "to": "00:51",
+  "min": 61,
+  "level": 0.2,
+  "from": "01:00",
+  "to": "01:01",
   "frames": 6,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.85,
-   "outer": 0.8
+   "outer": 0.2
   },
-  "note": "Mataf très dense, plein de fidèles en ihram jusqu'aux bords et sous les arcades, avec quelques espaces un peu plus lâches au premier plan ; la foule circule aut",
+  "note": "Vue en plongée sur l'esplanade côté bords du Mataf : foule clairsemée qui marche, dalles bien visibles, la Ka‘bah n'apparaît pas.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -41,6 +39,10 @@
    {
     "min": 51,
     "level": 0.85
+   },
+   {
+    "min": 61,
+    "level": 0.2
    }
   ]
  },
