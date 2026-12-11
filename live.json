@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 231,
-  "level": 0.88,
-  "from": "03:50",
-  "to": "03:51",
+  "min": 241,
+  "level": 0.9,
+  "from": "04:00",
+  "to": "04:01",
   "frames": 6,
   "rings": {
-   "inner": 0.92,
-   "middle": 0.88,
-   "outer": 0.84
+   "inner": 0.93,
+   "middle": 0.9,
+   "outer": 0.85
   },
-  "note": "Mataf saturé de monde, de la Ka‘bah jusqu'aux bords et aux rampes, sans dalles visibles ; la foule semble en circulation, pas en rangs de prière.",
+  "note": "Mataf saturé : foule compacte sur toute l'esplanade jusqu'aux bords et aux passages près des galeries, sans dalles visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -113,6 +113,10 @@
    {
     "min": 231,
     "level": 0.88
+   },
+   {
+    "min": 241,
+    "level": 0.9
    }
   ]
  },
