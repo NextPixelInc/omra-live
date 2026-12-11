@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 311,
-  "level": 0.88,
-  "from": "05:10",
-  "to": "05:11",
-  "frames": 6,
+  "min": 321,
+  "level": 0.62,
+  "from": "05:20",
+  "to": "05:21",
+  "frames": 1,
   "rings": {
-   "middle": 0.9,
-   "outer": 0.85
+   "inner": 0.4,
+   "middle": 0.62,
+   "outer": 0.82
   },
-  "note": "Vue plongeante : fidèles serrés en rangs de prière courbes jusqu'aux bords, foule dense aussi à gauche de l'allée centrale, où l'on marche ; la Ka‘bah n'est pas",
-  "prayer": true,
+  "note": "Vue aérienne de nuit : dalles bien visibles autour de la Ka‘bah, foule compacte sur l'anneau extérieur et les bords.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -144,6 +145,10 @@
    {
     "min": 311,
     "level": 0.88
+   },
+   {
+    "min": 321,
+    "level": 0.62
    }
   ]
  },
