@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 931,
-  "level": 0.58,
-  "from": "15:30",
-  "to": "15:31",
+  "min": 941,
+  "level": 0.78,
+  "from": "15:40",
+  "to": "15:41",
   "frames": 3,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.7,
-   "outer": 0.3
+   "middle": 0.82,
+   "outer": 0.7
   },
-  "note": "Fidèles en rangs de prière serrés en arcs autour de la Ka‘bah, mais premiers plans et bords du Mataf largement dégagés.",
-  "prayer": true,
+  "note": "Vue plongeante : foule très dense qui remplit l'esplanade, quelques dalles dégagées sur les bords à droite. Les images 4 à 6 montrent surtout la façade et le pa",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -281,6 +280,10 @@
    {
     "min": 931,
     "level": 0.58
+   },
+   {
+    "min": 941,
+    "level": 0.78
    }
   ]
  },
