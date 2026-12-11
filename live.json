@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 941,
-  "level": 0.78,
-  "from": "15:40",
-  "to": "15:41",
-  "frames": 3,
+  "min": 951,
+  "level": 0.68,
+  "from": "15:50",
+  "to": "15:51",
+  "frames": 6,
   "rings": {
-   "middle": 0.82,
-   "outer": 0.7
+   "inner": 0.85,
+   "middle": 0.7,
+   "outer": 0.5
   },
-  "note": "Vue plongeante : foule très dense qui remplit l'esplanade, quelques dalles dégagées sur les bords à droite. Les images 4 à 6 montrent surtout la façade et le pa",
+  "note": "Mataf dense autour de la Ka‘bah et sur le côté gauche, avec des zones plus clairsemées vers le bord droit et le haut ; les fidèles circulent.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -284,6 +285,10 @@
    {
     "min": 941,
     "level": 0.78
+   },
+   {
+    "min": 951,
+    "level": 0.68
    }
   ]
  },
