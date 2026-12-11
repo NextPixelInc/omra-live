@@ -1,16 +1,18 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 721,
-  "level": 0.8,
-  "from": "12:00",
-  "to": "12:01",
+  "min": 741,
+  "level": 0.88,
+  "from": "12:20",
+  "to": "12:21",
   "frames": 2,
   "rings": {
-   "outer": 0.8
+   "inner": 0.82,
+   "middle": 0.9,
+   "outer": 0.88
   },
-  "note": "Seules les images 5 et 6 montrent le Mataf, sur son bord sous les arcades : foule en ihram très compacte jusqu'aux piliers, sans dalles visibles ; les images 1 ",
-  "prayer": false,
+  "note": "Mataf plein jusqu'aux bords, fidèles en rangs serrés pour la prière du vendredi, seul un couloir de dalles dégagé devant la Ka‘bah.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -199,6 +201,10 @@
    {
     "min": 721,
     "level": 0.8
+   },
+   {
+    "min": 741,
+    "level": 0.88
    }
   ]
  },
