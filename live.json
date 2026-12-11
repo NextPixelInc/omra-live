@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 685,
-  "level": 0.8,
-  "from": "11:24",
-  "to": "11:25",
+  "min": 690,
+  "level": 0.88,
+  "from": "11:30",
+  "to": "11:30",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.8,
-   "outer": 0.7
+   "inner": 0.85,
+   "middle": 0.9,
+   "outer": 0.88
   },
-  "note": "Vue aérienne : Mataf plein de pèlerins en blanc tournant autour de la Ka‘bah, bords un peu plus clairsemés, étages non saturés.",
-  "prayer": false,
+  "note": "Mataf plein à craquer jusqu'aux bords, fidèles serrés en rangs concentriques autour de la Ka‘bah, galeries du haut également remplies ; les six images sont quas",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -185,6 +185,10 @@
    {
     "min": 685,
     "level": 0.8
+   },
+   {
+    "min": 690,
+    "level": 0.88
    }
   ]
  },
