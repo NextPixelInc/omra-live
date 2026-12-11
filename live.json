@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 61,
-  "level": 0.2,
-  "from": "01:00",
-  "to": "01:01",
+  "min": 71,
+  "level": 0.62,
+  "from": "01:10",
+  "to": "01:11",
   "frames": 6,
   "rings": {
-   "outer": 0.2
+   "inner": 0.85,
+   "middle": 0.65,
+   "outer": 0.35
   },
-  "note": "Vue en plongée sur l'esplanade côté bords du Mataf : foule clairsemée qui marche, dalles bien visibles, la Ka‘bah n'apparaît pas.",
+  "note": "Foule dense autour de la Ka‘bah qui tourne, mais bords et dalles bien dégagés, surtout à gauche et en bas.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -43,6 +45,10 @@
    {
     "min": 61,
     "level": 0.2
+   },
+   {
+    "min": 71,
+    "level": 0.62
    }
   ]
  },
