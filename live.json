@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 711,
-  "level": 0.93,
-  "from": "11:50",
-  "to": "11:51",
-  "frames": 6,
+  "min": 721,
+  "level": 0.8,
+  "from": "12:00",
+  "to": "12:01",
+  "frames": 2,
   "rings": {
-   "middle": 0.94,
-   "outer": 0.92
+   "outer": 0.8
   },
-  "note": "Esplanade saturée de fidèles en blanc, sans dalle visible jusqu'aux bords, alignés en rangs de prière avant la prière du vendredi.",
-  "prayer": true,
+  "note": "Seules les images 5 et 6 montrent le Mataf, sur son bord sous les arcades : foule en ihram très compacte jusqu'aux piliers, sans dalles visibles ; les images 1 ",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -196,6 +195,10 @@
    {
     "min": 711,
     "level": 0.93
+   },
+   {
+    "min": 721,
+    "level": 0.8
    }
   ]
  },
