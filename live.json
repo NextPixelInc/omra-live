@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 701,
-  "level": 0.85,
-  "from": "11:40",
-  "to": "11:41",
-  "frames": 3,
+  "min": 711,
+  "level": 0.93,
+  "from": "11:50",
+  "to": "11:51",
+  "frames": 6,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.85,
-   "outer": 0.8
+   "middle": 0.94,
+   "outer": 0.92
   },
-  "note": "Vue aérienne : le Mataf est bien rempli autour de la Ka‘bah, avec des bords encore un peu dégagés. En plan rapproché, la foule est très compacte et alignée en r",
+  "note": "Esplanade saturée de fidèles en blanc, sans dalle visible jusqu'aux bords, alignés en rangs de prière avant la prière du vendredi.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -193,6 +192,10 @@
    {
     "min": 701,
     "level": 0.85
+   },
+   {
+    "min": 711,
+    "level": 0.93
    }
   ]
  },
