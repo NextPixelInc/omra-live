@@ -1,16 +1,18 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 331,
-  "level": 0.3,
-  "from": "05:30",
-  "to": "05:31",
-  "frames": 3,
+  "min": 341,
+  "level": 0.93,
+  "from": "05:40",
+  "to": "05:41",
+  "frames": 5,
   "rings": {
-   "outer": 0.3
+   "inner": 0.88,
+   "middle": 0.94,
+   "outer": 0.95
   },
-  "note": "Seul le bord du Mataf est visible (images 1 à 3) : dalles largement dégagées, quelques groupes de fidèles et une foule plus compacte sur la droite ; la Ka‘bah n",
-  "prayer": false,
+  "note": "Mataf saturé pour la prière du Fajr : rangs concentriques serrés autour de la Ka‘bah, jusqu'aux bords et sur les étages, seul un petit cercle de dalles reste li",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -151,6 +153,10 @@
    {
     "min": 331,
     "level": 0.3
+   },
+   {
+    "min": 341,
+    "level": 0.93
    }
   ]
  },
