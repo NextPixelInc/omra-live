@@ -45,7 +45,8 @@ jobs:
           while [ "$(date +%s)" -lt "$fin" ]; do
             # toujours repartir de ce qui est publié : le 11 déc. 2026, une tâche partie d'un vieux commit a buté sur un conflit de fusion,
             # live.json est resté avec les marques du conflit et plus aucun relevé n'est sorti pendant 4 h
-            git rebase --abort 2>/dev/null; timeout 90 git fetch -q origin main && git reset -q --hard origin/main || echo "dépôt non remis à jour"
+            git rebase --abort 2>/dev/null || true  # « || true » : sans fusion en cours la commande échoue, et la moindre commande en échec arrête l'étape (bash -e)
+            timeout 90 git fetch -q origin main && git reset -q --hard origin/main || echo "dépôt non remis à jour"
             # rien ne peut bloquer la boucle : un relevé qui dépasse 15 min est tué, une publication qui dépasse 90 s aussi
             if timeout -k 10 900 python3 check.py; then rates=0; else rates=$((rates + 1)); echo "relevé manqué ($rates de suite)"; fi
             if ! git diff --quiet live.json; then
