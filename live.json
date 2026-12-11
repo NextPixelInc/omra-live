@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 391,
-  "level": 0.72,
-  "from": "06:30",
-  "to": "06:31",
-  "frames": 3,
+  "min": 646,
+  "level": 0.92,
+  "from": "10:45",
+  "to": "10:46",
+  "frames": 6,
   "rings": {
-   "middle": 0.76,
-   "outer": 0.68
+   "inner": 0.94,
+   "middle": 0.93,
+   "outer": 0.88
   },
-  "note": "Vue aérienne de nuit : seul le bord extérieur du Mataf, à droite, est visible, avec une foule dense en blanc qui se resserre vers l'intérieur, tandis que les ra",
+  "note": "Mataf saturé de fidèles jusqu'au pied des façades, aucune dalle visible, foule compacte sans espace libre, y compris au premier plan.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -176,6 +177,10 @@
    {
     "min": 391,
     "level": 0.72
+   },
+   {
+    "min": 646,
+    "level": 0.92
    }
   ]
  },
