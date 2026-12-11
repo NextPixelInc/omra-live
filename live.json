@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 1160,
-  "level": 0.85,
-  "from": "19:20",
-  "to": "19:20",
-  "frames": 6,
+  "min": 1170,
+  "level": 0.93,
+  "from": "19:30",
+  "to": "19:30",
+  "frames": 3,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.88,
-   "outer": 0.7
+   "inner": 0.97,
+   "middle": 0.95,
+   "outer": 0.88
   },
-  "note": "Mataf plein, fidèles en rangs concentriques de prière (Isha) autour de la Ka‘bah, quelques passants sur les bords et galeries bien remplies.",
+  "note": "Mataf saturé de fidèles en rangs concentriques de prière autour de la Ka‘bah, étages et galeries également remplis.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -373,6 +373,10 @@
    {
     "min": 1160,
     "level": 0.85
+   },
+   {
+    "min": 1170,
+    "level": 0.93
    }
   ]
  },
