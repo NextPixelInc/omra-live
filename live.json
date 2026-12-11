@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 925,
-  "level": 0.62,
-  "from": "15:24",
-  "to": "15:25",
-  "frames": 6,
+  "min": 931,
+  "level": 0.58,
+  "from": "15:30",
+  "to": "15:31",
+  "frames": 3,
   "rings": {
-   "inner": 0.7,
-   "middle": 0.6,
-   "outer": 0.45
+   "inner": 0.88,
+   "middle": 0.7,
+   "outer": 0.3
   },
-  "note": "Foule dense à gauche et à droite de la Ka‘bah, mais dalles bien visibles au fond et sur les bords, avec des fidèles dispersés qui circulent.",
-  "prayer": false,
+  "note": "Fidèles en rangs de prière serrés en arcs autour de la Ka‘bah, mais premiers plans et bords du Mataf largement dégagés.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -277,6 +277,10 @@
    {
     "min": 925,
     "level": 0.62
+   },
+   {
+    "min": 931,
+    "level": 0.58
    }
   ]
  },
