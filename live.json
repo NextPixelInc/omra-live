@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-11",
-  "min": 1411,
+  "min": 1421,
   "level": 0.8,
-  "from": "23:30",
-  "to": "23:31",
+  "from": "23:40",
+  "to": "23:41",
   "frames": 6,
   "rings": {
-   "inner": 0.9,
    "middle": 0.82,
-   "outer": 0.7
+   "outer": 0.78
   },
-  "note": "Mataf très dense près de la Ka‘bah et à mi-distance, bords un peu plus lâches avec quelques espaces visibles, foule en mouvement autour de la Ka‘bah.",
+  "note": "Foule très dense en ihram blanc, sans dalle visible, qui avance en flux continu vers l'avant-plan et les bords, vue depuis un étage couvert sans la Ka‘bah.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -472,6 +471,10 @@
    },
    {
     "min": 1411,
+    "level": 0.8
+   },
+   {
+    "min": 1421,
     "level": 0.8
    }
   ]
