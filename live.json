@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 60,
-  "level": 0.8,
-  "from": "01:00",
-  "to": "01:00",
+  "min": 70,
+  "level": 0.68,
+  "from": "01:10",
+  "to": "01:10",
   "frames": 6,
   "rings": {
-   "middle": 0.65,
-   "outer": 0.87
+   "inner": 0.85,
+   "middle": 0.72,
+   "outer": 0.5
   },
-  "note": "Premiers plans et bords très denses, foule compacte jusqu'aux barrières et aux étages ; zone centrale un peu plus aérée avec quelques dalles visibles, la Ka‘bah",
+  "note": "Mataf dense autour de la Ka‘bah, avec des bords et des dalles dégagés côté gauche et en bas à droite ; la foule circule en tawaf.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -44,6 +45,10 @@
    {
     "min": 60,
     "level": 0.8
+   },
+   {
+    "min": 70,
+    "level": 0.68
    }
   ]
  },
