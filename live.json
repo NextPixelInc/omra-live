@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 361,
-  "level": 0.82,
-  "from": "06:00",
-  "to": "06:01",
-  "frames": 4,
+  "min": 375,
+  "level": 0.72,
+  "from": "06:14",
+  "to": "06:15",
+  "frames": 6,
   "rings": {
-   "inner": 0.75,
-   "middle": 0.85,
-   "outer": 0.88
+   "inner": 0.85,
+   "middle": 0.72,
+   "outer": 0.6
   },
-  "note": "Mataf plein de fidèles en tenue blanche, alignés en rangs de prière du Fajr jusqu'aux bords, avec seulement un petit espace dégagé au pied de la Ka‘bah.",
-  "prayer": true,
+  "note": "Mataf dense autour de la Ka‘bah, foule en mouvement, bords un peu plus clairsemés avec quelques dalles visibles.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -161,6 +161,10 @@
    {
     "min": 361,
     "level": 0.82
+   },
+   {
+    "min": 375,
+    "level": 0.72
    }
   ]
  },
