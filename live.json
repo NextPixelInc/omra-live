@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 1031,
-  "level": 0.85,
-  "from": "17:10",
-  "to": "17:11",
+  "min": 1041,
+  "level": 0.5,
+  "from": "17:20",
+  "to": "17:21",
   "frames": 6,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.85,
-   "outer": 0.8
+   "middle": 0.5,
+   "outer": 0.55
   },
-  "note": "Mataf plein jusqu'aux bords, foule très compacte autour de la Ka‘bah, seul un coin dégagé en bas à gauche.",
-  "prayer": false,
+  "note": "Fidèles assis en rangs serrés de part et d'autre du Maqam Ibrahim, avec une grande zone de dalles dégagées au centre et au premier plan ; la Ka‘bah elle-même n'",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -425,6 +424,10 @@
    {
     "min": 1031,
     "level": 0.85
+   },
+   {
+    "min": 1041,
+    "level": 0.5
    }
   ]
  },
