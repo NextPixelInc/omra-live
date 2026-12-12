@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 991,
-  "level": 0.6,
-  "from": "16:30",
-  "to": "16:31",
+  "min": 1001,
+  "level": 0.88,
+  "from": "16:40",
+  "to": "16:41",
   "frames": 6,
   "rings": {
-   "middle": 0.4,
-   "outer": 0.78
+   "inner": 0.9,
+   "middle": 0.9,
+   "outer": 0.85
   },
-  "note": "Plan large sur le bord du Mataf : foule compacte et assise en rangs derrière les barrières à gauche, esplanade centrale presque vide avec quelques personnes épa",
-  "prayer": true,
+  "note": "Mataf très dense, foule compacte autour de la Ka‘bah et jusqu'aux bords du cadre, sans dalles visibles, avec un mouvement de circumambulation.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -408,6 +409,10 @@
    {
     "min": 991,
     "level": 0.6
+   },
+   {
+    "min": 1001,
+    "level": 0.88
    }
   ]
  },
