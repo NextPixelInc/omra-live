@@ -1,17 +1,14 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 1061,
-  "level": 0.8,
-  "from": "17:40",
-  "to": "17:41",
-  "frames": 3,
-  "rings": {
-   "middle": 0.8,
-   "outer": 0.78
-  },
-  "note": "Foule très dense au premier plan et à gauche, avec un couloir plus clairsemé au centre et des fidèles assis ou en attente à droite, juste avant l'adhan du Maghr",
-  "prayer": false,
+  "min": 1071,
+  "level": 0.85,
+  "from": "17:50",
+  "to": "17:51",
+  "frames": 2,
+  "rings": {},
+  "note": "Foule en ihram blanc alignée en rangs de prière serrés, sans aucune dalle visible ; la Ka‘bah n'apparaît pas, donc les anneaux ne sont pas distinguables.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -436,6 +433,10 @@
    {
     "min": 1061,
     "level": 0.8
+   },
+   {
+    "min": 1071,
+    "level": 0.85
    }
   ]
  },
