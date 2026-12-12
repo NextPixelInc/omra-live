@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 50,
-  "level": 0.58,
-  "from": "00:50",
-  "to": "00:50",
+  "min": 60,
+  "level": 0.8,
+  "from": "01:00",
+  "to": "01:00",
   "frames": 6,
   "rings": {
-   "inner": 0.68,
-   "middle": 0.58,
-   "outer": 0.42
+   "middle": 0.65,
+   "outer": 0.87
   },
-  "note": "Foule importante autour de la Ka‘bah avec des dalles blanches visibles par endroits, bords et premiers plans plus dégagés ; les fidèles circulent.",
+  "note": "Premiers plans et bords très denses, foule compacte jusqu'aux barrières et aux étages ; zone centrale un peu plus aérée avec quelques dalles visibles, la Ka‘bah",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -41,6 +40,10 @@
    {
     "min": 50,
     "level": 0.58
+   },
+   {
+    "min": 60,
+    "level": 0.8
    }
   ]
  },
