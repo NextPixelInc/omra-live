@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 461,
-  "level": 0.8,
-  "from": "07:40",
-  "to": "07:41",
+  "min": 471,
+  "level": 0.6,
+  "from": "07:50",
+  "to": "07:51",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.8,
-   "outer": 0.68
+   "inner": 0.85,
+   "middle": 0.55,
+   "outer": 0.35
   },
-  "note": "Mataf très dense à gauche et au centre, avec des zones plus clairsemées et dalles visibles au premier plan et à droite ; fidèles debout ou assis, mouvement dans",
+  "note": "Foule compacte côté Ka‘bah à gauche, puis de plus en plus clairsemée vers la droite et les bords, avec dalles bien visibles et des fidèles assis ou dispersés.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -201,6 +201,10 @@
    {
     "min": 461,
     "level": 0.8
+   },
+   {
+    "min": 471,
+    "level": 0.6
    }
   ]
  },
