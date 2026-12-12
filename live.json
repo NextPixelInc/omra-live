@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 850,
-  "level": 0.72,
-  "from": "14:10",
-  "to": "14:10",
+  "min": 860,
+  "level": 0.5,
+  "from": "14:20",
+  "to": "14:20",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.74,
-   "outer": 0.55
+   "outer": 0.5
   },
-  "note": "Mataf dense autour de la Ka‘bah, foule plus lâche vers les bords et sur la gauche, avec des dalles visibles en périphérie.",
+  "note": "Seul le bord du Mataf est visible, près des balustrades : un flux continu de pèlerins en ihram avec des dalles dégagées, plus dense sur les images 2 et 3, et la",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -357,6 +355,10 @@
    {
     "min": 850,
     "level": 0.72
+   },
+   {
+    "min": 860,
+    "level": 0.5
    }
   ]
  },
