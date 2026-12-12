@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 925,
-  "level": 0.88,
-  "from": "15:24",
-  "to": "15:25",
-  "frames": 1,
+  "min": 931,
+  "level": 0.74,
+  "from": "15:30",
+  "to": "15:31",
+  "frames": 6,
   "rings": {
-   "middle": 0.88,
-   "outer": 0.88
+   "inner": 0.82,
+   "middle": 0.8,
+   "outer": 0.55
   },
-  "note": "Esplanade pleine de fidèles en ihram serrés jusqu'aux arcades, sans dalles visibles, dans l'attente de la prière d'Asr.",
+  "note": "Mataf dense en rangs de prière courbes serrés autour de la Ka‘bah (prière du ‘Asr), avec une bande dégagée près de la Ka‘bah et des bords plus clairsemés.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -380,6 +381,10 @@
    {
     "min": 925,
     "level": 0.88
+   },
+   {
+    "min": 931,
+    "level": 0.74
    }
   ]
  },
