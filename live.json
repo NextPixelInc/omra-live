@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 281,
-  "level": 0.9,
-  "from": "04:40",
-  "to": "04:41",
-  "frames": 6,
+  "min": 291,
+  "level": 0.6,
+  "from": "04:50",
+  "to": "04:51",
+  "frames": 5,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.92,
-   "outer": 0.88
+   "inner": 0.75,
+   "middle": 0.6,
+   "outer": 0.4
   },
-  "note": "Mataf saturé de fidèles jusqu'aux bords, avec des rangs en arcs serrés autour de la Ka‘bah et presque aucune dalle visible.",
-  "prayer": true,
+  "note": "Vue aérienne de nuit : foule compacte autour de la Ka‘bah, plus clairsemée vers l'extérieur où les dalles claires restent visibles, avec des rangs de prière sur",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -129,6 +129,10 @@
    {
     "min": 281,
     "level": 0.9
+   },
+   {
+    "min": 291,
+    "level": 0.6
    }
   ]
  },
