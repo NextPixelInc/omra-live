@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 1420,
-  "level": 0.6,
-  "from": "23:40",
-  "to": "23:40",
+  "min": 1430,
+  "level": 0.8,
+  "from": "23:50",
+  "to": "23:50",
   "frames": 6,
   "rings": {
-   "inner": 0.6,
-   "middle": 0.8,
-   "outer": 0.3
+   "middle": 0.82,
+   "outer": 0.78
   },
-  "note": "Vue depuis l'étage des fauteuils roulants : voie du premier plan clairsemée, mais foule blanche compacte visible au loin sur le Mataf, autour de la Ka‘bah.",
+  "note": "Mataf vu depuis le bord : foule très dense en tenue d'ihram, sans dalle visible, un peu plus fluide sur les dernières images ; la Ka‘bah n'est pas visible.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -581,6 +580,10 @@
    {
     "min": 1420,
     "level": 0.6
+   },
+   {
+    "min": 1430,
+    "level": 0.8
    }
   ]
  },
