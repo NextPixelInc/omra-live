@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 1051,
+  "min": 1061,
   "level": 0.8,
-  "from": "17:30",
-  "to": "17:31",
-  "frames": 6,
+  "from": "17:40",
+  "to": "17:41",
+  "frames": 3,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.82,
-   "outer": 0.7
+   "middle": 0.8,
+   "outer": 0.78
   },
-  "note": "Mataf très dense tout autour de la Ka‘bah, quelques dalles visibles au premier plan et sur les bords, foule qui circule.",
+  "note": "Foule très dense au premier plan et à gauche, avec un couloir plus clairsemé au centre et des fidèles assis ou en attente à droite, juste avant l'adhan du Maghr",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -432,6 +431,10 @@
    },
    {
     "min": 1051,
+    "level": 0.8
+   },
+   {
+    "min": 1061,
     "level": 0.8
    }
   ]
