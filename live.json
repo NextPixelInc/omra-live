@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 311,
+  "min": 321,
   "level": 0.88,
-  "from": "05:10",
-  "to": "05:11",
+  "from": "05:20",
+  "to": "05:21",
   "frames": 6,
   "rings": {
-   "inner": 0.9,
+   "inner": 0.92,
    "middle": 0.88,
-   "outer": 0.85
+   "outer": 0.8
   },
-  "note": "Mataf plein jusqu'aux bords, fidèles en rangs concentriques serrés autour de la Ka‘bah, avec seulement quelques personnes qui circulent au centre.",
+  "note": "Mataf plein de fidèles en rangs concentriques serrés autour de la Ka‘bah, quelques zones claires sur les bords, étages bondés.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -140,6 +140,10 @@
    },
    {
     "min": 311,
+    "level": 0.88
+   },
+   {
+    "min": 321,
     "level": 0.88
    }
   ]
