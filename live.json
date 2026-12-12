@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 351,
-  "level": 0.95,
-  "from": "05:50",
-  "to": "05:51",
-  "frames": 6,
+  "min": 361,
+  "level": 0.82,
+  "from": "06:00",
+  "to": "06:01",
+  "frames": 4,
   "rings": {
-   "inner": 0.95,
-   "middle": 0.95,
-   "outer": 0.93
+   "inner": 0.75,
+   "middle": 0.85,
+   "outer": 0.88
   },
-  "note": "Mataf saturé de fidèles en rangs de prière (Fajr), sans dalle visible, galeries des étages également occupées.",
+  "note": "Mataf plein de fidèles en tenue blanche, alignés en rangs de prière du Fajr jusqu'aux bords, avec seulement un petit espace dégagé au pied de la Ka‘bah.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -157,6 +157,10 @@
    {
     "min": 351,
     "level": 0.95
+   },
+   {
+    "min": 361,
+    "level": 0.82
    }
   ]
  },
