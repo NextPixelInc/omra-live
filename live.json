@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 80,
-  "level": 0.68,
-  "from": "01:20",
-  "to": "01:20",
+  "min": 90,
+  "level": 0.78,
+  "from": "01:30",
+  "to": "01:30",
   "frames": 6,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.72,
-   "outer": 0.45
+   "middle": 0.78,
+   "outer": 0.74
   },
-  "note": "Mataf très dense autour de la Ka‘bah, foule plus clairsemée vers les bords et les premiers plans où les dalles apparaissent.",
+  "note": "Plan large depuis l'étage : foule compacte de pèlerins en ihram occupant tout le bas du cadre, sans dalles visibles, et la Ka‘bah n'est pas visible.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -53,6 +52,10 @@
    {
     "min": 80,
     "level": 0.68
+   },
+   {
+    "min": 90,
+    "level": 0.78
    }
   ]
  },
