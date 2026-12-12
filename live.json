@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-12",
-  "min": 910,
-  "level": 0.72,
-  "from": "15:10",
-  "to": "15:10",
-  "frames": 6,
+  "min": 925,
+  "level": 0.88,
+  "from": "15:24",
+  "to": "15:25",
+  "frames": 1,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.75,
-   "outer": 0.6
+   "middle": 0.88,
+   "outer": 0.88
   },
-  "note": "Vue aérienne : Mataf dense autour de la Ka‘bah, foule plus lâche vers les bords, quelques dalles visibles à l'extérieur.",
-  "prayer": false,
+  "note": "Esplanade pleine de fidèles en ihram serrés jusqu'aux arcades, sans dalles visibles, dans l'attente de la prière d'Asr.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -377,6 +376,10 @@
    {
     "min": 910,
     "level": 0.72
+   },
+   {
+    "min": 925,
+    "level": 0.88
    }
   ]
  },
