@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 1275,
-  "level": 0.42,
-  "from": "21:14",
-  "to": "21:15",
-  "frames": 6,
+  "min": 1280,
+  "level": 0.25,
+  "from": "21:20",
+  "to": "21:20",
+  "frames": 2,
   "rings": {
-   "middle": 0.45,
-   "outer": 0.38
+   "outer": 0.25
   },
-  "note": "Mataf vu depuis la galerie : groupes de pèlerins en mouvement, dalles bien visibles entre eux, bords plutôt dégagés.",
+  "note": "Plan large sur le bord de l'esplanade : dalles bien visibles, quelques groupes de fidèles qui marchent ou sont assis, sans la Ka‘bah ni les anneaux intérieurs e",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -528,6 +527,10 @@
    {
     "min": 1275,
     "level": 0.42
+   },
+   {
+    "min": 1280,
+    "level": 0.25
    }
   ]
  },
