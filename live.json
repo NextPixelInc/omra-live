@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 10,
-  "level": 0.85,
-  "from": "00:10",
-  "to": "00:10",
+  "min": 20,
+  "level": 0.7,
+  "from": "00:20",
+  "to": "00:20",
   "frames": 6,
   "rings": {
    "inner": 0.85,
-   "middle": 0.87,
-   "outer": 0.82
+   "middle": 0.7,
+   "outer": 0.5
   },
-  "note": "Mataf plein jusqu'aux bords, aucune dalle visible, avec quelques balcons garnis mais pas saturés.",
+  "note": "Mataf dense autour de la Ka‘bah, foule plus clairsemée sur les bords et au premier plan où les dalles apparaissent.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -25,6 +25,10 @@
    {
     "min": 10,
     "level": 0.85
+   },
+   {
+    "min": 20,
+    "level": 0.7
    }
   ]
  },
