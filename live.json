@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 740,
-  "level": 0.55,
-  "from": "12:20",
-  "to": "12:20",
+  "min": 750,
+  "level": 0.86,
+  "from": "12:30",
+  "to": "12:30",
   "frames": 6,
   "rings": {
-   "inner": 0.78,
-   "middle": 0.55,
-   "outer": 0.3
+   "inner": 0.92,
+   "middle": 0.9,
+   "outer": 0.8
   },
-  "note": "Foule dense serrée autour de la Ka‘bah et du Maqam, qui s'éclaircit vers l'avant, avec de larges dalles dégagées au premier plan et sur les bords.",
-  "prayer": false,
+  "note": "Mataf plein de fidèles serrés en rangs concentriques de prière autour de la Ka‘bah, quelques espaces dégagés seulement sur le côté droit et aux bords.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -317,6 +317,10 @@
    {
     "min": 740,
     "level": 0.55
+   },
+   {
+    "min": 750,
+    "level": 0.86
    }
   ]
  },
