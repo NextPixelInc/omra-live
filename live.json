@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 221,
-  "level": 0.5,
-  "from": "03:40",
-  "to": "03:41",
+  "min": 231,
+  "level": 0.8,
+  "from": "03:50",
+  "to": "03:51",
   "frames": 6,
   "rings": {
-   "inner": 0.65,
-   "middle": 0.5,
-   "outer": 0.3
+   "inner": 0.9,
+   "middle": 0.8,
+   "outer": 0.65
   },
-  "note": "Vue aérienne de nuit : foule compacte autour de la Ka‘bah qui tourne, bords du Mataf et dalles blanches dégagés.",
+  "note": "Mataf très dense autour de la Ka‘bah, avec des zones plus clairsemées et des dalles visibles sur le bord gauche et en haut.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -109,6 +109,10 @@
    {
     "min": 221,
     "level": 0.5
+   },
+   {
+    "min": 231,
+    "level": 0.8
    }
   ]
  },
