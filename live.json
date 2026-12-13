@@ -1,14 +1,18 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 1070,
-  "level": 0.88,
-  "from": "17:50",
-  "to": "17:50",
-  "frames": 5,
-  "rings": {},
-  "note": "Pèlerins en ihram serrés en rangs de prière (Maghrib), sans dalle visible, mais vue rapprochée sans Ka‘bah ni bords.",
-  "prayer": true,
+  "min": 1080,
+  "level": 0.82,
+  "from": "18:00",
+  "to": "18:00",
+  "frames": 6,
+  "rings": {
+   "inner": 0.85,
+   "middle": 0.82,
+   "outer": 0.8
+  },
+  "note": "Mataf très dense vu en plongée, foule serrée jusqu'aux bords et galeries supérieures bien garnies, sans dalles visibles.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -445,6 +449,10 @@
    {
     "min": 1070,
     "level": 0.88
+   },
+   {
+    "min": 1080,
+    "level": 0.82
    }
   ]
  },
