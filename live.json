@@ -1,15 +1,15 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 1280,
-  "level": 0.25,
-  "from": "21:20",
-  "to": "21:20",
-  "frames": 2,
+  "min": 1290,
+  "level": 0.6,
+  "from": "21:30",
+  "to": "21:30",
+  "frames": 1,
   "rings": {
-   "outer": 0.25
+   "outer": 0.6
   },
-  "note": "Plan large sur le bord de l'esplanade : dalles bien visibles, quelques groupes de fidèles qui marchent ou sont assis, sans la Ka‘bah ni les anneaux intérieurs e",
+  "note": "Seul le bord du Mataf est visible : foule assez présente en bas du cadre, avec une zone de dalles blanches dégagée.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -531,6 +531,10 @@
    {
     "min": 1280,
     "level": 0.25
+   },
+   {
+    "min": 1290,
+    "level": 0.6
    }
   ]
  },
