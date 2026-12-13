@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 730,
-  "level": 0.45,
-  "from": "12:10",
-  "to": "12:10",
+  "min": 740,
+  "level": 0.55,
+  "from": "12:20",
+  "to": "12:20",
   "frames": 6,
   "rings": {
+   "inner": 0.78,
    "middle": 0.55,
    "outer": 0.3
   },
-  "note": "Vue plongeante sur un bord du Mataf : foule compacte en bas, mais dalles bien visibles et peu de monde en haut à droite ; la Ka‘bah n'apparaît pas.",
+  "note": "Foule dense serrée autour de la Ka‘bah et du Maqam, qui s'éclaircit vers l'avant, avec de larges dalles dégagées au premier plan et sur les bords.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -312,6 +313,10 @@
    {
     "min": 730,
     "level": 0.45
+   },
+   {
+    "min": 740,
+    "level": 0.55
    }
   ]
  },
