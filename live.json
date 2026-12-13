@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 720,
-  "level": 0.68,
-  "from": "12:00",
-  "to": "12:00",
+  "min": 730,
+  "level": 0.45,
+  "from": "12:10",
+  "to": "12:10",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.68,
-   "outer": 0.45
+   "middle": 0.55,
+   "outer": 0.3
   },
-  "note": "Foule dense autour de la Ka‘bah qui tourne, avec des bords et premiers plans plus clairsemés où les dalles apparaissent.",
+  "note": "Vue plongeante sur un bord du Mataf : foule compacte en bas, mais dalles bien visibles et peu de monde en haut à droite ; la Ka‘bah n'apparaît pas.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -309,6 +308,10 @@
    {
     "min": 720,
     "level": 0.68
+   },
+   {
+    "min": 730,
+    "level": 0.45
    }
   ]
  },
