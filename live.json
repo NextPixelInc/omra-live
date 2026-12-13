@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 580,
-  "level": 0.68,
-  "from": "09:40",
-  "to": "09:40",
+  "min": 591,
+  "level": 0.72,
+  "from": "09:50",
+  "to": "09:51",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.72,
-   "outer": 0.5
+   "inner": 0.88,
+   "middle": 0.75,
+   "outer": 0.55
   },
-  "note": "Vue aérienne : foule dense autour de la Ka‘bah, plus clairsemée vers les bords où les dalles restent visibles, les étages et le toit étant dégagés.",
+  "note": "Mataf dense autour de la Ka‘bah, foule qui circule, bords gauche et haut plus clairsemés avec dalles visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -253,6 +253,10 @@
    {
     "min": 580,
     "level": 0.68
+   },
+   {
+    "min": 591,
+    "level": 0.72
    }
   ]
  },
