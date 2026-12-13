@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 960,
-  "level": 0.8,
-  "from": "16:00",
-  "to": "16:00",
+  "min": 970,
+  "level": 0.85,
+  "from": "16:10",
+  "to": "16:10",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.8,
-   "outer": 0.72
+   "inner": 0.88,
+   "middle": 0.87,
+   "outer": 0.82
   },
-  "note": "Mataf très dense et plein presque jusqu'aux bords, avec quelques dalles visibles en bas à gauche ; la foule circule autour de la Ka‘bah.",
+  "note": "Mataf très dense, plein jusqu'aux bords, avec la foule serrée jusqu'aux barrières et l'esplanade vide au-delà.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -405,6 +405,10 @@
    {
     "min": 960,
     "level": 0.8
+   },
+   {
+    "min": 970,
+    "level": 0.85
    }
   ]
  },
