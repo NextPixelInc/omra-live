@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 930,
-  "level": 0.6,
-  "from": "15:30",
-  "to": "15:30",
-  "frames": 4,
+  "min": 940,
+  "level": 0.72,
+  "from": "15:40",
+  "to": "15:40",
+  "frames": 6,
   "rings": {
    "inner": 0.8,
-   "middle": 0.62,
-   "outer": 0.35
+   "middle": 0.74,
+   "outer": 0.6
   },
-  "note": "Vue aérienne : fidèles en rangs de prière serrés autour de la Ka‘bah, avec des dalles dégagées vers l'avant-droit et sur le pourtour extérieur.",
+  "note": "Mataf dense en vue aérienne, fidèles serrés en rangs autour de la Ka‘bah, avec des zones plus claires et dégagées vers les bords, surtout à droite et en bas.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -393,6 +393,10 @@
    {
     "min": 930,
     "level": 0.6
+   },
+   {
+    "min": 940,
+    "level": 0.72
    }
   ]
  },
