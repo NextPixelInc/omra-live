@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 910,
-  "level": 0.4,
-  "from": "15:10",
-  "to": "15:10",
+  "min": 924,
+  "level": 0.72,
+  "from": "15:24",
+  "to": "15:24",
   "frames": 6,
   "rings": {
-   "middle": 0.5,
-   "outer": 0.3
+   "inner": 0.9,
+   "middle": 0.75,
+   "outer": 0.5
   },
-  "note": "Esplanade vue de haut, larges dalles dégagées, avec des blocs de fidèles assis en rangs et quelques personnes qui marchent ; la Ka‘bah n'est pas dans le champ.",
+  "note": "Mataf dense et blanc près de la Ka‘bah, foule plus clairsemée au premier plan et sur les bords, avec des dalles visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -384,6 +385,10 @@
    {
     "min": 910,
     "level": 0.4
+   },
+   {
+    "min": 924,
+    "level": 0.72
    }
   ]
  },
