@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 351,
-  "level": 0.88,
-  "from": "05:50",
-  "to": "05:51",
+  "min": 365,
+  "level": 0.8,
+  "from": "06:04",
+  "to": "06:05",
   "frames": 6,
   "rings": {
-   "inner": 0.92,
-   "middle": 0.9,
+   "inner": 0.82,
+   "middle": 0.8,
    "outer": 0.82
   },
-  "note": "Mataf plein de fidèles en rangs de prière serrés pour le Fajr, jusqu'aux bords, avec des galeries et étages bien remplis.",
-  "prayer": true,
+  "note": "Vue aérienne de nuit : Mataf très dense autour de la Ka‘bah, foule pleine jusqu'aux bords et sur le pourtour, avec quelques zones plus claires près de la Ka‘bah",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -161,6 +161,10 @@
    {
     "min": 351,
     "level": 0.88
+   },
+   {
+    "min": 365,
+    "level": 0.8
    }
   ]
  },
