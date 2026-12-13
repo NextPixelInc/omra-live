@@ -1,18 +1,14 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 1060,
-  "level": 0.8,
-  "from": "17:40",
-  "to": "17:40",
+  "min": 1070,
+  "level": 0.88,
+  "from": "17:50",
+  "to": "17:50",
   "frames": 5,
-  "rings": {
-   "inner": 0.82,
-   "middle": 0.8,
-   "outer": 0.78
-  },
-  "note": "Mataf plein jusqu'aux bords à l'approche du Maghrib : foule compacte autour de la Ka‘bah et larges arcs sombres de fidèles sur le pourtour, avec quelques dalles",
-  "prayer": false,
+  "rings": {},
+  "note": "Pèlerins en ihram serrés en rangs de prière (Maghrib), sans dalle visible, mais vue rapprochée sans Ka‘bah ni bords.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -445,6 +441,10 @@
    {
     "min": 1060,
     "level": 0.8
+   },
+   {
+    "min": 1070,
+    "level": 0.88
    }
   ]
  },
