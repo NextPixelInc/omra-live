@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-13",
-  "min": 291,
-  "level": 0.8,
-  "from": "04:50",
-  "to": "04:51",
-  "frames": 3,
+  "min": 301,
+  "level": 0.42,
+  "from": "05:00",
+  "to": "05:01",
+  "frames": 5,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.82,
-   "outer": 0.74
+   "middle": 0.4,
+   "outer": 0.45
   },
-  "note": "Mataf plein autour de la Ka‘bah, foule serrée jusqu'aux bords, avec un peu plus d'espace sur la partie droite du pourtour.",
+  "note": "Esplanade vue de haut, foule en mouvement par groupes à gauche et en bas, dalles bien visibles à droite et au centre.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -137,6 +136,10 @@
    {
     "min": 291,
     "level": 0.8
+   },
+   {
+    "min": 301,
+    "level": 0.42
    }
   ]
  },
