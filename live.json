@@ -1,15 +1,16 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1281,
-  "level": 0.6,
-  "from": "21:20",
-  "to": "21:21",
+  "min": 1291,
+  "level": 0.5,
+  "from": "21:30",
+  "to": "21:31",
   "frames": 6,
   "rings": {
-   "outer": 0.6
+   "middle": 0.55,
+   "outer": 0.35
   },
-  "note": "Plan fixe sur les arcades et escaliers, seule une bande de Mataf en bas est visible : foule en mouvement, assez fournie sur le bord mais avec des espaces dégagé",
+  "note": "Foule modérée au centre du Mataf vu de loin, avec de larges dalles dégagées sur la gauche et les bords.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -515,6 +516,10 @@
    {
     "min": 1281,
     "level": 0.6
+   },
+   {
+    "min": 1291,
+    "level": 0.5
    }
   ]
  },
