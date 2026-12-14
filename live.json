@@ -1,15 +1,15 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 51,
+  "min": 60,
   "level": 0.75,
-  "from": "00:50",
-  "to": "00:51",
-  "frames": 5,
+  "from": "01:00",
+  "to": "01:00",
+  "frames": 3,
   "rings": {
    "outer": 0.75
   },
-  "note": "Seule une bande de foule dense est visible au bas du cadre, sous les arches, sans voir la Ka‘bah ni le centre du Mataf ; la foule est serrée mais mobile.",
+  "note": "Seule la bordure du Mataf se voit en bas du cadre : foule dense et compacte, sans dalles visibles, avec une zone dégagée à droite.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -26,6 +26,10 @@
    },
    {
     "min": 51,
+    "level": 0.75
+   },
+   {
+    "min": 60,
     "level": 0.75
    }
   ]
