@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 580,
-  "level": 0.72,
-  "from": "09:40",
-  "to": "09:40",
-  "frames": 1,
+  "min": 590,
+  "level": 0.7,
+  "from": "09:50",
+  "to": "09:50",
+  "frames": 6,
   "rings": {
    "inner": 0.85,
-   "middle": 0.75,
+   "middle": 0.7,
    "outer": 0.5
   },
-  "note": "Seule la première image montre le Mataf : foule dense autour de la Ka‘bah, plus clairsemée au premier plan à gauche, les autres images montrent une esplanade ex",
+  "note": "Vue aérienne : Mataf dense autour de la Ka‘bah, foule plus clairsemée vers l'ouest et les bords, toit blanc dégagé.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -241,6 +241,10 @@
    {
     "min": 580,
     "level": 0.72
+   },
+   {
+    "min": 590,
+    "level": 0.7
    }
   ]
  },
