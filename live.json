@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 351,
-  "level": 0.92,
-  "from": "05:50",
-  "to": "05:51",
-  "frames": 3,
+  "min": 365,
+  "level": 0.78,
+  "from": "06:04",
+  "to": "06:05",
+  "frames": 4,
   "rings": {
-   "inner": 0.94,
-   "middle": 0.92
+   "inner": 0.85,
+   "middle": 0.8,
+   "outer": 0.72
   },
-  "note": "Fidèles en ihram serrés en rangs de prière du Fajr contre la Ka‘bah, sans aucune dalle visible ; les bords ne sont pas montrés.",
-  "prayer": true,
+  "note": "Mataf très dense vu d'en haut, foule serrée autour de la Ka‘bah et jusqu'aux bords, avec quelques zones un peu plus lâches en périphérie.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -156,6 +157,10 @@
    {
     "min": 351,
     "level": 0.92
+   },
+   {
+    "min": 365,
+    "level": 0.78
    }
   ]
  },
