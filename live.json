@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1381,
-  "level": 0.8,
-  "from": "23:00",
-  "to": "23:01",
-  "frames": 6,
+  "min": 1401,
+  "level": 0.35,
+  "from": "23:20",
+  "to": "23:21",
+  "frames": 2,
   "rings": {
-   "middle": 0.85,
-   "outer": 0.68
+   "outer": 0.35
   },
-  "note": "Mataf très dense vu en contre-plongée, foule compacte au premier plan à droite, bords et pourtour près des arcades plus clairsemés avec quelques dalles visibles",
+  "note": "Seuls les bords du Mataf sont entrevus à travers les arcades : quelques pèlerins en ihram et des dalles bien visibles, sans la Ka‘bah en vue.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -548,6 +547,10 @@
    {
     "min": 1381,
     "level": 0.8
+   },
+   {
+    "min": 1401,
+    "level": 0.35
    }
   ]
  },
