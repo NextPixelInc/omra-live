@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1025,
+  "min": 1031,
   "level": 0.82,
-  "from": "17:04",
-  "to": "17:05",
+  "from": "17:10",
+  "to": "17:11",
   "frames": 6,
   "rings": {
-   "middle": 0.8,
-   "outer": 0.85
+   "inner": 0.85,
+   "middle": 0.85,
+   "outer": 0.75
   },
-  "note": "Mataf vu en plongée depuis l'étage, très dense et plein jusqu'aux bords, avec une foule en blanc compacte au premier plan et des passages plus sombres plus loin",
+  "note": "Mataf très dense, plein de monde autour de la Ka‘bah et jusqu'aux bords, avec quelques espaces libres en bas à gauche ; la foule tourne.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -415,6 +416,10 @@
    },
    {
     "min": 1025,
+    "level": 0.82
+   },
+   {
+    "min": 1031,
     "level": 0.82
    }
   ]
