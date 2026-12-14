@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 931,
-  "level": 0.68,
-  "from": "15:30",
-  "to": "15:31",
-  "frames": 3,
+  "min": 941,
+  "level": 0.55,
+  "from": "15:40",
+  "to": "15:41",
+  "frames": 5,
   "rings": {
-   "inner": 0.45,
-   "middle": 0.8,
-   "outer": 0.65
+   "inner": 0.55,
+   "middle": 0.6,
+   "outer": 0.4
   },
-  "note": "Fidèles alignés en rangs de prière (Asr) en arcs serrés autour de la Ka‘bah, avec un espace dégagé contre la Ka‘bah et sur la droite, et quelques dalles visible",
+  "note": "Vue aérienne : fidèles assis en rangs de prière en arcs autour de la Ka‘bah, dalles dégagées près de la Ka‘bah et sur les bords du Mataf.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -381,6 +381,10 @@
    {
     "min": 931,
     "level": 0.68
+   },
+   {
+    "min": 941,
+    "level": 0.55
    }
   ]
  },
