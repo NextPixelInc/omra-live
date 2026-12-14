@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 981,
-  "level": 0.88,
-  "from": "16:20",
-  "to": "16:21",
-  "frames": 6,
+  "min": 991,
+  "level": 0.72,
+  "from": "16:30",
+  "to": "16:31",
+  "frames": 3,
   "rings": {
-   "inner": 0.92,
-   "middle": 0.9,
-   "outer": 0.8
+   "outer": 0.72
   },
-  "note": "Mataf plein à craquer autour de la Ka‘bah, foule compacte jusqu'aux bords, seul un couloir dégagé à gauche.",
+  "note": "Seul le bord du Mataf est visible en bas de l'image : foule blanche dense et continue devant les arcades, avec des barrières, sans voir la Ka‘bah.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -401,6 +399,10 @@
    {
     "min": 981,
     "level": 0.88
+   },
+   {
+    "min": 991,
+    "level": 0.72
    }
   ]
  },
