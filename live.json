@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1221,
-  "level": 0.84,
-  "from": "20:20",
-  "to": "20:21",
+  "min": 1231,
+  "level": 0.45,
+  "from": "20:30",
+  "to": "20:31",
   "frames": 6,
   "rings": {
-   "middle": 0.84,
-   "outer": 0.84
+   "outer": 0.45
   },
-  "note": "Foule très dense et continue sur toute la largeur du bas de l'image, sans dalles visibles, avec du monde aux galeries ; la Ka‘bah n'apparaît pas.",
+  "note": "Plan large sur le bord du Mataf : foule dense en bas à gauche, mais zone centrale du bas assez dégagée et étages/rampe peu chargés.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -496,6 +495,10 @@
    {
     "min": 1221,
     "level": 0.84
+   },
+   {
+    "min": 1231,
+    "level": 0.45
    }
   ]
  },
