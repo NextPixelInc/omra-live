@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1171,
-  "level": 0.88,
-  "from": "19:30",
-  "to": "19:31",
-  "frames": 2,
+  "min": 1181,
+  "level": 0.76,
+  "from": "19:40",
+  "to": "19:41",
+  "frames": 6,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.9,
-   "outer": 0.85
+   "middle": 0.8,
+   "outer": 0.68
   },
-  "note": "Mataf plein à craquer, des fidèles en blanc en cercles serrés autour de la Ka‘bah jusqu'aux bords, alignés pour la prière d'Isha (seules 2 images le montrent, l",
-  "prayer": true,
+  "note": "Mataf dense et continu vu en plongée, foule compacte au centre et à droite, bords gauches plus lâches avec quelques dalles visibles.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -477,6 +476,10 @@
    {
     "min": 1171,
     "level": 0.88
+   },
+   {
+    "min": 1181,
+    "level": 0.76
    }
   ]
  },
