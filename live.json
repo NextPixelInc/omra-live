@@ -1,15 +1,16 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1371,
-  "level": 0.5,
-  "from": "22:50",
-  "to": "22:51",
+  "min": 1381,
+  "level": 0.8,
+  "from": "23:00",
+  "to": "23:01",
   "frames": 6,
   "rings": {
-   "outer": 0.5
+   "middle": 0.85,
+   "outer": 0.68
   },
-  "note": "Seule la bordure du Mataf apparaît en bas de l'image : des groupes denses mais avec des dalles visibles, plus clairsemés sur la première image, sans la Ka‘bah d",
+  "note": "Mataf très dense vu en contre-plongée, foule compacte au premier plan à droite, bords et pourtour près des arcades plus clairsemés avec quelques dalles visibles",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -543,6 +544,10 @@
    {
     "min": 1371,
     "level": 0.5
+   },
+   {
+    "min": 1381,
+    "level": 0.8
    }
   ]
  },
