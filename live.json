@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 611,
-  "level": 0.6,
-  "from": "10:10",
-  "to": "10:11",
-  "frames": 4,
+  "min": 625,
+  "level": 0.8,
+  "from": "10:24",
+  "to": "10:25",
+  "frames": 6,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.58,
-   "outer": 0.3
+   "inner": 0.88,
+   "middle": 0.82,
+   "outer": 0.7
   },
-  "note": "Foule compacte vers la Ka‘bah à droite, qui s'éclaircit vers le centre, avec des bords et des premiers plans dégagés où les dalles se voient bien.",
+  "note": "Vue aérienne : Mataf plein de pèlerins jusqu'aux bords de l'esplanade, foule très dense autour de la Ka‘bah, étages supérieurs peu visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -253,6 +253,10 @@
    {
     "min": 611,
     "level": 0.6
+   },
+   {
+    "min": 625,
+    "level": 0.8
    }
   ]
  },
