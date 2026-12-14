@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 831,
-  "level": 0.68,
-  "from": "13:50",
-  "to": "13:51",
+  "min": 841,
+  "level": 0.62,
+  "from": "14:00",
+  "to": "14:01",
   "frames": 6,
   "rings": {
-   "middle": 0.75,
-   "outer": 0.5
+   "inner": 0.72,
+   "middle": 0.62,
+   "outer": 0.42
   },
-  "note": "Foule dense à droite et au centre qui circule, côté gauche et premiers plans plus clairsemés avec dalles visibles ; la Ka‘bah n'est pas dans le champ.",
+  "note": "Foule importante sur le Mataf, dense vers la Ka‘bah, mais premiers plans et bords visiblement plus clairsemés, avec des dalles dégagées.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -340,6 +341,10 @@
    {
     "min": 831,
     "level": 0.68
+   },
+   {
+    "min": 841,
+    "level": 0.62
    }
   ]
  },
