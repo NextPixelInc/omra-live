@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1125,
-  "level": 0.78,
-  "from": "18:44",
-  "to": "18:45",
+  "min": 1131,
+  "level": 0.88,
+  "from": "18:50",
+  "to": "18:51",
   "frames": 6,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.78,
-   "outer": 0.75
+   "inner": 0.85,
+   "middle": 0.9,
+   "outer": 0.88
   },
-  "note": "Plan aérien de nuit : Mataf très dense tout autour de la Ka‘bah, quasiment plein jusqu'aux bords, avec des rangs serrés sur les zones voisines ; les deux premiè",
+  "note": "Mataf plein à craquer, foule compacte jusqu'aux bords et au premier plan, sans dalles visibles, vue plongeante sur la Ka‘bah.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -457,6 +457,10 @@
    {
     "min": 1125,
     "level": 0.78
+   },
+   {
+    "min": 1131,
+    "level": 0.88
    }
   ]
  },
