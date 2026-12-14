@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1325,
-  "level": 0.82,
-  "from": "22:04",
-  "to": "22:05",
+  "min": 1331,
+  "level": 0.75,
+  "from": "22:10",
+  "to": "22:11",
   "frames": 6,
   "rings": {
-   "middle": 0.85,
-   "outer": 0.78
+   "middle": 0.8,
+   "outer": 0.65
   },
-  "note": "Plan large et fixe sur le Mataf: foule très dense en tenue blanche jusqu'au pied des arcades, un peu plus lâche sur le bord gauche, sans dalles visibles; la Ka‘",
+  "note": "Mataf dense et compact sur la droite, plus clairsemé à gauche avec des dalles visibles près de la barrière ; la Ka‘bah n'est pas dans le champ.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -528,6 +528,10 @@
    {
     "min": 1325,
     "level": 0.82
+   },
+   {
+    "min": 1331,
+    "level": 0.75
    }
   ]
  },
