@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1231,
-  "level": 0.45,
-  "from": "20:30",
-  "to": "20:31",
+  "min": 1245,
+  "level": 0.55,
+  "from": "20:44",
+  "to": "20:45",
   "frames": 6,
   "rings": {
-   "outer": 0.45
+   "inner": 0.5,
+   "middle": 0.6,
+   "outer": 0.5
   },
-  "note": "Plan large sur le bord du Mataf : foule dense en bas à gauche, mais zone centrale du bas assez dégagée et étages/rampe peu chargés.",
+  "note": "Foule en mouvement, plus dense à gauche et autour du Maqam, dalles visibles ailleurs et à droite, un peu plus clairsemée sur les dernières images.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -499,6 +501,10 @@
    {
     "min": 1231,
     "level": 0.45
+   },
+   {
+    "min": 1245,
+    "level": 0.55
    }
   ]
  },
