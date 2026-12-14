@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 641,
-  "level": 0.72,
-  "from": "10:40",
-  "to": "10:41",
-  "frames": 6,
+  "min": 651,
+  "level": 0.62,
+  "from": "10:50",
+  "to": "10:51",
+  "frames": 4,
   "rings": {
    "inner": 0.8,
-   "middle": 0.72,
-   "outer": 0.6
+   "middle": 0.68,
+   "outer": 0.4
   },
-  "note": "Vue aérienne : Mataf dense autour de la Ka‘bah, foule un peu plus clairsemée sur le côté des arcades, étages et toits dégagés.",
+  "note": "Vue aérienne où le Mataf n'apparaît que dans le coin droit : foule compacte près de la Ka‘bah, qui s'éclaircit vers les bords où les dalles claires restent visi",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -265,6 +265,10 @@
    {
     "min": 641,
     "level": 0.72
+   },
+   {
+    "min": 651,
+    "level": 0.62
    }
   ]
  },
