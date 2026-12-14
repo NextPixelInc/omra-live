@@ -1,15 +1,15 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 40,
-  "level": 0.15,
-  "from": "00:40",
-  "to": "00:40",
-  "frames": 2,
+  "min": 51,
+  "level": 0.75,
+  "from": "00:50",
+  "to": "00:51",
+  "frames": 5,
   "rings": {
-   "outer": 0.15
+   "outer": 0.75
   },
-  "note": "Seules les images 1 et 2 montrent l'esplanade, avec quelques personnes éparses et des dalles bien visibles. Les images 3 à 6 sont des couloirs intérieurs et ne ",
+  "note": "Seule une bande de foule dense est visible au bas du cadre, sous les arches, sans voir la Ka‘bah ni le centre du Mataf ; la foule est serrée mais mobile.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -23,6 +23,10 @@
    {
     "min": 40,
     "level": 0.15
+   },
+   {
+    "min": 51,
+    "level": 0.75
    }
   ]
  },
