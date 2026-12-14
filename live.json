@@ -1,15 +1,15 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1401,
-  "level": 0.35,
-  "from": "23:20",
-  "to": "23:21",
-  "frames": 2,
+  "min": 1415,
+  "level": 0.75,
+  "from": "23:34",
+  "to": "23:35",
+  "frames": 1,
   "rings": {
-   "outer": 0.35
+   "outer": 0.75
   },
-  "note": "Seuls les bords du Mataf sont entrevus à travers les arcades : quelques pèlerins en ihram et des dalles bien visibles, sans la Ka‘bah en vue.",
+  "note": "Seule la dernière image montre la foule, dense en bas de l'image sous les arcades, vers le bord de l'esplanade. Les autres montrent des coupoles et des galeries",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -551,6 +551,10 @@
    {
     "min": 1401,
     "level": 0.35
+   },
+   {
+    "min": 1415,
+    "level": 0.75
    }
   ]
  },
