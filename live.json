@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1181,
-  "level": 0.76,
-  "from": "19:40",
-  "to": "19:41",
+  "min": 1191,
+  "level": 0.85,
+  "from": "19:50",
+  "to": "19:51",
   "frames": 6,
   "rings": {
-   "middle": 0.8,
-   "outer": 0.68
+   "inner": 0.88,
+   "middle": 0.85,
+   "outer": 0.8
   },
-  "note": "Mataf dense et continu vu en plongée, foule compacte au centre et à droite, bords gauches plus lâches avec quelques dalles visibles.",
+  "note": "Mataf plein à craquer, foule compacte en ihram blanc jusqu'aux bords et au fond, aucune dalle visible.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -480,6 +481,10 @@
    {
     "min": 1181,
     "level": 0.76
+   },
+   {
+    "min": 1191,
+    "level": 0.85
    }
   ]
  },
