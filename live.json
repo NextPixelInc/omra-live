@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1011,
-  "level": 0.88,
-  "from": "16:50",
-  "to": "16:51",
+  "min": 1025,
+  "level": 0.82,
+  "from": "17:04",
+  "to": "17:05",
   "frames": 6,
   "rings": {
-   "middle": 0.88,
+   "middle": 0.8,
    "outer": 0.85
   },
-  "note": "Foule très dense et continue du premier plan jusqu'aux portiques, sans dalles visibles, bords aussi remplis ; la Ka‘bah n'est pas visible.",
+  "note": "Mataf vu en plongée depuis l'étage, très dense et plein jusqu'aux bords, avec une foule en blanc compacte au premier plan et des passages plus sombres plus loin",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -412,6 +412,10 @@
    {
     "min": 1011,
     "level": 0.88
+   },
+   {
+    "min": 1025,
+    "level": 0.82
    }
   ]
  },
