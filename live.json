@@ -1,16 +1,18 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1161,
-  "level": 0.68,
-  "from": "19:20",
-  "to": "19:21",
-  "frames": 4,
+  "min": 1171,
+  "level": 0.88,
+  "from": "19:30",
+  "to": "19:31",
+  "frames": 2,
   "rings": {
-   "outer": 0.65
+   "inner": 0.9,
+   "middle": 0.9,
+   "outer": 0.85
   },
-  "note": "Seul le bord du Mataf est visible en bas à droite : pèlerins nombreux mais dalles encore visibles, tandis que les galeries et les étages sont très remplis.",
-  "prayer": false,
+  "note": "Mataf plein à craquer, des fidèles en blanc en cercles serrés autour de la Ka‘bah jusqu'aux bords, alignés pour la prière d'Isha (seules 2 images le montrent, l",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -471,6 +473,10 @@
    {
     "min": 1161,
     "level": 0.68
+   },
+   {
+    "min": 1171,
+    "level": 0.88
    }
   ]
  },
