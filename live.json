@@ -1,15 +1,15 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1345,
-  "level": 0.72,
-  "from": "22:24",
-  "to": "22:25",
-  "frames": 5,
+  "min": 1351,
+  "level": 0.3,
+  "from": "22:30",
+  "to": "22:31",
+  "frames": 6,
   "rings": {
-   "outer": 0.72
+   "outer": 0.3
   },
-  "note": "Seul le bas du Mataf est visible, côté bords : foule dense et continue en tenue blanche, avec quelques espaces, sans voir la Ka‘bah ni les rangs de prière.",
+  "note": "Seul le bord du Mataf apparaît en bas de l'image : les dalles sont bien visibles avec des fidèles épars, un peu plus denses à droite sur la première capture.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -535,6 +535,10 @@
    {
     "min": 1345,
     "level": 0.72
+   },
+   {
+    "min": 1351,
+    "level": 0.3
    }
   ]
  },
