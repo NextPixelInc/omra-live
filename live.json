@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 71,
-  "level": 0.78,
-  "from": "01:10",
-  "to": "01:11",
-  "frames": 5,
+  "min": 81,
+  "level": 0.15,
+  "from": "01:20",
+  "to": "01:21",
+  "frames": 4,
   "rings": {
-   "middle": 0.72,
-   "outer": 0.85
+   "outer": 0.15
   },
-  "note": "Mataf dense, très serré sur le côté droit, avec quelques dalles visibles au centre-bas et un côté gauche plus lâche.",
+  "note": "Seul le bord de l'esplanade est visible : quelques groupes de fidèles épars sur de grandes dalles dégagées, sans la Ka‘bah en vue.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -36,6 +35,10 @@
    {
     "min": 71,
     "level": 0.78
+   },
+   {
+    "min": 81,
+    "level": 0.15
    }
   ]
  },
