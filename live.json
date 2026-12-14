@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1255,
+  "min": 1271,
   "level": 0.5,
-  "from": "20:54",
-  "to": "20:55",
-  "frames": 6,
+  "from": "21:10",
+  "to": "21:11",
+  "frames": 5,
   "rings": {
-   "middle": 0.6,
-   "outer": 0.3
+   "inner": 0.2,
+   "middle": 0.4,
+   "outer": 0.75
   },
-  "note": "Plan large et oblique du Mataf : foule dense en bas à droite, mais une grande zone de dalles dégagées à gauche et sur le bord près des arcades.",
+  "note": "Le Mataf n'est visible que par le bas du cadre : sol de marbre largement dégagé près de la Ka‘bah, foule plus compacte vers le bord inférieur.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -507,6 +508,10 @@
    },
    {
     "min": 1255,
+    "level": 0.5
+   },
+   {
+    "min": 1271,
     "level": 0.5
    }
   ]
