@@ -1,16 +1,18 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 281,
-  "level": 0.25,
-  "from": "04:40",
-  "to": "04:41",
+  "min": 291,
+  "level": 0.85,
+  "from": "04:50",
+  "to": "04:51",
   "frames": 6,
   "rings": {
-   "outer": 0.25
+   "inner": 0.9,
+   "middle": 0.85,
+   "outer": 0.82
   },
-  "note": "Vue en plongée sur le bord du Mataf : dalles bien visibles avec des fidèles épars qui marchent, deux blocs de personnes assises, tandis que les galeries à gauch",
-  "prayer": false,
+  "note": "Mataf plein jusqu'aux bords, sans dalle visible, fidèles en rangs serrés en arcs autour de la Ka‘bah pendant la prière.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -127,6 +129,10 @@
    {
     "min": 281,
     "level": 0.25
+   },
+   {
+    "min": 291,
+    "level": 0.85
    }
   ]
  },
