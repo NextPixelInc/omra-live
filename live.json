@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1291,
-  "level": 0.5,
-  "from": "21:30",
-  "to": "21:31",
-  "frames": 6,
+  "min": 1301,
+  "level": 0.72,
+  "from": "21:40",
+  "to": "21:41",
+  "frames": 5,
   "rings": {
-   "middle": 0.55,
-   "outer": 0.35
+   "outer": 0.72
   },
-  "note": "Foule modérée au centre du Mataf vu de loin, avec de larges dalles dégagées sur la gauche et les bords.",
+  "note": "Les images 1 à 5 montrent, à travers les arcades, seulement une bande de foule en ihram serrée en bas du cadre (bord du Mataf), sans voir la Ka‘bah ni les dalle",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -520,6 +519,10 @@
    {
     "min": 1291,
     "level": 0.5
+   },
+   {
+    "min": 1301,
+    "level": 0.72
    }
   ]
  },
