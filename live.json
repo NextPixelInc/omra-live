@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1271,
-  "level": 0.5,
-  "from": "21:10",
-  "to": "21:11",
-  "frames": 5,
+  "min": 1281,
+  "level": 0.6,
+  "from": "21:20",
+  "to": "21:21",
+  "frames": 6,
   "rings": {
-   "inner": 0.2,
-   "middle": 0.4,
-   "outer": 0.75
+   "outer": 0.6
   },
-  "note": "Le Mataf n'est visible que par le bas du cadre : sol de marbre largement dégagé près de la Ka‘bah, foule plus compacte vers le bord inférieur.",
+  "note": "Plan fixe sur les arcades et escaliers, seule une bande de Mataf en bas est visible : foule en mouvement, assez fournie sur le bord mais avec des espaces dégagé",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -513,6 +511,10 @@
    {
     "min": 1271,
     "level": 0.5
+   },
+   {
+    "min": 1281,
+    "level": 0.6
    }
   ]
  },
