@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 255,
-  "level": 0.5,
-  "from": "04:14",
-  "to": "04:15",
+  "min": 271,
+  "level": 0.85,
+  "from": "04:30",
+  "to": "04:31",
   "frames": 6,
   "rings": {
-   "inner": 0.7,
-   "middle": 0.5,
-   "outer": 0.3
+   "inner": 0.85,
+   "middle": 0.87,
+   "outer": 0.8
   },
-  "note": "Vue aérienne de nuit : foule compacte autour de la Ka‘bah, qui tourne, avec des bords du Mataf plus clairsemés et des dalles visibles.",
-  "prayer": false,
+  "note": "Mataf très dense, plein de fidèles debout jusqu'aux bords, seule une allée dégagée à gauche, foule quasi immobile d'une image à l'autre.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -121,6 +121,10 @@
    {
     "min": 255,
     "level": 0.5
+   },
+   {
+    "min": 271,
+    "level": 0.85
    }
   ]
  },
