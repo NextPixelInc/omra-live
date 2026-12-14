@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1245,
-  "level": 0.55,
-  "from": "20:44",
-  "to": "20:45",
+  "min": 1255,
+  "level": 0.5,
+  "from": "20:54",
+  "to": "20:55",
   "frames": 6,
   "rings": {
-   "inner": 0.5,
    "middle": 0.6,
-   "outer": 0.5
+   "outer": 0.3
   },
-  "note": "Foule en mouvement, plus dense à gauche et autour du Maqam, dalles visibles ailleurs et à droite, un peu plus clairsemée sur les dernières images.",
+  "note": "Plan large et oblique du Mataf : foule dense en bas à droite, mais une grande zone de dalles dégagées à gauche et sur le bord près des arcades.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -505,6 +504,10 @@
    {
     "min": 1245,
     "level": 0.55
+   },
+   {
+    "min": 1255,
+    "level": 0.5
    }
   ]
  },
