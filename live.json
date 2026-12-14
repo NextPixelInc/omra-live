@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 105,
-  "level": 0.65,
-  "from": "01:44",
-  "to": "01:45",
-  "frames": 4,
+  "min": 111,
+  "level": 0.82,
+  "from": "01:50",
+  "to": "01:51",
+  "frames": 6,
   "rings": {
-   "middle": 0.7,
-   "outer": 0.58
+   "middle": 0.82,
+   "outer": 0.8
   },
-  "note": "Foule en ihram qui avance en continu vers les barrières, assez dense au premier plan mais avec des vides et des dalles visibles vers les bords.",
+  "note": "Vue large depuis le côté : foule compacte en premier plan jusqu'aux arcades, galeries des étages occupées, sans rangs de prière nets ; la Ka‘bah n'est pas visib",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -44,6 +44,10 @@
    {
     "min": 105,
     "level": 0.65
+   },
+   {
+    "min": 111,
+    "level": 0.82
    }
   ]
  },
