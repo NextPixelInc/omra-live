@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 1211,
-  "level": 0.65,
-  "from": "20:10",
-  "to": "20:11",
+  "min": 1221,
+  "level": 0.84,
+  "from": "20:20",
+  "to": "20:21",
   "frames": 6,
   "rings": {
-   "middle": 0.7,
-   "outer": 0.55
+   "middle": 0.84,
+   "outer": 0.84
   },
-  "note": "Seul le coin du Mataf en bas à gauche est visible : foule assez dense au centre du cadre, avec des dalles claires et des zones plus lâches vers les bords, et de",
+  "note": "Foule très dense et continue sur toute la largeur du bas de l'image, sans dalles visibles, avec du monde aux galeries ; la Ka‘bah n'apparaît pas.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -492,6 +492,10 @@
    {
     "min": 1211,
     "level": 0.65
+   },
+   {
+    "min": 1221,
+    "level": 0.84
    }
   ]
  },
