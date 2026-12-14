@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 490,
-  "level": 0.68,
-  "from": "08:10",
-  "to": "08:10",
+  "min": 505,
+  "level": 0.62,
+  "from": "08:24",
+  "to": "08:25",
   "frames": 6,
   "rings": {
-   "inner": 0.6,
-   "middle": 0.78,
-   "outer": 0.55
+   "inner": 0.8,
+   "middle": 0.65,
+   "outer": 0.4
   },
-  "note": "Foule dense en couronne autour de la Ka‘bah, avec un cercle dégagé près du bâtiment et des bords plus clairsemés au premier plan.",
+  "note": "Vue aérienne : foule dense autour de la Ka‘bah côté droit, côté gauche et bords plus clairsemés avec des dalles visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -205,6 +205,10 @@
    {
     "min": 490,
     "level": 0.68
+   },
+   {
+    "min": 505,
+    "level": 0.62
    }
   ]
  },
