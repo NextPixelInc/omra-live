@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 510,
-  "level": 0.2,
-  "from": "08:30",
-  "to": "08:30",
+  "min": 520,
+  "level": 0.62,
+  "from": "08:40",
+  "to": "08:40",
   "frames": 6,
   "rings": {
-   "outer": 0.2
+   "inner": 0.85,
+   "middle": 0.65,
+   "outer": 0.35
   },
-  "note": "Vue plongeante sur le bord du Mataf près de la colonnade : fidèles épars en petits groupes, grandes dalles dégagées, Ka‘bah hors champ.",
+  "note": "Foule dense autour de la Ka‘bah, surtout à droite, avec des bords et premiers plans bien plus clairsemés où les dalles se voient.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -211,6 +213,10 @@
    {
     "min": 510,
     "level": 0.2
+   },
+   {
+    "min": 520,
+    "level": 0.62
    }
   ]
  },
