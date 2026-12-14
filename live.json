@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 111,
-  "level": 0.82,
-  "from": "01:50",
-  "to": "01:51",
+  "min": 135,
+  "level": 0.17,
+  "from": "02:14",
+  "to": "02:15",
   "frames": 6,
   "rings": {
-   "middle": 0.82,
-   "outer": 0.8
+   "inner": 0.2,
+   "middle": 0.15
   },
-  "note": "Vue large depuis le côté : foule compacte en premier plan jusqu'aux arcades, galeries des étages occupées, sans rangs de prière nets ; la Ka‘bah n'est pas visib",
+  "note": "Mataf clairsemé, vu de loin par les arcades de l'étage : quelques silhouettes isolées et de larges dalles dégagées.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -48,6 +48,10 @@
    {
     "min": 111,
     "level": 0.82
+   },
+   {
+    "min": 135,
+    "level": 0.17
    }
   ]
  },
