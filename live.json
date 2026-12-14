@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-14",
-  "min": 311,
-  "level": 0.92,
-  "from": "05:10",
-  "to": "05:11",
+  "min": 321,
+  "level": 0.88,
+  "from": "05:20",
+  "to": "05:21",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.93,
-   "outer": 0.96
+   "middle": 0.9,
+   "outer": 0.85
   },
-  "note": "Mataf saturé, fidèles en rangs de prière concentriques en blanc jusqu'aux bords et aux étages, quelques vides seulement au pied de la Ka‘bah.",
+  "note": "Foule en ihram très dense, serrée jusqu'aux barrières et au premier plan, en rangs alignés pour la prière ; la Ka‘bah n'est pas visible.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -141,6 +140,10 @@
    {
     "min": 311,
     "level": 0.92
+   },
+   {
+    "min": 321,
+    "level": 0.88
    }
   ]
  },
