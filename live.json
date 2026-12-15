@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 661,
-  "level": 0.25,
-  "from": "11:00",
-  "to": "11:01",
-  "frames": 6,
+  "min": 671,
+  "level": 0.45,
+  "from": "11:10",
+  "to": "11:11",
+  "frames": 2,
   "rings": {
-   "middle": 0.28,
-   "outer": 0.2
+   "middle": 0.55,
+   "outer": 0.3
   },
-  "note": "Mataf clairsemé vu en plongée depuis le côté, avec des groupes de fidèles qui marchent et beaucoup de dalles dégagées, surtout sur les bords.",
+  "note": "Mataf vu de côté : foule compacte en bas à droite, mais dalles bien visibles et bords clairsemés ailleurs ; la Ka‘bah n'est pas dans le champ.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -172,6 +172,10 @@
    {
     "min": 661,
     "level": 0.25
+   },
+   {
+    "min": 671,
+    "level": 0.45
    }
   ]
  },
