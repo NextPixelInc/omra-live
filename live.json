@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 871,
-  "level": 0.68,
-  "from": "14:30",
-  "to": "14:31",
+  "min": 881,
+  "level": 0.3,
+  "from": "14:40",
+  "to": "14:41",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.68,
-   "outer": 0.45
+   "middle": 0.3,
+   "outer": 0.38
   },
-  "note": "Mataf très dense près de la Ka‘bah, plus clairsemé au premier plan et sur la droite où les dalles sont visibles, foule en circumambulation.",
+  "note": "Esplanade périphérique du Mataf près de Zamzam, fidèles dispersés qui marchent, dalles bien visibles, un peu plus de monde vers les bords.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -257,6 +256,10 @@
    {
     "min": 871,
     "level": 0.68
+   },
+   {
+    "min": 881,
+    "level": 0.3
    }
   ]
  },
