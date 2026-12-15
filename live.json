@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 261,
-  "level": 0.25,
-  "from": "04:20",
-  "to": "04:21",
-  "frames": 2,
+  "min": 305,
+  "level": 0.3,
+  "from": "05:04",
+  "to": "05:05",
+  "frames": 3,
   "rings": {
-   "middle": 0.25,
    "outer": 0.3
   },
-  "note": "Esplanade clairsemée aux dalles bien visibles, avec quelques groupes assis et des passants près des barrières; la Ka‘bah n'est pas dans le champ.",
+  "note": "Bord du Mataf avec des pèlerins en ihram qui circulent, dalles bien visibles et groupes plus serrés au premier plan.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -76,6 +75,10 @@
    {
     "min": 261,
     "level": 0.25
+   },
+   {
+    "min": 305,
+    "level": 0.3
    }
   ]
  },
