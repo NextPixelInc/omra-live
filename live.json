@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 941,
-  "level": 0.62,
-  "from": "15:40",
-  "to": "15:41",
-  "frames": 2,
+  "min": 951,
+  "level": 0.8,
+  "from": "15:50",
+  "to": "15:51",
+  "frames": 6,
   "rings": {
    "inner": 0.85,
-   "middle": 0.7,
-   "outer": 0.3
+   "middle": 0.8,
+   "outer": 0.72
   },
-  "note": "Fidèles en blanc alignés en rangs concentriques serrés autour de la Ka‘bah pour la prière, avec de larges dalles dégagées au premier plan et sur les bords.",
-  "prayer": true,
+  "note": "Mataf très dense, foule compacte en ihram blanc jusqu'aux premiers plans, quelques espaces au fond et sur la droite.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -285,6 +285,10 @@
    {
     "min": 941,
     "level": 0.62
+   },
+   {
+    "min": 951,
+    "level": 0.8
    }
   ]
  },
