@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 741,
-  "level": 0.55,
-  "from": "12:20",
-  "to": "12:21",
+  "min": 751,
+  "level": 0.75,
+  "from": "12:30",
+  "to": "12:31",
   "frames": 6,
   "rings": {
-   "inner": 0.78,
-   "middle": 0.5,
-   "outer": 0.3
+   "inner": 0.85,
+   "middle": 0.8,
+   "outer": 0.6
   },
-  "note": "Foule compacte et sombre dans la zone centrale, mais esplanade latérale et premiers plans parsemés de pèlerins qui marchent, dalles bien visibles.",
-  "prayer": false,
+  "note": "Mataf très dense en rangs de prière concentriques, bords plus lâches avec des dalles dégagées et des barrières visibles.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -205,6 +205,10 @@
    {
     "min": 741,
     "level": 0.55
+   },
+   {
+    "min": 751,
+    "level": 0.75
    }
   ]
  },
