@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 221,
-  "level": 0.5,
-  "from": "03:40",
-  "to": "03:41",
-  "frames": 3,
+  "min": 231,
+  "level": 0.66,
+  "from": "03:50",
+  "to": "03:51",
+  "frames": 6,
   "rings": {
+   "inner": 0.75,
+   "middle": 0.68,
    "outer": 0.5
   },
-  "note": "Seul le bord extérieur du Mataf est visible (images 4 à 6) : fidèles en mouvement, assez nombreux mais avec beaucoup de dalles dégagées. Les images 1 à 3 montre",
+  "note": "Vue aérienne entre les minarets : foule dense et mouvante vers la Ka‘bah à droite, bords et partie gauche plus clairsemés avec dalles visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -59,6 +61,10 @@
    {
     "min": 221,
     "level": 0.5
+   },
+   {
+    "min": 231,
+    "level": 0.66
    }
   ]
  },
