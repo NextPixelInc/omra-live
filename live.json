@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 475,
-  "level": 0.4,
-  "from": "07:54",
-  "to": "07:55",
-  "frames": 6,
+  "min": 495,
+  "level": 0.25,
+  "from": "08:14",
+  "to": "08:15",
+  "frames": 2,
   "rings": {
-   "inner": 0.5,
-   "middle": 0.4,
-   "outer": 0.3
+   "middle": 0.22,
+   "outer": 0.32
   },
-  "note": "Mataf modérément occupé : la foule est plus compacte vers la Ka‘bah, mais de larges zones de dalles restent visibles au milieu et sur les bords.",
+  "note": "Mataf clairsemé : les dalles sont bien visibles, avec de petits groupes épars et un peu plus de monde sur les côtés.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -113,6 +112,10 @@
    {
     "min": 475,
     "level": 0.4
+   },
+   {
+    "min": 495,
+    "level": 0.25
    }
   ]
  },
