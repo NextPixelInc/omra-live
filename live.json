@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 541,
+  "min": 561,
   "level": 0.5,
-  "from": "09:00",
-  "to": "09:01",
-  "frames": 6,
+  "from": "09:20",
+  "to": "09:21",
+  "frames": 4,
   "rings": {
-   "middle": 0.58,
-   "outer": 0.42
+   "inner": 0.78,
+   "middle": 0.5,
+   "outer": 0.25
   },
-  "note": "Plan large sur le bord du Mataf devant les arcades : foule modérée et mouvante, dalles visibles par endroits, plus dense en bas à droite.",
+  "note": "Foule dense près de la Ka‘bah, qui s'éclaircit nettement vers les bords où les dalles sont bien visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -131,6 +132,10 @@
    },
    {
     "min": 541,
+    "level": 0.5
+   },
+   {
+    "min": 561,
     "level": 0.5
    }
   ]
