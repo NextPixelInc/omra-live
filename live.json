@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 591,
-  "level": 0.58,
-  "from": "09:50",
-  "to": "09:51",
-  "frames": 6,
+  "min": 601,
+  "level": 0.5,
+  "from": "10:00",
+  "to": "10:01",
+  "frames": 5,
   "rings": {
-   "middle": 0.68,
-   "outer": 0.48
+   "middle": 0.55,
+   "outer": 0.4
   },
-  "note": "Foule en mouvement sur le Mataf, plus dense vers le bas de l'image et plus clairsemée près des arcades, où les dalles sont visibles.",
+  "note": "Foule en mouvement sur la partie visible du Mataf, plus dense au centre et près des barrières, avec des dalles bien visibles sur les bords, et qui s'éclaircit u",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -148,6 +148,10 @@
    {
     "min": 591,
     "level": 0.58
+   },
+   {
+    "min": 601,
+    "level": 0.5
    }
   ]
  },
