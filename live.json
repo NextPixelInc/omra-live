@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 765,
-  "level": 0.72,
-  "from": "12:44",
-  "to": "12:45",
+  "min": 771,
+  "level": 0.4,
+  "from": "12:50",
+  "to": "12:51",
   "frames": 6,
   "rings": {
-   "middle": 0.74,
-   "outer": 0.62
+   "middle": 0.35,
+   "outer": 0.5
   },
-  "note": "Esplanade dense vue d'en haut, foule continue qui circule, avec des dalles blanches visibles par endroits sur les bords ; la Ka‘bah n'est pas dans le champ.",
+  "note": "Esplanade en vue plongeante, dalles bien visibles au centre avec des groupes dispersés et des barrières, foule plus dense en bas à droite et le long des arcades",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -212,6 +212,10 @@
    {
     "min": 765,
     "level": 0.72
+   },
+   {
+    "min": 771,
+    "level": 0.4
    }
   ]
  },
