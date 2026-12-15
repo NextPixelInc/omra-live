@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 1180,
-  "level": 0.72,
-  "from": "19:40",
-  "to": "19:40",
-  "frames": 1,
+  "min": 1190,
+  "level": 0.75,
+  "from": "19:50",
+  "to": "19:50",
+  "frames": 6,
   "rings": {
-   "middle": 0.8,
-   "outer": 0.6
+   "inner": 0.8,
+   "middle": 0.75,
+   "outer": 0.65
   },
-  "note": "Esplanade vue de haut : foule dense et assise au centre et à droite, premier plan et bords gauche plus clairsemés, dalles visibles ; Ka‘bah hors champ.",
+  "note": "Mataf dense vu en plongée, très compact côté droit, avec un peu plus d'espace et des dalles visibles près de la balustrade à gauche.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -380,6 +381,10 @@
    {
     "min": 1180,
     "level": 0.72
+   },
+   {
+    "min": 1190,
+    "level": 0.75
    }
   ]
  },
