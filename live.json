@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 991,
-  "level": 0.88,
-  "from": "16:30",
-  "to": "16:31",
+  "min": 1001,
+  "level": 0.82,
+  "from": "16:40",
+  "to": "16:41",
   "frames": 6,
   "rings": {
-   "inner": 0.92,
-   "middle": 0.9,
-   "outer": 0.82
+   "inner": 0.6,
+   "middle": 0.85,
+   "outer": 0.9
   },
-  "note": "Mataf saturé de pèlerins sur toute l'esplanade, sans dalles visibles, avec seulement quelques zones un peu plus lâches sur le bord droit.",
+  "note": "Mataf très dense, foule compacte au premier plan et sur les bords, avec seulement une zone dégagée près du Maqam.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -305,6 +305,10 @@
    {
     "min": 991,
     "level": 0.88
+   },
+   {
+    "min": 1001,
+    "level": 0.82
    }
   ]
  },
