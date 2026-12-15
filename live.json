@@ -1,15 +1,16 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 305,
-  "level": 0.3,
-  "from": "05:04",
-  "to": "05:05",
-  "frames": 3,
+  "min": 320,
+  "level": 0.62,
+  "from": "05:20",
+  "to": "05:20",
+  "frames": 6,
   "rings": {
-   "outer": 0.3
+   "middle": 0.72,
+   "outer": 0.4
   },
-  "note": "Bord du Mataf avec des pèlerins en ihram qui circulent, dalles bien visibles et groupes plus serrés au premier plan.",
+  "note": "Foule dense au fond du Mataf, avant-plan et bords de plus en plus dégagés, dalles visibles derrière les barrières, fidèles en mouvement.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -79,6 +80,10 @@
    {
     "min": 305,
     "level": 0.3
+   },
+   {
+    "min": 320,
+    "level": 0.62
    }
   ]
  },
