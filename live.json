@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 691,
-  "level": 0.5,
-  "from": "11:30",
-  "to": "11:31",
-  "frames": 6,
+  "min": 705,
+  "level": 0.68,
+  "from": "11:44",
+  "to": "11:45",
+  "frames": 5,
   "rings": {
-   "outer": 0.5
+   "inner": 0.82,
+   "middle": 0.68,
+   "outer": 0.42
   },
-  "note": "On voit seulement le bord du Mataf, avec un flux de pèlerins en ihram qui marchent. La densité varie d'une image à l'autre, et les dalles sont bien dégagées sur",
+  "note": "Foule dense et compacte vers la Ka‘bah, qui s'éclaircit vers le bord où les dalles restent visibles, avec des fidèles en mouvement.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -183,6 +185,10 @@
    {
     "min": 691,
     "level": 0.5
+   },
+   {
+    "min": 705,
+    "level": 0.68
    }
   ]
  },
