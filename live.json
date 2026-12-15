@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 681,
-  "level": 0.6,
-  "from": "11:20",
-  "to": "11:21",
+  "min": 691,
+  "level": 0.5,
+  "from": "11:30",
+  "to": "11:31",
   "frames": 6,
   "rings": {
-   "middle": 0.68,
    "outer": 0.5
   },
-  "note": "Foule dense et en mouvement sur la gauche du Mataf, tandis que la droite, derrière les barrières, et le premier plan restent dégagés, avec les dalles bien visib",
+  "note": "On voit seulement le bord du Mataf, avec un flux de pèlerins en ihram qui marchent. La densité varie d'une image à l'autre, et les dalles sont bien dégagées sur",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -180,6 +179,10 @@
    {
     "min": 681,
     "level": 0.6
+   },
+   {
+    "min": 691,
+    "level": 0.5
    }
   ]
  },
