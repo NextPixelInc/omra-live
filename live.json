@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 671,
-  "level": 0.45,
-  "from": "11:10",
-  "to": "11:11",
-  "frames": 2,
+  "min": 681,
+  "level": 0.6,
+  "from": "11:20",
+  "to": "11:21",
+  "frames": 6,
   "rings": {
-   "middle": 0.55,
-   "outer": 0.3
+   "middle": 0.68,
+   "outer": 0.5
   },
-  "note": "Mataf vu de côté : foule compacte en bas à droite, mais dalles bien visibles et bords clairsemés ailleurs ; la Ka‘bah n'est pas dans le champ.",
+  "note": "Foule dense et en mouvement sur la gauche du Mataf, tandis que la droite, derrière les barrières, et le premier plan restent dégagés, avec les dalles bien visib",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -176,6 +176,10 @@
    {
     "min": 671,
     "level": 0.45
+   },
+   {
+    "min": 681,
+    "level": 0.6
    }
   ]
  },
