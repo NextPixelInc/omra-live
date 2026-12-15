@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 705,
-  "level": 0.68,
-  "from": "11:44",
-  "to": "11:45",
-  "frames": 5,
+  "min": 711,
+  "level": 0.5,
+  "from": "11:50",
+  "to": "11:51",
+  "frames": 6,
   "rings": {
-   "inner": 0.82,
-   "middle": 0.68,
-   "outer": 0.42
+   "inner": 0.65,
+   "middle": 0.5,
+   "outer": 0.3
   },
-  "note": "Foule dense et compacte vers la Ka‘bah, qui s'éclaircit vers le bord où les dalles restent visibles, avec des fidèles en mouvement.",
+  "note": "Foule dense près de la Ka‘bah en bas à droite, mais bords et zone du haut largement dégagés, dalles bien visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -189,6 +189,10 @@
    {
     "min": 705,
     "level": 0.68
+   },
+   {
+    "min": 711,
+    "level": 0.5
    }
   ]
  },
