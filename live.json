@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 1151,
-  "level": 0.8,
-  "from": "19:10",
-  "to": "19:11",
-  "frames": 5,
+  "min": 1160,
+  "level": 0.85,
+  "from": "19:20",
+  "to": "19:20",
+  "frames": 6,
   "rings": {
-   "inner": 0.7,
-   "middle": 0.8,
-   "outer": 0.87
+   "middle": 0.85
   },
-  "note": "Mataf très dense en vue aérienne de nuit, foule compacte jusqu'aux bords, sol clair encore visible près de la Ka‘bah.",
+  "note": "Foule très dense en ihram sur le Mataf, presque aucune dalle visible, sans rangs de prière alignés.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -369,6 +367,10 @@
    {
     "min": 1151,
     "level": 0.8
+   },
+   {
+    "min": 1160,
+    "level": 0.85
    }
   ]
  },
