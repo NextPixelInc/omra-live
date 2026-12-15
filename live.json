@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 255,
-  "level": 0.4,
-  "from": "04:14",
-  "to": "04:15",
-  "frames": 6,
+  "min": 261,
+  "level": 0.25,
+  "from": "04:20",
+  "to": "04:21",
+  "frames": 2,
   "rings": {
-   "middle": 0.35,
-   "outer": 0.42
+   "middle": 0.25,
+   "outer": 0.3
   },
-  "note": "Vue sur le bord du Mataf : premier plan dégagé derrière les barrières, foule modérée et en mouvement vers la rampe et les accès au fond, Ka‘bah hors champ.",
+  "note": "Esplanade clairsemée aux dalles bien visibles, avec quelques groupes assis et des passants près des barrières; la Ka‘bah n'est pas dans le champ.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -72,6 +72,10 @@
    {
     "min": 255,
     "level": 0.4
+   },
+   {
+    "min": 261,
+    "level": 0.25
    }
   ]
  },
