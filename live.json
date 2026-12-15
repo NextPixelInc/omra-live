@@ -1,16 +1,18 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 921,
-  "level": 0.68,
-  "from": "15:20",
-  "to": "15:21",
-  "frames": 4,
+  "min": 931,
+  "level": 0.62,
+  "from": "15:30",
+  "to": "15:31",
+  "frames": 3,
   "rings": {
-   "outer": 0.68
+   "inner": 0.85,
+   "middle": 0.7,
+   "outer": 0.3
   },
-  "note": "Pèlerins en ihram qui marchent en flux continu sur le bord du Mataf, sous les galeries : foule dense mais dalles encore visibles au premier plan à gauche.",
-  "prayer": false,
+  "note": "Fidèles en rangs de prière serrés autour de la Ka‘bah, premiers plans et bords de l'esplanade dégagés.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -275,6 +277,10 @@
    {
     "min": 921,
     "level": 0.68
+   },
+   {
+    "min": 931,
+    "level": 0.62
    }
   ]
  },
