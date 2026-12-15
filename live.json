@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 511,
-  "level": 0.2,
-  "from": "08:30",
-  "to": "08:31",
+  "min": 535,
+  "level": 0.5,
+  "from": "08:54",
+  "to": "08:55",
   "frames": 6,
   "rings": {
-   "inner": 0.1,
-   "middle": 0.2,
-   "outer": 0.3
+   "middle": 0.55,
+   "outer": 0.4
   },
-  "note": "Mataf clairsemé, dalles bien visibles autour du Maqam Ibrahim ; quelques fidèles dispersés qui marchent, un peu plus nombreux sur le côté gauche.",
+  "note": "Bord du Mataf près des galeries : foule assez dense à gauche, centre plus clairsemé avec des groupes assis, dalles visibles à droite et sur les bords.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -125,6 +124,10 @@
    {
     "min": 511,
     "level": 0.2
+   },
+   {
+    "min": 535,
+    "level": 0.5
    }
   ]
  },
