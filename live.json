@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 341,
+  "min": 351,
   "level": 0.85,
-  "from": "05:40",
-  "to": "05:41",
-  "frames": 4,
+  "from": "05:50",
+  "to": "05:51",
+  "frames": 3,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.85,
+   "middle": 0.87,
    "outer": 0.8
   },
-  "note": "Vue aérienne : Mataf blanc et compact autour de la Ka‘bah, bords pleins, cours extérieures en rangs serrés avant la prière de l'aube.",
+  "note": "Foule très dense en rangs de prière serrés pour le Fajr, pleine jusqu'aux barrières, sans dalles visibles.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -92,6 +91,10 @@
    },
    {
     "min": 341,
+    "level": 0.85
+   },
+   {
+    "min": 351,
     "level": 0.85
    }
   ]
