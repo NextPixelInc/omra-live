@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 1301,
-  "level": 0.82,
-  "from": "21:40",
-  "to": "21:41",
+  "min": 1311,
+  "level": 0.4,
+  "from": "21:50",
+  "to": "21:51",
   "frames": 6,
   "rings": {
-   "middle": 0.82,
-   "outer": 0.85
+   "outer": 0.4
   },
-  "note": "Vue en plongée sur l'esplanade : foule très dense à droite et le long des galeries, avec seulement un couloir blanc dégagé et quelques zones plus lâches en bas ",
-  "prayer": true,
+  "note": "Vue plongeante sur la périphérie du Mataf, sans la Ka‘bah : foule modérée et mouvante, dalles bien visibles à droite, plus dense vers le centre-gauche.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -428,6 +427,10 @@
    {
     "min": 1301,
     "level": 0.82
+   },
+   {
+    "min": 1311,
+    "level": 0.4
    }
   ]
  },
