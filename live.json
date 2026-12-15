@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 1140,
-  "level": 0.85,
-  "from": "19:00",
-  "to": "19:00",
-  "frames": 6,
+  "min": 1151,
+  "level": 0.8,
+  "from": "19:10",
+  "to": "19:11",
+  "frames": 5,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.87,
-   "outer": 0.82
+   "inner": 0.7,
+   "middle": 0.8,
+   "outer": 0.87
   },
-  "note": "Mataf plein à craquer sur toute l'esplanade, foule compacte jusqu'aux bords et aux premiers plans, balcons garnis, sans dalles visibles.",
+  "note": "Mataf très dense en vue aérienne de nuit, foule compacte jusqu'aux bords, sol clair encore visible près de la Ka‘bah.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -365,6 +365,10 @@
    {
     "min": 1140,
     "level": 0.85
+   },
+   {
+    "min": 1151,
+    "level": 0.8
    }
   ]
  },
