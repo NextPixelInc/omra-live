@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 751,
-  "level": 0.75,
-  "from": "12:30",
-  "to": "12:31",
+  "min": 765,
+  "level": 0.72,
+  "from": "12:44",
+  "to": "12:45",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.8,
-   "outer": 0.6
+   "middle": 0.74,
+   "outer": 0.62
   },
-  "note": "Mataf très dense en rangs de prière concentriques, bords plus lâches avec des dalles dégagées et des barrières visibles.",
-  "prayer": true,
+  "note": "Esplanade dense vue d'en haut, foule continue qui circule, avec des dalles blanches visibles par endroits sur les bords ; la Ka‘bah n'est pas dans le champ.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -209,6 +208,10 @@
    {
     "min": 751,
     "level": 0.75
+   },
+   {
+    "min": 765,
+    "level": 0.72
    }
   ]
  },
