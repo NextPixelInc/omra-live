@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 151,
-  "level": 0.76,
-  "from": "02:30",
-  "to": "02:31",
-  "frames": 6,
+  "min": 221,
+  "level": 0.5,
+  "from": "03:40",
+  "to": "03:41",
+  "frames": 3,
   "rings": {
-   "middle": 0.8,
-   "outer": 0.72
+   "outer": 0.5
   },
-  "note": "Mataf dense vu depuis les étages, foule compacte à droite et au centre, avec quelques vides au premier plan et sur les bords.",
+  "note": "Seul le bord extérieur du Mataf est visible (images 4 à 6) : fidèles en mouvement, assez nombreux mais avec beaucoup de dalles dégagées. Les images 1 à 3 montre",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -56,6 +55,10 @@
    {
     "min": 151,
     "level": 0.76
+   },
+   {
+    "min": 221,
+    "level": 0.5
    }
   ]
  },
