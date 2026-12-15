@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 361,
-  "level": 0.8,
-  "from": "06:00",
-  "to": "06:01",
-  "frames": 4,
+  "min": 431,
+  "level": 0.62,
+  "from": "07:10",
+  "to": "07:11",
+  "frames": 2,
   "rings": {
-   "middle": 0.84,
-   "outer": 0.72
+   "inner": 0.62,
+   "middle": 0.68,
+   "outer": 0.42
   },
-  "note": "Foule très dense en rangs de prière du Fajr, plein jusqu'aux barrières, avec seulement un couloir dégagé et quelques bords plus lâches.",
-  "prayer": true,
+  "note": "Mataf bien fréquenté: foule compacte au premier plan près de la Ka‘bah, plus clairsemée vers le fond près des escaliers où les dalles apparaissent.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -100,6 +101,10 @@
    {
     "min": 361,
     "level": 0.8
+   },
+   {
+    "min": 431,
+    "level": 0.62
    }
   ]
  },
