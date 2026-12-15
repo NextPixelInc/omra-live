@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 771,
-  "level": 0.4,
-  "from": "12:50",
-  "to": "12:51",
+  "min": 781,
+  "level": 0.7,
+  "from": "13:00",
+  "to": "13:01",
   "frames": 6,
   "rings": {
-   "middle": 0.35,
-   "outer": 0.5
+   "inner": 0.75,
+   "middle": 0.7,
+   "outer": 0.6
   },
-  "note": "Esplanade en vue plongeante, dalles bien visibles au centre avec des groupes dispersés et des barrières, foule plus dense en bas à droite et le long des arcades",
+  "note": "Mataf dense à gauche et au centre, avec des allées dégagées et des dalles visibles vers le bord droit ; les fidèles circulent.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -216,6 +217,10 @@
    {
     "min": 771,
     "level": 0.4
+   },
+   {
+    "min": 781,
+    "level": 0.7
    }
   ]
  },
