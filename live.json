@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 231,
-  "level": 0.66,
-  "from": "03:50",
-  "to": "03:51",
-  "frames": 6,
+  "min": 241,
+  "level": 0.65,
+  "from": "04:00",
+  "to": "04:01",
+  "frames": 2,
   "rings": {
-   "inner": 0.75,
-   "middle": 0.68,
-   "outer": 0.5
+   "outer": 0.65
   },
-  "note": "Vue aérienne entre les minarets : foule dense et mouvante vers la Ka‘bah à droite, bords et partie gauche plus clairsemés avec dalles visibles.",
+  "note": "Seul le bord du Mataf est visible (images 5 et 6) : foule assez dense en pèlerins en blanc derrière les barrières, avec des zones plus lâches vers les arcades, ",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -65,6 +63,10 @@
    {
     "min": 231,
     "level": 0.66
+   },
+   {
+    "min": 241,
+    "level": 0.65
    }
   ]
  },
