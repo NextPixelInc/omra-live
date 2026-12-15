@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-15",
-  "min": 631,
-  "level": 0.38,
-  "from": "10:30",
-  "to": "10:31",
-  "frames": 4,
+  "min": 641,
+  "level": 0.68,
+  "from": "10:40",
+  "to": "10:41",
+  "frames": 6,
   "rings": {
-   "middle": 0.5,
-   "outer": 0.25
+   "inner": 0.8,
+   "middle": 0.68,
+   "outer": 0.4
   },
-  "note": "Foule plus dense côté gauche du Mataf, mais dalles bien visibles au centre et à droite, bords plutôt dégagés.",
+  "note": "Mataf très dense côté droit (vers la Ka‘bah), bords et côté gauche nettement plus clairsemés avec dalles visibles, foule en mouvement.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -160,6 +161,10 @@
    {
     "min": 631,
     "level": 0.38
+   },
+   {
+    "min": 641,
+    "level": 0.68
    }
   ]
  },
