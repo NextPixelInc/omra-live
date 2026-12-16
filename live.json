@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 51,
-  "level": 0.88,
-  "from": "00:50",
-  "to": "00:51",
+  "min": 61,
+  "level": 0.8,
+  "from": "01:00",
+  "to": "01:01",
   "frames": 6,
   "rings": {
-   "inner": 0.92,
-   "middle": 0.88,
-   "outer": 0.82
+   "inner": 0.88,
+   "middle": 0.8,
+   "outer": 0.72
   },
-  "note": "Mataf très dense, foule compacte de pèlerins en blanc jusqu'aux bords, sans dalles visibles, avec un mouvement continu autour de la Ka‘bah.",
+  "note": "Mataf très dense, foule compacte jusqu'aux bords, quelques dalles visibles au premier plan en bas, sur les six images.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -41,6 +41,10 @@
    {
     "min": 51,
     "level": 0.88
+   },
+   {
+    "min": 61,
+    "level": 0.8
    }
   ]
  },
