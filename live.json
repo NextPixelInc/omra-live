@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 651,
-  "level": 0.8,
-  "from": "10:50",
-  "to": "10:51",
+  "min": 671,
+  "level": 0.55,
+  "from": "11:10",
+  "to": "11:11",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.82,
-   "outer": 0.7
+   "middle": 0.72,
+   "outer": 0.4
   },
-  "note": "Mataf très dense, foule compacte autour de la Ka‘bah et jusqu'aux bords, avec quelques dalles visibles au fond près des arcades.",
+  "note": "Vue sur le bord du Mataf : foule dense à droite, qui s'éclaircit vers les dalles dégagées du côté des arcades, sans rangs de prière.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -229,6 +228,10 @@
    {
     "min": 651,
     "level": 0.8
+   },
+   {
+    "min": 671,
+    "level": 0.55
    }
   ]
  },
