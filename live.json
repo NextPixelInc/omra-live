@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 81,
-  "level": 0.75,
-  "from": "01:20",
-  "to": "01:21",
-  "frames": 5,
+  "min": 91,
+  "level": 0.62,
+  "from": "01:30",
+  "to": "01:31",
+  "frames": 6,
   "rings": {
-   "middle": 0.76,
-   "outer": 0.72
+   "inner": 0.85,
+   "middle": 0.65,
+   "outer": 0.35
   },
-  "note": "Mataf dense : foule en ihram compacte et en mouvement, dalles invisibles, premiers plans bien remplis mais quelques espaces sur les côtés.",
+  "note": "Foule dense côté Ka‘bah qui s'éclaircit vers les bords, avec de larges dalles blanches dégagées au premier plan et près des galeries.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -52,6 +53,10 @@
    {
     "min": 81,
     "level": 0.75
+   },
+   {
+    "min": 91,
+    "level": 0.62
    }
   ]
  },
