@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 551,
-  "level": 0.4,
-  "from": "09:10",
-  "to": "09:11",
-  "frames": 4,
+  "min": 571,
+  "level": 0.58,
+  "from": "09:30",
+  "to": "09:31",
+  "frames": 6,
   "rings": {
-   "middle": 0.45,
-   "outer": 0.3
+   "middle": 0.65,
+   "outer": 0.45
   },
-  "note": "Mataf vu en plongée : groupes de fidèles assis ou debout par îlots au centre, avec de larges dalles dégagées sur la droite et les bords.",
+  "note": "Plan aérien d'un coin du Mataf : foule assez dense à droite et en bas, avec des dalles bien visibles et des zones dégagées près des barrières et de la colonnade",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -208,6 +208,10 @@
    {
     "min": 551,
     "level": 0.4
+   },
+   {
+    "min": 571,
+    "level": 0.58
    }
   ]
  },
