@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 61,
-  "level": 0.8,
-  "from": "01:00",
-  "to": "01:01",
+  "min": 71,
+  "level": 0.74,
+  "from": "01:10",
+  "to": "01:11",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.8,
-   "outer": 0.72
+   "middle": 0.76,
+   "outer": 0.7
   },
-  "note": "Mataf très dense, foule compacte jusqu'aux bords, quelques dalles visibles au premier plan en bas, sur les six images.",
+  "note": "Mataf dense vu depuis l'étage, foule compacte à droite et au fond, avec un couloir dégagé au centre et des bords un peu plus lâches ; les fidèles circulent sans",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -45,6 +44,10 @@
    {
     "min": 61,
     "level": 0.8
+   },
+   {
+    "min": 71,
+    "level": 0.74
    }
   ]
  },
