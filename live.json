@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 1071,
-  "level": 0.9,
-  "from": "17:50",
-  "to": "17:51",
+  "min": 1080,
+  "level": 0.88,
+  "from": "18:00",
+  "to": "18:00",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.92,
-   "outer": 0.9
+   "inner": 0.95,
+   "middle": 0.9,
+   "outer": 0.75
   },
-  "note": "Mataf plein à craquer jusqu'aux arcades, fidèles en ihram serrés en rangs concentriques autour de la Ka‘bah pour la prière du Maghrib.",
+  "note": "Mataf rempli de fidèles en rangs de prière concentriques autour de la Ka‘bah, quasi sans dalles visibles, avec des bords un peu plus lâches et des allées dégagé",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -361,6 +361,10 @@
    {
     "min": 1071,
     "level": 0.9
+   },
+   {
+    "min": 1080,
+    "level": 0.88
    }
   ]
  },
