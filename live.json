@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 901,
-  "level": 0.4,
-  "from": "15:00",
-  "to": "15:01",
-  "frames": 6,
+  "min": 915,
+  "level": 0.8,
+  "from": "15:14",
+  "to": "15:15",
+  "frames": 5,
   "rings": {
-   "middle": 0.45,
-   "outer": 0.35
+   "inner": 0.88,
+   "middle": 0.82,
+   "outer": 0.7
   },
-  "note": "Vue en plongée sur l'esplanade en bordure du Mataf (la Ka‘bah n'est pas visible) : foule dispersée avec des groupes assis, beaucoup de dalles dégagées.",
+  "note": "Mataf très dense autour de la Ka‘bah et à mi-distance, avec des bords et premiers plans un peu plus lâches où les dalles apparaissent.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -292,6 +293,10 @@
    {
     "min": 901,
     "level": 0.4
+   },
+   {
+    "min": 915,
+    "level": 0.8
    }
   ]
  },
