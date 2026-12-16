@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 375,
-  "level": 0.82,
-  "from": "06:14",
-  "to": "06:15",
+  "min": 395,
+  "level": 0.7,
+  "from": "06:34",
+  "to": "06:35",
   "frames": 6,
   "rings": {
-   "middle": 0.83,
-   "outer": 0.8
+   "outer": 0.7
   },
-  "note": "Mataf très dense, une masse de pèlerins en ihram jusqu'aux arcades, sans dalles visibles, et la Ka‘bah hors champ.",
+  "note": "Seul le bord extérieur du Mataf est visible en bas à gauche : foule dense avec quelques dalles visibles, la Ka‘bah hors champ.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -168,6 +167,10 @@
    {
     "min": 375,
     "level": 0.82
+   },
+   {
+    "min": 395,
+    "level": 0.7
    }
   ]
  },
