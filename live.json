@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 915,
-  "level": 0.8,
-  "from": "15:14",
-  "to": "15:15",
-  "frames": 5,
+  "min": 925,
+  "level": 0.72,
+  "from": "15:24",
+  "to": "15:25",
+  "frames": 4,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.82,
-   "outer": 0.7
+   "middle": 0.75,
+   "outer": 0.68
   },
-  "note": "Mataf très dense autour de la Ka‘bah et à mi-distance, avec des bords et premiers plans un peu plus lâches où les dalles apparaissent.",
-  "prayer": false,
+  "note": "Foule dense assise en rangs de prière avant le ‘Asr, avec des allées dégagées entre les barrières et un parvis très chargé en bordure ; la Ka‘bah n'est pas visi",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -297,6 +296,10 @@
    {
     "min": 915,
     "level": 0.8
+   },
+   {
+    "min": 925,
+    "level": 0.72
    }
   ]
  },
