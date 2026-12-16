@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 530,
-  "level": 0.45,
-  "from": "08:50",
-  "to": "08:50",
-  "frames": 6,
+  "min": 545,
+  "level": 0.5,
+  "from": "09:04",
+  "to": "09:05",
+  "frames": 2,
   "rings": {
-   "outer": 0.45
+   "inner": 0.78,
+   "middle": 0.45,
+   "outer": 0.3
   },
-  "note": "Vue fixe sur le bord extérieur du Mataf : pèlerins en ihram qui marchent en flux continu, dalles bien visibles, sans voir la Ka‘bah.",
+  "note": "Vue large de l'esplanade : foule compacte en bas à droite, zone centrale parsemée de petits groupes assis, bords et dalles bien dégagés.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -199,6 +201,10 @@
    {
     "min": 530,
     "level": 0.45
+   },
+   {
+    "min": 545,
+    "level": 0.5
    }
   ]
  },
