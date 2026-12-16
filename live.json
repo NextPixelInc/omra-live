@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 431,
-  "level": 0.3,
-  "from": "07:10",
-  "to": "07:11",
-  "frames": 5,
+  "min": 445,
+  "level": 0.25,
+  "from": "07:24",
+  "to": "07:25",
+  "frames": 6,
   "rings": {
-   "outer": 0.3
+   "inner": 0.3,
+   "middle": 0.25,
+   "outer": 0.25
   },
-  "note": "Seul le bord du Mataf est visible : des pèlerins en ihram circulent par petits groupes, avec de larges dalles dégagées.",
+  "note": "Mataf clairsemé vu de haut, dalles bien visibles, avec des groupes dispersés et un peu plus de monde vers le bas et la gauche du cadre. La Ka‘bah n'est pas dans",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -179,6 +181,10 @@
    {
     "min": 431,
     "level": 0.3
+   },
+   {
+    "min": 445,
+    "level": 0.25
    }
   ]
  },
