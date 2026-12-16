@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 171,
-  "level": 0.6,
-  "from": "02:50",
-  "to": "02:51",
+  "min": 181,
+  "level": 0.72,
+  "from": "03:00",
+  "to": "03:01",
   "frames": 6,
   "rings": {
    "inner": 0.85,
-   "middle": 0.6,
-   "outer": 0.35
+   "middle": 0.74,
+   "outer": 0.58
   },
-  "note": "Foule compacte au pied de la Ka‘bah, surtout côté avant et droit, mais dalles bien visibles au fond et à gauche, avec des bords clairsemés.",
+  "note": "Mataf dense autour de la Ka‘bah, avec un premier plan et des bords plus lâches où les dalles apparaissent.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -89,6 +89,10 @@
    {
     "min": 171,
     "level": 0.6
+   },
+   {
+    "min": 181,
+    "level": 0.72
    }
   ]
  },
