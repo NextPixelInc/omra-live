@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 400,
-  "level": 0.6,
-  "from": "06:40",
-  "to": "06:40",
-  "frames": 6,
+  "min": 431,
+  "level": 0.3,
+  "from": "07:10",
+  "to": "07:11",
+  "frames": 5,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.6,
-   "outer": 0.4
+   "outer": 0.3
   },
-  "note": "Foule compacte et sombre près de la Ka‘bah (coin bas droit), qui s'éclaircit vers l'esplanade où les dalles restent bien visibles ; les fidèles circulent.",
+  "note": "Seul le bord du Mataf est visible : des pèlerins en ihram circulent par petits groupes, avec de larges dalles dégagées.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -177,6 +175,10 @@
    {
     "min": 400,
     "level": 0.6
+   },
+   {
+    "min": 431,
+    "level": 0.3
    }
   ]
  },
