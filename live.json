@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 265,
-  "level": 0.72,
-  "from": "04:24",
-  "to": "04:25",
-  "frames": 6,
+  "min": 271,
+  "level": 0.22,
+  "from": "04:30",
+  "to": "04:31",
+  "frames": 4,
   "rings": {
-   "middle": 0.74,
-   "outer": 0.68
+   "outer": 0.22
   },
-  "note": "Seule une bande du Mataf est visible en bas de l'image : foule dense et continue, sans dalles visibles, un peu plus lâche sur la droite.",
+  "note": "Esplanade clairsemée vue d'en haut, dalles largement visibles, petits groupes assis sur les tapis et quelques personnes qui marchent près des barrières.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -124,6 +123,10 @@
    {
     "min": 265,
     "level": 0.72
+   },
+   {
+    "min": 271,
+    "level": 0.22
    }
   ]
  },
