@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 1171,
-  "level": 0.93,
-  "from": "19:30",
-  "to": "19:31",
+  "min": 1185,
+  "level": 0.72,
+  "from": "19:44",
+  "to": "19:45",
   "frames": 6,
   "rings": {
-   "inner": 0.95,
-   "middle": 0.94,
-   "outer": 0.88
+   "inner": 0.85,
+   "middle": 0.72,
+   "outer": 0.6
   },
-  "note": "Mataf saturé de fidèles en blanc, alignés en rangs concentriques de prière (Isha), sans dalle visible, jusqu'aux bords.",
-  "prayer": true,
+  "note": "Mataf dense autour de la Ka‘bah, avec des dalles visibles côté gauche et sur les bords, foule en mouvement.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -401,6 +401,10 @@
    {
     "min": 1171,
     "level": 0.93
+   },
+   {
+    "min": 1185,
+    "level": 0.72
    }
   ]
  },
