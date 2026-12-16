@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 885,
+  "min": 901,
   "level": 0.4,
-  "from": "14:44",
-  "to": "14:45",
-  "frames": 5,
+  "from": "15:00",
+  "to": "15:01",
+  "frames": 6,
   "rings": {
-   "inner": 0.45,
-   "middle": 0.4,
-   "outer": 0.3
+   "middle": 0.45,
+   "outer": 0.35
   },
-  "note": "Vue aérienne : fidèles nombreux mais dispersés en mouvement, dalles blanches bien visibles, quelques groupes assis en rangées sur les côtés. L'anneau intérieur ",
+  "note": "Vue en plongée sur l'esplanade en bordure du Mataf (la Ka‘bah n'est pas visible) : foule dispersée avec des groupes assis, beaucoup de dalles dégagées.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -288,6 +287,10 @@
    },
    {
     "min": 885,
+    "level": 0.4
+   },
+   {
+    "min": 901,
     "level": 0.4
    }
   ]
