@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 191,
-  "level": 0.6,
-  "from": "03:10",
-  "to": "03:11",
+  "min": 201,
+  "level": 0.72,
+  "from": "03:20",
+  "to": "03:21",
   "frames": 6,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.6,
-   "outer": 0.35
+   "inner": 0.85,
+   "middle": 0.72,
+   "outer": 0.55
   },
-  "note": "Foule compacte autour de la Ka‘bah qui tourne, mais l'espace côté bords et au premier plan reste dégagé, avec des dalles bien visibles.",
+  "note": "Mataf dense autour de la Ka‘bah, avec des premiers plans et des bords plus clairsemés où les dalles sont visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -97,6 +97,10 @@
    {
     "min": 191,
     "level": 0.6
+   },
+   {
+    "min": 201,
+    "level": 0.72
    }
   ]
  },
