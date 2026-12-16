@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 445,
-  "level": 0.25,
-  "from": "07:24",
-  "to": "07:25",
-  "frames": 6,
+  "min": 495,
+  "level": 0.6,
+  "from": "08:14",
+  "to": "08:15",
+  "frames": 4,
   "rings": {
-   "inner": 0.3,
-   "middle": 0.25,
-   "outer": 0.25
+   "inner": 0.8,
+   "middle": 0.6,
+   "outer": 0.35
   },
-  "note": "Mataf clairsemé vu de haut, dalles bien visibles, avec des groupes dispersés et un peu plus de monde vers le bas et la gauche du cadre. La Ka‘bah n'est pas dans",
+  "note": "Foule compacte au premier plan près de la Ka‘bah, qui s'éclaircit vers le fond et les bords où les dalles sont bien visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -185,6 +185,10 @@
    {
     "min": 445,
     "level": 0.25
+   },
+   {
+    "min": 495,
+    "level": 0.6
    }
   ]
  },
