@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 501,
-  "level": 0.15,
-  "from": "08:20",
-  "to": "08:21",
+  "min": 525,
+  "level": 0.58,
+  "from": "08:44",
+  "to": "08:45",
   "frames": 6,
   "rings": {
-   "outer": 0.15
+   "inner": 0.75,
+   "middle": 0.58,
+   "outer": 0.38
   },
-  "note": "Esplanade clairsemée vue de haut, dalles bien visibles, quelques groupes dispersés qui marchent près des barrières et d'une nacelle élévatrice, Ka‘bah hors cham",
+  "note": "Foule dense près de la Ka‘bah (en haut à droite) qui s'éclaircit vers les bords, où les dalles restent bien visibles ; la foule circule, sans rangs de prière.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -191,6 +193,10 @@
    {
     "min": 501,
     "level": 0.15
+   },
+   {
+    "min": 525,
+    "level": 0.58
    }
   ]
  },
