@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 330,
-  "level": 0.4,
-  "from": "05:30",
-  "to": "05:30",
-  "frames": 5,
+  "min": 340,
+  "level": 0.88,
+  "from": "05:40",
+  "to": "05:40",
+  "frames": 6,
   "rings": {
-   "middle": 0.55,
-   "outer": 0.3
+   "inner": 0.93,
+   "middle": 0.88,
+   "outer": 0.75
   },
-  "note": "Fidèles assis en blocs compacts avant la prière de l'aube, avec de larges dalles dégagées et quelques personnes isolées qui marchent ; la Ka‘bah n'est pas visib",
+  "note": "Foule en ihram très dense, alignée en rangs de prière pour le Fajr, sans dalles visibles. Seul le plan large montre des bords un peu plus dégagés près de la bar",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -152,6 +153,10 @@
    {
     "min": 330,
     "level": 0.4
+   },
+   {
+    "min": 340,
+    "level": 0.88
    }
   ]
  },
