@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 340,
+  "min": 350,
   "level": 0.88,
-  "from": "05:40",
-  "to": "05:40",
-  "frames": 6,
+  "from": "05:50",
+  "to": "05:50",
+  "frames": 4,
   "rings": {
    "inner": 0.93,
-   "middle": 0.88,
-   "outer": 0.75
+   "middle": 0.9,
+   "outer": 0.8
   },
-  "note": "Foule en ihram très dense, alignée en rangs de prière pour le Fajr, sans dalles visibles. Seul le plan large montre des bords un peu plus dégagés près de la bar",
+  "note": "Foule de prière du Fajr très dense, fidèles en ihram serrés en rangs, bords un peu plus lâches avec barrières et quelques zones dégagées.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -156,6 +156,10 @@
    },
    {
     "min": 340,
+    "level": 0.88
+   },
+   {
+    "min": 350,
     "level": 0.88
    }
   ]
