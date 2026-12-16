@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 611,
-  "level": 0.6,
-  "from": "10:10",
-  "to": "10:11",
-  "frames": 6,
+  "min": 631,
+  "level": 0.58,
+  "from": "10:30",
+  "to": "10:31",
+  "frames": 3,
   "rings": {
-   "inner": 0.75,
-   "middle": 0.6,
-   "outer": 0.4
+   "inner": 0.78,
+   "middle": 0.58,
+   "outer": 0.3
   },
-  "note": "Foule dense côté droit et en bas, qui se desserre au fil des images ; les bords gauche et haut restent dégagés, avec de larges dalles visibles.",
+  "note": "Foule dense côté Ka‘bah qui s'éclaircit vers les bords, où les dalles sont bien visibles, avec des fidèles en mouvement.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -221,6 +221,10 @@
    {
     "min": 611,
     "level": 0.6
+   },
+   {
+    "min": 631,
+    "level": 0.58
    }
   ]
  },
