@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 291,
-  "level": 0.45,
-  "from": "04:50",
-  "to": "04:51",
-  "frames": 6,
+  "min": 305,
+  "level": 0.55,
+  "from": "05:04",
+  "to": "05:05",
+  "frames": 3,
   "rings": {
-   "middle": 0.25,
-   "outer": 0.6
+   "middle": 0.6,
+   "outer": 0.45
   },
-  "note": "Grande zone balisée et dégagée au premier plan, avec une foule dense mais en mouvement sur les bords du fond et à droite; la Ka‘bah n'est pas visible.",
+  "note": "Foule compacte en blocs au premier plan et au centre, mais de larges dalles dégagées sur les côtés et les bords.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -136,6 +136,10 @@
    {
     "min": 291,
     "level": 0.45
+   },
+   {
+    "min": 305,
+    "level": 0.55
    }
   ]
  },
