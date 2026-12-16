@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 731,
-  "level": 0.4,
-  "from": "12:10",
-  "to": "12:11",
-  "frames": 6,
+  "min": 741,
+  "level": 0.6,
+  "from": "12:20",
+  "to": "12:21",
+  "frames": 3,
   "rings": {
-   "middle": 0.4,
-   "outer": 0.3
+   "middle": 0.5,
+   "outer": 0.8
   },
-  "note": "Mataf modérément occupé, pèlerins dispersés et dalles bien visibles au centre, avec des groupes assis plus denses près du Maqâm à droite.",
-  "prayer": false,
+  "note": "Foule très dense et assise en rangs sur les côtés, avec un passage central plus clairsemé où l'on circule encore, avant la prière du Dhuhr.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -244,6 +244,10 @@
    {
     "min": 731,
     "level": 0.4
+   },
+   {
+    "min": 741,
+    "level": 0.6
    }
   ]
  },
