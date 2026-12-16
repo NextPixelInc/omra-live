@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 271,
-  "level": 0.22,
-  "from": "04:30",
-  "to": "04:31",
-  "frames": 4,
+  "min": 281,
+  "level": 0.8,
+  "from": "04:40",
+  "to": "04:41",
+  "frames": 6,
   "rings": {
-   "outer": 0.22
+   "inner": 0.82,
+   "middle": 0.82,
+   "outer": 0.76
   },
-  "note": "Esplanade clairsemée vue d'en haut, dalles largement visibles, petits groupes assis sur les tapis et quelques personnes qui marchent près des barrières.",
+  "note": "Mataf très dense sur les six images, foule compacte jusqu'aux bords, avec quelques dalles visibles au premier plan et un léger relâchement en périphérie.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -127,6 +129,10 @@
    {
     "min": 271,
     "level": 0.22
+   },
+   {
+    "min": 281,
+    "level": 0.8
    }
   ]
  },
