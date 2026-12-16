@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 305,
-  "level": 0.55,
-  "from": "05:04",
-  "to": "05:05",
-  "frames": 3,
+  "min": 311,
+  "level": 0.5,
+  "from": "05:10",
+  "to": "05:11",
+  "frames": 6,
   "rings": {
-   "middle": 0.6,
-   "outer": 0.45
+   "outer": 0.5
   },
-  "note": "Foule compacte en blocs au premier plan et au centre, mais de larges dalles dégagées sur les côtés et les bords.",
+  "note": "Seul le bord du Mataf est visible (la Ka‘bah est hors champ) : foule modérée qui marche, premiers plans barriérés et dégagés, un peu plus clairsemée vers la fin",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -140,6 +139,10 @@
    {
     "min": 305,
     "level": 0.55
+   },
+   {
+    "min": 311,
+    "level": 0.5
    }
   ]
  },
