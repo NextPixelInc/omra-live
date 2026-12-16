@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 495,
-  "level": 0.6,
-  "from": "08:14",
-  "to": "08:15",
-  "frames": 4,
+  "min": 501,
+  "level": 0.15,
+  "from": "08:20",
+  "to": "08:21",
+  "frames": 6,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.6,
-   "outer": 0.35
+   "outer": 0.15
   },
-  "note": "Foule compacte au premier plan près de la Ka‘bah, qui s'éclaircit vers le fond et les bords où les dalles sont bien visibles.",
+  "note": "Esplanade clairsemée vue de haut, dalles bien visibles, quelques groupes dispersés qui marchent près des barrières et d'une nacelle élévatrice, Ka‘bah hors cham",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -189,6 +187,10 @@
    {
     "min": 495,
     "level": 0.6
+   },
+   {
+    "min": 501,
+    "level": 0.15
    }
   ]
  },
