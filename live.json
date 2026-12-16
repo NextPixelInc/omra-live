@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 545,
-  "level": 0.5,
-  "from": "09:04",
-  "to": "09:05",
-  "frames": 2,
+  "min": 551,
+  "level": 0.4,
+  "from": "09:10",
+  "to": "09:11",
+  "frames": 4,
   "rings": {
-   "inner": 0.78,
    "middle": 0.45,
    "outer": 0.3
   },
-  "note": "Vue large de l'esplanade : foule compacte en bas à droite, zone centrale parsemée de petits groupes assis, bords et dalles bien dégagés.",
+  "note": "Mataf vu en plongée : groupes de fidèles assis ou debout par îlots au centre, avec de larges dalles dégagées sur la droite et les bords.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -205,6 +204,10 @@
    {
     "min": 545,
     "level": 0.5
+   },
+   {
+    "min": 551,
+    "level": 0.4
    }
   ]
  },
