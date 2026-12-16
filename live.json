@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 361,
-  "level": 0.78,
-  "from": "06:00",
-  "to": "06:01",
-  "frames": 3,
+  "min": 375,
+  "level": 0.82,
+  "from": "06:14",
+  "to": "06:15",
+  "frames": 6,
   "rings": {
-   "inner": 0.5,
-   "middle": 0.8,
-   "outer": 0.85
+   "middle": 0.83,
+   "outer": 0.8
   },
-  "note": "Fidèles en rangs de prière du Fajr, très denses sur les côtés et les bords, avec une allée dégagée près du centre.",
-  "prayer": true,
+  "note": "Mataf très dense, une masse de pèlerins en ihram jusqu'aux arcades, sans dalles visibles, et la Ka‘bah hors champ.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -165,6 +164,10 @@
    {
     "min": 361,
     "level": 0.78
+   },
+   {
+    "min": 375,
+    "level": 0.82
    }
   ]
  },
