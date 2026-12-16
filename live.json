@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-16",
-  "min": 871,
+  "min": 885,
   "level": 0.4,
-  "from": "14:30",
-  "to": "14:31",
-  "frames": 6,
+  "from": "14:44",
+  "to": "14:45",
+  "frames": 5,
   "rings": {
-   "inner": 0.5,
+   "inner": 0.45,
    "middle": 0.4,
-   "outer": 0.28
+   "outer": 0.3
   },
-  "note": "Foule modérée qui circule, dalles bien visibles entre les groupes, avec des blocs denses de fidèles assis à droite et des bords plutôt dégagés.",
+  "note": "Vue aérienne : fidèles nombreux mais dispersés en mouvement, dalles blanches bien visibles, quelques groupes assis en rangées sur les côtés. L'anneau intérieur ",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -284,6 +284,10 @@
    },
    {
     "min": 871,
+    "level": 0.4
+   },
+   {
+    "min": 885,
     "level": 0.4
    }
   ]
