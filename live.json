@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 1351,
-  "level": 0.92,
-  "from": "22:30",
-  "to": "22:31",
+  "min": 1361,
+  "level": 0.8,
+  "from": "22:40",
+  "to": "22:41",
   "frames": 6,
   "rings": {
-   "inner": 0.95,
-   "middle": 0.93,
-   "outer": 0.86
+   "inner": 0.88,
+   "middle": 0.85,
+   "outer": 0.62
   },
-  "note": "Mataf saturé de fidèles en ihram, sans dalle visible sauf quelques trouées au bord gauche, avec des rangs courbes alignés autour de la Ka‘bah sur les dernières ",
-  "prayer": true,
+  "note": "Mataf très dense en vue plongeante, foule compacte jusqu'aux bords, avec des bords un peu plus lâches où l'on voit encore des dalles.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -537,6 +537,10 @@
    {
     "min": 1351,
     "level": 0.92
+   },
+   {
+    "min": 1361,
+    "level": 0.8
    }
   ]
  },
