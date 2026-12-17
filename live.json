@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 915,
+  "min": 925,
   "level": 0.72,
-  "from": "15:14",
-  "to": "15:15",
-  "frames": 1,
+  "from": "15:24",
+  "to": "15:25",
+  "frames": 5,
   "rings": {
-   "outer": 0.72
+   "middle": 0.78,
+   "outer": 0.62
   },
-  "note": "Seule la dernière image montre l'esplanade, dense avec des fidèles assis à gauche, d'autres qui marchent au centre et à droite, et des barrières. Les images 1 à",
-  "prayer": false,
+  "note": "Foule dense sur l'esplanade, avec quelques zones de dalles dégagées sur les bords, et fidèles qui semblent se ranger avant la prière d'Asr.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -358,6 +359,10 @@
    },
    {
     "min": 915,
+    "level": 0.72
+   },
+   {
+    "min": 925,
     "level": 0.72
    }
   ]
