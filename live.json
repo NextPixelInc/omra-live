@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 740,
-  "level": 0.4,
-  "from": "12:20",
-  "to": "12:20",
-  "frames": 3,
+  "min": 750,
+  "level": 0.88,
+  "from": "12:30",
+  "to": "12:30",
+  "frames": 6,
   "rings": {
-   "middle": 0.4,
-   "outer": 0.35
+   "inner": 0.93,
+   "middle": 0.9,
+   "outer": 0.8
   },
-  "note": "Mataf modérément fréquenté, dalles bien visibles au centre, foule plus compacte sur les gradins et en groupes près des barrières.",
-  "prayer": false,
+  "note": "Prière du Dhuhr : fidèles en rangs concentriques serrés autour de la Ka‘bah, Mataf plein, avec seulement quelques dalles visibles sur les bords.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -296,6 +297,10 @@
    {
     "min": 740,
     "level": 0.4
+   },
+   {
+    "min": 750,
+    "level": 0.88
    }
   ]
  },
