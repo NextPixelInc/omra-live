@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 1015,
-  "level": 0.82,
-  "from": "16:54",
-  "to": "16:55",
-  "frames": 5,
+  "min": 1021,
+  "level": 0.87,
+  "from": "17:00",
+  "to": "17:01",
+  "frames": 6,
   "rings": {
-   "middle": 0.85,
-   "outer": 0.8
+   "inner": 0.88,
+   "middle": 0.9,
+   "outer": 0.82
   },
-  "note": "Foule très dense en ihram sur le Mataf, serrée jusqu'aux bords et aux galeries, avec seulement un étroit couloir dégagé sur les plans larges ; la Ka‘bah n'est p",
+  "note": "Mataf très dense, foule compacte jusqu'aux bords et autour de la Ka‘bah, sans dalles visibles, avec des bords un peu plus lâches vers les arcades.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -400,6 +401,10 @@
    {
     "min": 1015,
     "level": 0.82
+   },
+   {
+    "min": 1021,
+    "level": 0.87
    }
   ]
  },
