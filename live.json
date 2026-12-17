@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 1071,
-  "level": 0.86,
-  "from": "17:50",
-  "to": "17:51",
-  "frames": 4,
+  "min": 1081,
+  "level": 0.95,
+  "from": "18:00",
+  "to": "18:01",
+  "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.86,
-   "outer": 0.82
+   "inner": 0.95,
+   "middle": 0.95,
+   "outer": 0.93
   },
-  "note": "Mataf plein jusqu'aux bords, fidèles en ihram serrés en rangs autour de la Ka‘bah, étages supérieurs eux aussi occupés.",
+  "note": "Mataf saturé de fidèles en rangs de prière serrés, en cercles concentriques autour de la Ka‘bah, sans dalle visible jusqu'aux bords.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -425,6 +425,10 @@
    {
     "min": 1071,
     "level": 0.86
+   },
+   {
+    "min": 1081,
+    "level": 0.95
    }
   ]
  },
