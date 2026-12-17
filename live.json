@@ -1,18 +1,14 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 321,
-  "level": 0.88,
-  "from": "05:20",
-  "to": "05:21",
-  "frames": 6,
-  "rings": {
-   "inner": 0.85,
-   "middle": 0.9,
-   "outer": 0.92
-  },
-  "note": "Mataf plein jusqu'aux bords, fidèles en rangs concentriques serrés autour de la Ka‘bah, avec quelques espaces près de la Ka‘bah.",
-  "prayer": true,
+  "min": 335,
+  "level": 0.3,
+  "from": "05:34",
+  "to": "05:35",
+  "frames": 2,
+  "rings": {},
+  "note": "Mataf vu de loin et plutôt clairsemé, avec des dalles claires bien visibles, alors que les cours alentour sont remplies de rangs de fidèles avant l'adhan du Faj",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -149,6 +145,10 @@
    {
     "min": 321,
     "level": 0.88
+   },
+   {
+    "min": 335,
+    "level": 0.3
    }
   ]
  },
