@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 1041,
-  "level": 0.88,
-  "from": "17:20",
-  "to": "17:21",
+  "min": 1055,
+  "level": 0.78,
+  "from": "17:34",
+  "to": "17:35",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.92,
-   "outer": 0.82
+   "inner": 0.75,
+   "middle": 0.72,
+   "outer": 0.85
   },
-  "note": "Mataf très dense et plein jusqu'aux bords, avec quelques dalles visibles seulement en haut à droite et près des barrières ; la foule semble debout en rangs serr",
-  "prayer": true,
+  "note": "Vue aérienne du Mataf dense autour de la Ka‘bah, avec les galeries et le pourtour très remplis de fidèles assis en rangs serrés.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -413,6 +413,10 @@
    {
     "min": 1041,
     "level": 0.88
+   },
+   {
+    "min": 1055,
+    "level": 0.78
    }
   ]
  },
