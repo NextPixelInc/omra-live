@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 281,
-  "level": 0.8,
-  "from": "04:40",
-  "to": "04:41",
+  "min": 291,
+  "level": 0.82,
+  "from": "04:50",
+  "to": "04:51",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.8,
-   "outer": 0.82
+   "middle": 0.85,
+   "outer": 0.8
   },
-  "note": "Mataf dense vu depuis la colonnade : foule sombre compacte près de la Ka‘bah, pèlerins en blanc serrés jusqu'aux bords du cadre, quelques dalles libres près du ",
-  "prayer": false,
+  "note": "Plan large depuis les étages : foule compacte et serrée au pied de la galerie, sans dalles visibles, la Ka‘bah elle-même n'apparaît pas ; l'étage supérieur est ",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -133,6 +132,10 @@
    {
     "min": 281,
     "level": 0.8
+   },
+   {
+    "min": 291,
+    "level": 0.82
    }
   ]
  },
