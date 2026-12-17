@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 1181,
-  "level": 0.8,
-  "from": "19:40",
-  "to": "19:41",
+  "min": 1191,
+  "level": 0.72,
+  "from": "19:50",
+  "to": "19:51",
   "frames": 6,
   "rings": {
-   "middle": 0.83,
-   "outer": 0.74
+   "inner": 0.85,
+   "middle": 0.72,
+   "outer": 0.6
   },
-  "note": "Vue plongeante sur une esplanade très dense, sans la Ka‘bah visible, avec une foule compacte au centre et quelques dalles dégagées à gauche.",
+  "note": "Mataf dense autour de la Ka‘bah, foule qui circule, bords et premiers plans un peu plus clairsemés avec quelques dalles visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -468,6 +469,10 @@
    {
     "min": 1181,
     "level": 0.8
+   },
+   {
+    "min": 1191,
+    "level": 0.72
    }
   ]
  },
