@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 905,
-  "level": 0.7,
-  "from": "15:04",
-  "to": "15:05",
-  "frames": 4,
+  "min": 915,
+  "level": 0.72,
+  "from": "15:14",
+  "to": "15:15",
+  "frames": 1,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.7,
-   "outer": 0.5
+   "outer": 0.72
   },
-  "note": "Vue aérienne : Mataf dense autour de la Ka‘bah, bords et pourtour un peu plus clairsemés, grande esplanade extérieure dégagée.",
+  "note": "Seule la dernière image montre l'esplanade, dense avec des fidèles assis à gauche, d'autres qui marchent au centre et à droite, et des barrières. Les images 1 à",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -357,6 +355,10 @@
    {
     "min": 905,
     "level": 0.7
+   },
+   {
+    "min": 915,
+    "level": 0.72
    }
   ]
  },
