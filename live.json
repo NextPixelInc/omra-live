@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 1055,
+  "min": 1061,
   "level": 0.78,
-  "from": "17:34",
-  "to": "17:35",
+  "from": "17:40",
+  "to": "17:41",
   "frames": 6,
   "rings": {
-   "inner": 0.75,
-   "middle": 0.72,
-   "outer": 0.85
+   "inner": 0.92,
+   "middle": 0.8,
+   "outer": 0.62
   },
-  "note": "Vue aérienne du Mataf dense autour de la Ka‘bah, avec les galeries et le pourtour très remplis de fidèles assis en rangs serrés.",
+  "note": "Mataf très dense autour de la Ka‘bah, avec des arcs serrés de fidèles qui tournent, et un premier plan plus clairsemé où les dalles se voient, surtout dans les ",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -416,6 +416,10 @@
    },
    {
     "min": 1055,
+    "level": 0.78
+   },
+   {
+    "min": 1061,
     "level": 0.78
    }
   ]
