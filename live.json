@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 1061,
-  "level": 0.78,
-  "from": "17:40",
-  "to": "17:41",
-  "frames": 6,
+  "min": 1071,
+  "level": 0.86,
+  "from": "17:50",
+  "to": "17:51",
+  "frames": 4,
   "rings": {
-   "inner": 0.92,
-   "middle": 0.8,
-   "outer": 0.62
+   "inner": 0.88,
+   "middle": 0.86,
+   "outer": 0.82
   },
-  "note": "Mataf très dense autour de la Ka‘bah, avec des arcs serrés de fidèles qui tournent, et un premier plan plus clairsemé où les dalles se voient, surtout dans les ",
-  "prayer": false,
+  "note": "Mataf plein jusqu'aux bords, fidèles en ihram serrés en rangs autour de la Ka‘bah, étages supérieurs eux aussi occupés.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -421,6 +421,10 @@
    {
     "min": 1061,
     "level": 0.78
+   },
+   {
+    "min": 1071,
+    "level": 0.86
    }
   ]
  },
