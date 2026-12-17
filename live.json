@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 730,
-  "level": 0.42,
-  "from": "12:10",
-  "to": "12:10",
-  "frames": 6,
+  "min": 740,
+  "level": 0.4,
+  "from": "12:20",
+  "to": "12:20",
+  "frames": 3,
   "rings": {
-   "inner": 0.62,
    "middle": 0.4,
-   "outer": 0.3
+   "outer": 0.35
   },
-  "note": "Foule compacte et assise près du centre, tandis que des fidèles circulent de façon clairsemée vers la droite et en bas, avec de larges dalles dégagées.",
+  "note": "Mataf modérément fréquenté, dalles bien visibles au centre, foule plus compacte sur les gradins et en groupes près des barrières.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -293,6 +292,10 @@
    {
     "min": 730,
     "level": 0.42
+   },
+   {
+    "min": 740,
+    "level": 0.4
    }
   ]
  },
