@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 91,
-  "level": 0.88,
-  "from": "01:30",
-  "to": "01:31",
-  "frames": 6,
+  "min": 101,
+  "level": 0.78,
+  "from": "01:40",
+  "to": "01:41",
+  "frames": 2,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.88,
-   "outer": 0.85
+   "outer": 0.78
   },
-  "note": "Mataf très dense et plein jusqu'aux bords, foule compacte tout autour de la Ka‘bah, avec seulement quelques éclaircies au premier plan.",
+  "note": "Seul le bord du Mataf apparaît en bas des plans 5 et 6, très dense et serré, avec des fidèles aussi aux galeries. La Ka‘bah et les anneaux intérieurs ne sont pa",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -57,6 +55,10 @@
    {
     "min": 91,
     "level": 0.88
+   },
+   {
+    "min": 101,
+    "level": 0.78
    }
   ]
  },
