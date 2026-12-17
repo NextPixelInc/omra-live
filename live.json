@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 590,
-  "level": 0.72,
-  "from": "09:50",
-  "to": "09:50",
-  "frames": 6,
+  "min": 600,
+  "level": 0.18,
+  "from": "10:00",
+  "to": "10:00",
+  "frames": 4,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.72,
-   "outer": 0.55
+   "middle": 0.2,
+   "outer": 0.17
   },
-  "note": "Mataf dense et très peuplé près de la Ka‘bah, avec des dalles visibles au premier plan et sur les bords gauches, où la foule est plus lâche.",
+  "note": "Esplanade clairsemée vue de haut, dalles blanches très visibles et pèlerins dispersés qui circulent, surtout à gauche et au centre.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -237,6 +236,10 @@
    {
     "min": 590,
     "level": 0.72
+   },
+   {
+    "min": 600,
+    "level": 0.18
    }
   ]
  },
