@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 1031,
-  "level": 0.84,
-  "from": "17:10",
-  "to": "17:11",
+  "min": 1041,
+  "level": 0.88,
+  "from": "17:20",
+  "to": "17:21",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.85,
-   "outer": 0.78
+   "inner": 0.85,
+   "middle": 0.92,
+   "outer": 0.82
   },
-  "note": "Mataf très dense, plein jusqu'aux bords, avec quelques passages plus clairs sur le côté gauche et des fidèles en mouvement.",
-  "prayer": false,
+  "note": "Mataf très dense et plein jusqu'aux bords, avec quelques dalles visibles seulement en haut à droite et près des barrières ; la foule semble debout en rangs serr",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -409,6 +409,10 @@
    {
     "min": 1031,
     "level": 0.84
+   },
+   {
+    "min": 1041,
+    "level": 0.88
    }
   ]
  },
