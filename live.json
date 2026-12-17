@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 121,
-  "level": 0.88,
-  "from": "02:00",
-  "to": "02:01",
+  "min": 135,
+  "level": 0.85,
+  "from": "02:14",
+  "to": "02:15",
   "frames": 6,
   "rings": {
-   "middle": 0.88,
-   "outer": 0.86
+   "inner": 0.88,
+   "middle": 0.87,
+   "outer": 0.8
   },
-  "note": "Foule compacte et saturée jusqu'aux bords et au pied des galeries, sans dalles visibles, avec des rangs en arcs de cercle sur les dernières images.",
-  "prayer": true,
+  "note": "Mataf plein à craquer jusqu'aux bords, avec seulement quelques espaces dégagés au premier plan et à droite.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -68,6 +69,10 @@
    {
     "min": 121,
     "level": 0.88
+   },
+   {
+    "min": 135,
+    "level": 0.85
    }
   ]
  },
