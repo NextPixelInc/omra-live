@@ -1,15 +1,15 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 390,
-  "level": 0.75,
-  "from": "06:30",
-  "to": "06:30",
-  "frames": 6,
+  "min": 401,
+  "level": 0.72,
+  "from": "06:40",
+  "to": "06:41",
+  "frames": 3,
   "rings": {
-   "outer": 0.75
+   "outer": 0.72
   },
-  "note": "Foule dense de pèlerins en ihram vue depuis le bord du Mataf, sans dalles visibles ; les six images sont identiques (06:29) et la Ka‘bah n'apparaît pas.",
+  "note": "Seul le bord du Mataf apparaît en bas des images 4 à 6 : foule dense et compacte, tandis que les images 1 à 3 montrent surtout la façade et les galeries.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -175,6 +175,10 @@
    {
     "min": 390,
     "level": 0.75
+   },
+   {
+    "min": 401,
+    "level": 0.72
    }
   ]
  },
