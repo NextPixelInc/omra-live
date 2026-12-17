@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 401,
-  "level": 0.72,
-  "from": "06:40",
-  "to": "06:41",
-  "frames": 3,
+  "min": 421,
+  "level": 0.6,
+  "from": "07:00",
+  "to": "07:01",
+  "frames": 6,
   "rings": {
-   "outer": 0.72
+   "inner": 0.75,
+   "middle": 0.6,
+   "outer": 0.35
   },
-  "note": "Seul le bord du Mataf apparaît en bas des images 4 à 6 : foule dense et compacte, tandis que les images 1 à 3 montrent surtout la façade et les galeries.",
+  "note": "Vue aérienne : foule dense autour de la Ka‘bah, plus clairsemée vers les bords où les dalles blanches restent bien visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -179,6 +181,10 @@
    {
     "min": 401,
     "level": 0.72
+   },
+   {
+    "min": 421,
+    "level": 0.6
    }
   ]
  },
