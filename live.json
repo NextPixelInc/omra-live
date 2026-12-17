@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 1391,
-  "level": 0.82,
-  "from": "23:10",
-  "to": "23:11",
+  "min": 1405,
+  "level": 0.85,
+  "from": "23:24",
+  "to": "23:25",
   "frames": 6,
   "rings": {
-   "middle": 0.88,
-   "outer": 0.72
+   "middle": 0.87,
+   "outer": 0.8
   },
-  "note": "Mataf très dense côté droit (vers la Ka‘bah), bords et zone en haut à gauche plus clairsemés, foule en mouvement sans rangs de prière.",
+  "note": "Foule très compacte jusqu'au pied des façades, sans dalles visibles, avec un peu plus d'air sur le bord droit et du monde aux galeries.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -552,6 +552,10 @@
    {
     "min": 1391,
     "level": 0.82
+   },
+   {
+    "min": 1405,
+    "level": 0.85
    }
   ]
  },
