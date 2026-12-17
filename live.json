@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 361,
-  "level": 0.78,
-  "from": "06:00",
-  "to": "06:01",
-  "frames": 3,
+  "min": 371,
+  "level": 0.77,
+  "from": "06:10",
+  "to": "06:11",
+  "frames": 6,
   "rings": {
+   "inner": 0.85,
    "middle": 0.78,
-   "outer": 0.8
+   "outer": 0.66
   },
-  "note": "Foule d'ihram très serrée, assise ou debout, jusqu'à la barrière en bois du bord du Mataf ; le centre n'est pas visible.",
+  "note": "Vue aérienne de nuit : Mataf dense, très serré autour de la Ka‘bah, avec des bords plus lâches où les dalles se devinent par endroits ; les fidèles circulent.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -164,6 +165,10 @@
    {
     "min": 361,
     "level": 0.78
+   },
+   {
+    "min": 371,
+    "level": 0.77
    }
   ]
  },
