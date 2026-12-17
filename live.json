@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 931,
-  "level": 0.82,
-  "from": "15:30",
-  "to": "15:31",
-  "frames": 5,
+  "min": 941,
+  "level": 0.8,
+  "from": "15:40",
+  "to": "15:41",
+  "frames": 4,
   "rings": {
-   "inner": 0.85,
+   "inner": 0.92,
    "middle": 0.85,
-   "outer": 0.72
+   "outer": 0.68
   },
-  "note": "Mataf plein et compact autour de la Ka‘bah, fidèles en rangs de prière (Asr), quelques dalles dégagées seulement aux bords et près des angles.",
+  "note": "Mataf très dense, fidèles en rangs de prière concentriques serrés autour de la Ka‘bah, avec quelques dalles visibles au premier plan et sur les bords.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -369,6 +369,10 @@
    {
     "min": 931,
     "level": 0.82
+   },
+   {
+    "min": 941,
+    "level": 0.8
    }
   ]
  },
