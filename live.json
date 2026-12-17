@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-17",
-  "min": 1381,
-  "level": 0.88,
-  "from": "23:00",
-  "to": "23:01",
+  "min": 1391,
+  "level": 0.82,
+  "from": "23:10",
+  "to": "23:11",
   "frames": 6,
   "rings": {
-   "inner": 0.92,
    "middle": 0.88,
-   "outer": 0.82
+   "outer": 0.72
   },
-  "note": "Mataf quasi saturé de pèlerins en blanc tout autour de la Ka‘bah, avec seulement quelques éclaircies au premier plan et sur les bords, la foule circulant en con",
+  "note": "Mataf très dense côté droit (vers la Ka‘bah), bords et zone en haut à gauche plus clairsemés, foule en mouvement sans rangs de prière.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -549,6 +548,10 @@
    {
     "min": 1381,
     "level": 0.88
+   },
+   {
+    "min": 1391,
+    "level": 0.82
    }
   ]
  },
