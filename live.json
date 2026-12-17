@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 81,
-  "level": 0.9,
-  "from": "01:20",
-  "to": "01:21",
+  "min": 91,
+  "level": 0.88,
+  "from": "01:30",
+  "to": "01:31",
   "frames": 6,
   "rings": {
-   "inner": 0.92,
-   "middle": 0.9,
-   "outer": 0.88
+   "inner": 0.9,
+   "middle": 0.88,
+   "outer": 0.85
   },
-  "note": "Foule très compacte, vêtements blancs d'un bord à l'autre du cadre, sans dalles visibles, avec un peu plus d'espace en bas à gauche sur les dernières images.",
+  "note": "Mataf très dense et plein jusqu'aux bords, foule compacte tout autour de la Ka‘bah, avec seulement quelques éclaircies au premier plan.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -53,6 +53,10 @@
    {
     "min": 81,
     "level": 0.9
+   },
+   {
+    "min": 91,
+    "level": 0.88
    }
   ]
  },
