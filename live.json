@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 761,
-  "level": 0.82,
-  "from": "12:40",
-  "to": "12:41",
-  "frames": 1,
+  "min": 771,
+  "level": 0.68,
+  "from": "12:50",
+  "to": "12:51",
+  "frames": 6,
   "rings": {
-   "middle": 0.88,
-   "outer": 0.72
+   "inner": 0.8,
+   "middle": 0.68,
+   "outer": 0.55
   },
-  "note": "Un seul plan large montre l'esplanade : foule en blanc, très dense et alignée en rangs de prière, avec quelques zones dégagées à droite près des bords.",
-  "prayer": true,
+  "note": "Foule dense autour de la structure centrale, avec des zones dégagées sur les bords et au premier plan, et un peu plus de monde sur les dernières images.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -316,6 +317,10 @@
    {
     "min": 761,
     "level": 0.82
+   },
+   {
+    "min": 771,
+    "level": 0.68
    }
   ]
  },
