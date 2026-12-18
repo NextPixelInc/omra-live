@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 221,
-  "level": 0.88,
-  "from": "03:40",
-  "to": "03:41",
+  "min": 231,
+  "level": 0.92,
+  "from": "03:50",
+  "to": "03:51",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.9,
+   "inner": 0.95,
+   "middle": 0.92,
    "outer": 0.88
   },
-  "note": "Mataf plein jusqu'aux bords, foule compacte sans dalles visibles et sans flux de tawaf net, probablement en prière.",
+  "note": "Mataf saturé de fidèles en blanc jusqu'aux bords, sans dalle visible, et la foule semble à l'arrêt pendant la récitation (prière de nuit).",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -109,6 +109,10 @@
    {
     "min": 221,
     "level": 0.88
+   },
+   {
+    "min": 231,
+    "level": 0.92
    }
   ]
  },
