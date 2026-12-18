@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 771,
-  "level": 0.68,
-  "from": "12:50",
-  "to": "12:51",
-  "frames": 6,
+  "min": 781,
+  "level": 0.85,
+  "from": "13:00",
+  "to": "13:01",
+  "frames": 2,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.68,
-   "outer": 0.55
+   "middle": 0.85,
+   "outer": 0.8
   },
-  "note": "Foule dense autour de la structure centrale, avec des zones dégagées sur les bords et au premier plan, et un peu plus de monde sur les dernières images.",
+  "note": "Mataf très dense en plein air, foule compacte jusqu'aux arcades et au bord près de la balustrade, sans rangs de prière. Les images 1 à 4 montrent seulement des ",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -321,6 +320,10 @@
    {
     "min": 771,
     "level": 0.68
+   },
+   {
+    "min": 781,
+    "level": 0.85
    }
   ]
  },
