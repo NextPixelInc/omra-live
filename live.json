@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 1405,
+  "min": 1411,
   "level": 0.72,
-  "from": "23:24",
-  "to": "23:25",
-  "frames": 4,
+  "from": "23:30",
+  "to": "23:31",
+  "frames": 6,
   "rings": {
+   "inner": 0.9,
    "middle": 0.75,
-   "outer": 0.68
+   "outer": 0.5
   },
-  "note": "Foule dense sur le Mataf vue en bas à droite, un peu plus lâche près des arcades, la Ka‘bah n'étant pas visible ; les images 1 et 2 ne montrent que les arcades ",
+  "note": "Mataf très dense autour de la Ka‘bah, plus clairsemé au premier plan et sur les bords gauche et bas, où les dalles apparaissent.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -567,6 +568,10 @@
    },
    {
     "min": 1405,
+    "level": 0.72
+   },
+   {
+    "min": 1411,
     "level": 0.72
    }
   ]
