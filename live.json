@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 231,
-  "level": 0.92,
-  "from": "03:50",
-  "to": "03:51",
+  "min": 241,
+  "level": 0.84,
+  "from": "04:00",
+  "to": "04:01",
   "frames": 6,
   "rings": {
-   "inner": 0.95,
-   "middle": 0.92,
-   "outer": 0.88
+   "inner": 0.9,
+   "middle": 0.85,
+   "outer": 0.74
   },
-  "note": "Mataf saturé de fidèles en blanc jusqu'aux bords, sans dalle visible, et la foule semble à l'arrêt pendant la récitation (prière de nuit).",
-  "prayer": true,
+  "note": "Mataf plein autour de la Ka‘bah et jusqu'aux bords, un peu plus lâche sur le côté droit, sans rangs de prière nets.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -113,6 +113,10 @@
    {
     "min": 231,
     "level": 0.92
+   },
+   {
+    "min": 241,
+    "level": 0.84
    }
   ]
  },
