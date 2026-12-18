@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 541,
-  "level": 0.8,
-  "from": "09:00",
-  "to": "09:01",
+  "min": 551,
+  "level": 0.82,
+  "from": "09:10",
+  "to": "09:11",
   "frames": 6,
   "rings": {
-   "middle": 0.82,
-   "outer": 0.76
+   "middle": 0.85,
+   "outer": 0.8
   },
-  "note": "Mataf plein jusqu'aux portiques, foule compacte en rangs avec seulement un couloir dégagé sur la droite où quelques personnes marchent.",
-  "prayer": true,
+  "note": "Mataf très dense, foule compacte jusqu'aux arcades et aux barrières, presque aucune dalle visible, la foule circule.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -236,6 +236,10 @@
    {
     "min": 541,
     "level": 0.8
+   },
+   {
+    "min": 551,
+    "level": 0.82
    }
   ]
  },
