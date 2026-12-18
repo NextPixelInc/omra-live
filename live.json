@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 881,
-  "level": 0.55,
-  "from": "14:40",
-  "to": "14:41",
+  "min": 890,
+  "level": 0.5,
+  "from": "14:50",
+  "to": "14:50",
   "frames": 6,
   "rings": {
-   "outer": 0.55
+   "inner": 0.75,
+   "middle": 0.5,
+   "outer": 0.3
   },
-  "note": "Foule en ihram qui circule en continu sous les galeries, assez dense mais fluide, et esplanade extérieure aux dalles bien visibles; la Ka‘bah n'apparaît dans au",
+  "note": "Vue aérienne : foule dense autour de la Ka‘bah, qui s'éclaircit vers l'extérieur, avec des dalles bien visibles sur les bords ; les fidèles tournent.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -363,6 +365,10 @@
    {
     "min": 881,
     "level": 0.55
+   },
+   {
+    "min": 890,
+    "level": 0.5
    }
   ]
  },
