@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 1070,
-  "level": 0.93,
-  "from": "17:50",
-  "to": "17:50",
-  "frames": 6,
+  "min": 1080,
+  "level": 0.6,
+  "from": "18:00",
+  "to": "18:00",
+  "frames": 4,
   "rings": {
-   "inner": 0.92,
-   "middle": 0.95,
-   "outer": 0.9
+   "middle": 0.35,
+   "outer": 0.85
   },
-  "note": "Mataf saturé de fidèles en blanc, alignés en rangs de prière en arcs autour de la Ka‘bah (attente du Maghrib), avec quelques zones plus lâches au loin à gauche.",
+  "note": "Fidèles en rangs de prière du Maghrib, très denses sur les bords et les galeries, avec une large bande de dalles dégagée en avant-plan à droite.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -437,6 +436,10 @@
    {
     "min": 1070,
     "level": 0.93
+   },
+   {
+    "min": 1080,
+    "level": 0.6
    }
   ]
  },
