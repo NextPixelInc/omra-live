@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 711,
-  "level": 0.78,
-  "from": "11:50",
-  "to": "11:51",
-  "frames": 4,
+  "min": 721,
+  "level": 0.88,
+  "from": "12:00",
+  "to": "12:01",
+  "frames": 6,
   "rings": {
-   "middle": 0.82,
-   "outer": 0.7
+   "inner": 0.9,
+   "middle": 0.88,
+   "outer": 0.85
   },
-  "note": "Foule dense et assise en rangs avant la prière du vendredi, avec un premier plan dégagé; la Ka‘bah n'est pas visible, et les deux premières images (minarets, co",
-  "prayer": true,
+  "note": "Mataf plein jusqu'aux bords, foule très dense en arcs concentriques autour de la Ka‘bah, sans dalles visibles sauf près du socle.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -296,6 +297,10 @@
    {
     "min": 711,
     "level": 0.78
+   },
+   {
+    "min": 721,
+    "level": 0.88
    }
   ]
  },
