@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 331,
-  "level": 0.66,
-  "from": "05:30",
-  "to": "05:31",
-  "frames": 4,
+  "min": 341,
+  "level": 0.75,
+  "from": "05:40",
+  "to": "05:41",
+  "frames": 6,
   "rings": {
-   "inner": 0.5,
    "middle": 0.75,
-   "outer": 0.7
+   "outer": 0.72
   },
-  "note": "Foule assise en rangs serrés derrière les barrières, avec une bande de pèlerins en blanc près de la Ka‘bah et des dalles dégagées sur la droite ; la 1re image m",
+  "note": "Vue depuis le bord du Mataf : foule dense et compacte jusqu'à la barrière au premier plan, fidèles debout et immobiles, sans la Ka‘bah visible.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -153,6 +152,10 @@
    {
     "min": 331,
     "level": 0.66
+   },
+   {
+    "min": 341,
+    "level": 0.75
    }
   ]
  },
