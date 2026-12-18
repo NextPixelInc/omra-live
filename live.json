@@ -1,17 +1,18 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 261,
+  "min": 271,
   "level": 0.85,
-  "from": "04:20",
-  "to": "04:21",
-  "frames": 6,
+  "from": "04:30",
+  "to": "04:31",
+  "frames": 3,
   "rings": {
-   "middle": 0.85,
-   "outer": 0.85
+   "inner": 0.85,
+   "middle": 0.87,
+   "outer": 0.84
   },
-  "note": "Foule très dense sur l'esplanade, pleine jusqu'aux bords et sans dalles visibles, en rangs serrés; la Ka‘bah n'est pas dans le champ.",
-  "prayer": true,
+  "note": "Mataf très dense, plein jusqu'aux bords du cadre, sans dalles visibles, avec de nombreux fidèles aux bras levés.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -123,6 +124,10 @@
    },
    {
     "min": 261,
+    "level": 0.85
+   },
+   {
+    "min": 271,
     "level": 0.85
    }
   ]
