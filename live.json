@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 731,
-  "level": 0.92,
-  "from": "12:10",
-  "to": "12:11",
-  "frames": 5,
+  "min": 741,
+  "level": 0.68,
+  "from": "12:20",
+  "to": "12:21",
+  "frames": 3,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.94,
-   "outer": 0.93
+   "inner": 0.78,
+   "middle": 0.68,
+   "outer": 0.5
   },
-  "note": "Mataf saturé de fidèles en tenue blanche, alignés en rangs de prière jusqu'aux bords et sous les galeries, avec seulement une petite bande de marbre dégagée prè",
+  "note": "Fidèles en rangs de prière serrés autour du Mataf avant la prière du vendredi, avec des allées et des dalles dégagées en bordure et au premier plan.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -305,6 +305,10 @@
    {
     "min": 731,
     "level": 0.92
+   },
+   {
+    "min": 741,
+    "level": 0.68
    }
   ]
  },
