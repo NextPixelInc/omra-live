@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 1060,
-  "level": 0.86,
-  "from": "17:40",
-  "to": "17:40",
-  "frames": 5,
+  "min": 1070,
+  "level": 0.93,
+  "from": "17:50",
+  "to": "17:50",
+  "frames": 6,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.88,
-   "outer": 0.86
+   "inner": 0.92,
+   "middle": 0.95,
+   "outer": 0.9
   },
-  "note": "Mataf très dense, plein jusqu'aux bords : la foule en tawaf tourne autour de la Ka‘bah, sans dalles visibles, avec un peu plus d'air juste au pied de la Ka‘bah ",
-  "prayer": false,
+  "note": "Mataf saturé de fidèles en blanc, alignés en rangs de prière en arcs autour de la Ka‘bah (attente du Maghrib), avec quelques zones plus lâches au loin à gauche.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -433,6 +433,10 @@
    {
     "min": 1060,
     "level": 0.86
+   },
+   {
+    "min": 1070,
+    "level": 0.93
    }
   ]
  },
