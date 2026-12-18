@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 401,
+  "min": 411,
   "level": 0.85,
-  "from": "06:40",
-  "to": "06:41",
-  "frames": 4,
+  "from": "06:50",
+  "to": "06:51",
+  "frames": 6,
   "rings": {
-   "middle": 0.86,
+   "inner": 0.9,
+   "middle": 0.85,
    "outer": 0.78
   },
-  "note": "Mataf très dense vu d'en haut, foule compacte en mouvement, quelques dalles visibles seulement sur le bord gauche.",
+  "note": "Vue plongeante sur un Mataf plein jusqu'aux bords, foule très compacte au premier plan, quelques passages plus lâches vers les bords et sous les arcades de droi",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -179,6 +180,10 @@
    },
    {
     "min": 401,
+    "level": 0.85
+   },
+   {
+    "min": 411,
     "level": 0.85
    }
   ]
