@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 870,
-  "level": 0.68,
-  "from": "14:30",
-  "to": "14:30",
+  "min": 881,
+  "level": 0.55,
+  "from": "14:40",
+  "to": "14:41",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.68,
-   "outer": 0.45
+   "outer": 0.55
   },
-  "note": "Foule très dense autour de la Ka‘bah, qui s'éclaircit vers l'avant avec des dalles bien visibles sur les bords ; les fidèles circulent.",
+  "note": "Foule en ihram qui circule en continu sous les galeries, assez dense mais fluide, et esplanade extérieure aux dalles bien visibles; la Ka‘bah n'apparaît dans au",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -361,6 +359,10 @@
    {
     "min": 870,
     "level": 0.68
+   },
+   {
+    "min": 881,
+    "level": 0.55
    }
   ]
  },
