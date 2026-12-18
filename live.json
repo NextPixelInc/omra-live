@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 591,
-  "level": 0.8,
-  "from": "09:50",
-  "to": "09:51",
-  "frames": 6,
+  "min": 601,
+  "level": 0.85,
+  "from": "10:00",
+  "to": "10:01",
+  "frames": 4,
   "rings": {
    "inner": 0.88,
-   "middle": 0.82,
-   "outer": 0.7
+   "middle": 0.86,
+   "outer": 0.8
   },
-  "note": "Vue aérienne : Mataf plein de fidèles en blanc tout autour de la Ka‘bah, y compris vers les bords, qui restent un peu plus lâches ; la foule semble circuler.",
+  "note": "Mataf plein à craquer, aucune dalle visible autour de la Ka‘bah et jusqu'aux bords, avec un peu moins de densité en bas à gauche.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -257,6 +257,10 @@
    {
     "min": 591,
     "level": 0.8
+   },
+   {
+    "min": 601,
+    "level": 0.85
    }
   ]
  },
