@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 1080,
-  "level": 0.6,
-  "from": "18:00",
-  "to": "18:00",
-  "frames": 4,
+  "min": 1091,
+  "level": 0.78,
+  "from": "18:10",
+  "to": "18:11",
+  "frames": 6,
   "rings": {
-   "middle": 0.35,
-   "outer": 0.85
+   "inner": 0.82,
+   "middle": 0.8,
+   "outer": 0.68
   },
-  "note": "Fidèles en rangs de prière du Maghrib, très denses sur les bords et les galeries, avec une large bande de dalles dégagée en avant-plan à droite.",
+  "note": "Foule dense en blocs compacts assis ou alignés autour de la Ka‘bah, avec quelques allées plus dégagées sur les côtés et en bordure.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -440,6 +441,10 @@
    {
     "min": 1080,
     "level": 0.6
+   },
+   {
+    "min": 1091,
+    "level": 0.78
    }
   ]
  },
