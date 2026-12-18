@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 551,
-  "level": 0.82,
-  "from": "09:10",
-  "to": "09:11",
+  "min": 561,
+  "level": 0.9,
+  "from": "09:20",
+  "to": "09:21",
   "frames": 6,
   "rings": {
-   "middle": 0.85,
-   "outer": 0.8
+   "inner": 0.92,
+   "middle": 0.9,
+   "outer": 0.86
   },
-  "note": "Mataf très dense, foule compacte jusqu'aux arcades et aux barrières, presque aucune dalle visible, la foule circule.",
+  "note": "Mataf saturé de fidèles sur toute l'esplanade, premiers plans et bords pleins, seule la zone du Hijr/Maqam reste un peu dégagée.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -240,6 +241,10 @@
    {
     "min": 551,
     "level": 0.82
+   },
+   {
+    "min": 561,
+    "level": 0.9
    }
   ]
  },
