@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 441,
-  "level": 0.72,
-  "from": "07:20",
-  "to": "07:21",
-  "frames": 4,
+  "min": 451,
+  "level": 0.8,
+  "from": "07:30",
+  "to": "07:31",
+  "frames": 6,
   "rings": {
-   "outer": 0.72
+   "inner": 0.92,
+   "middle": 0.82,
+   "outer": 0.68
   },
-  "note": "Seul un coin du Mataf est visible en bas à droite, avec une foule dense et compacte sur le bord ; la Ka‘bah et les anneaux intérieurs ne sont pas visibles.",
+  "note": "Mataf très dense autour de la Ka‘bah et à mi-distance, avec des bords et premiers plans un peu plus lâches où les dalles apparaissent.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -195,6 +197,10 @@
    {
     "min": 441,
     "level": 0.72
+   },
+   {
+    "min": 451,
+    "level": 0.8
    }
   ]
  },
