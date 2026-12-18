@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 980,
-  "level": 0.8,
-  "from": "16:20",
-  "to": "16:20",
+  "min": 990,
+  "level": 0.85,
+  "from": "16:30",
+  "to": "16:30",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.82,
-   "outer": 0.7
+   "inner": 0.88,
+   "middle": 0.86,
+   "outer": 0.8
   },
-  "note": "Mataf plein autour de la Ka‘bah et sur la plus grande partie de l'esplanade, avec quelques dalles visibles seulement sur les bords en bas à gauche et à droite.",
+  "note": "Mataf très dense, plein de pèlerins en ihram jusqu'aux bords, avec seulement quelques zones un peu plus lâches vers les barrières à droite.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -401,6 +401,10 @@
    {
     "min": 980,
     "level": 0.8
+   },
+   {
+    "min": 990,
+    "level": 0.85
    }
   ]
  },
