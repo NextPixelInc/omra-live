@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 741,
-  "level": 0.68,
-  "from": "12:20",
-  "to": "12:21",
-  "frames": 3,
+  "min": 751,
+  "level": 0.9,
+  "from": "12:30",
+  "to": "12:31",
+  "frames": 4,
   "rings": {
-   "inner": 0.78,
-   "middle": 0.68,
-   "outer": 0.5
+   "middle": 0.92,
+   "outer": 0.85
   },
-  "note": "Fidèles en rangs de prière serrés autour du Mataf avant la prière du vendredi, avec des allées et des dalles dégagées en bordure et au premier plan.",
+  "note": "Foule très dense, serrée et immobile pour la khutba du vendredi, avec quelques dalles libres seulement dans un coin de la vue large.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -309,6 +308,10 @@
    {
     "min": 741,
     "level": 0.68
+   },
+   {
+    "min": 751,
+    "level": 0.9
    }
   ]
  },
