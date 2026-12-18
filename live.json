@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 970,
-  "level": 0.82,
-  "from": "16:10",
-  "to": "16:10",
+  "min": 980,
+  "level": 0.8,
+  "from": "16:20",
+  "to": "16:20",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.85,
+   "inner": 0.85,
+   "middle": 0.82,
    "outer": 0.7
   },
-  "note": "Mataf très dense et compact autour de la Ka‘bah et du Maqam, avec une bordure gauche dégagée mais une foule pleine à droite, apparemment en rangs serrés plutôt ",
-  "prayer": true,
+  "note": "Mataf plein autour de la Ka‘bah et sur la plus grande partie de l'esplanade, avec quelques dalles visibles seulement sur les bords en bas à gauche et à droite.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -397,6 +397,10 @@
    {
     "min": 970,
     "level": 0.82
+   },
+   {
+    "min": 980,
+    "level": 0.8
    }
   ]
  },
