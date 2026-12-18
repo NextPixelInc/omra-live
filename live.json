@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 940,
-  "level": 0.72,
-  "from": "15:40",
-  "to": "15:40",
-  "frames": 4,
+  "min": 951,
+  "level": 0.8,
+  "from": "15:50",
+  "to": "15:51",
+  "frames": 6,
   "rings": {
-   "inner": 0.68,
-   "middle": 0.8,
-   "outer": 0.8
+   "middle": 0.82,
+   "outer": 0.78
   },
-  "note": "Mataf en prière d'Asr, rangs concentriques très serrés devant et à gauche de la Ka‘bah, mais large zone de dalles dégagée sur la droite.",
-  "prayer": true,
+  "note": "Vue en plongée sur une foule très dense qui couvre presque toute l'esplanade, avec quelques espaces libres sur la droite. La Ka‘bah n'apparaît pas.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -385,6 +384,10 @@
    {
     "min": 940,
     "level": 0.72
+   },
+   {
+    "min": 951,
+    "level": 0.8
    }
   ]
  },
