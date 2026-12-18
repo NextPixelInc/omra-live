@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 751,
-  "level": 0.9,
-  "from": "12:30",
-  "to": "12:31",
-  "frames": 4,
+  "min": 761,
+  "level": 0.82,
+  "from": "12:40",
+  "to": "12:41",
+  "frames": 1,
   "rings": {
-   "middle": 0.92,
-   "outer": 0.85
+   "middle": 0.88,
+   "outer": 0.72
   },
-  "note": "Foule très dense, serrée et immobile pour la khutba du vendredi, avec quelques dalles libres seulement dans un coin de la vue large.",
+  "note": "Un seul plan large montre l'esplanade : foule en blanc, très dense et alignée en rangs de prière, avec quelques zones dégagées à droite près des bords.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -312,6 +312,10 @@
    {
     "min": 751,
     "level": 0.9
+   },
+   {
+    "min": 761,
+    "level": 0.82
    }
   ]
  },
