@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 365,
+  "min": 371,
   "level": 0.7,
-  "from": "06:04",
-  "to": "06:05",
-  "frames": 6,
+  "from": "06:10",
+  "to": "06:11",
+  "frames": 2,
   "rings": {
-   "inner": 0.72,
+   "inner": 0.75,
    "middle": 0.7,
-   "outer": 0.62
+   "outer": 0.65
   },
-  "note": "Vue aérienne de nuit : le Mataf n'apparaît que partiellement, en bas à droite, entre les minarets. Il est clair et assez garni, la foule plus dense près de la K",
+  "note": "Mataf dense autour de la Ka‘bah, avec quelques dalles visibles au centre et des bords un peu plus lâches, où les fidèles sont en rangées.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -164,6 +164,10 @@
    },
    {
     "min": 365,
+    "level": 0.7
+   },
+   {
+    "min": 371,
     "level": 0.7
    }
   ]
