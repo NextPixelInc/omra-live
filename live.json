@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-18",
-  "min": 1011,
-  "level": 0.88,
-  "from": "16:50",
-  "to": "16:51",
-  "frames": 6,
+  "min": 1020,
+  "level": 0.35,
+  "from": "17:00",
+  "to": "17:00",
+  "frames": 4,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.9,
-   "outer": 0.82
+   "outer": 0.35
   },
-  "note": "Mataf très dense, foule compacte tout autour de la Ka‘bah jusqu'aux bords, avec quelques zones un peu plus lâches en périphérie à droite.",
+  "note": "Vue aérienne depuis le côté de Zamzam : seul le bord extérieur du Mataf est visible, avec des fidèles qui marchent et des dalles bien visibles, tandis qu'une fo",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -413,6 +411,10 @@
    {
     "min": 1011,
     "level": 0.88
+   },
+   {
+    "min": 1020,
+    "level": 0.35
    }
   ]
  },
