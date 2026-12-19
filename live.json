@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-19",
-  "min": 431,
-  "level": 0.62,
-  "from": "07:10",
-  "to": "07:11",
+  "min": 691,
+  "level": 0.8,
+  "from": "11:30",
+  "to": "11:31",
   "frames": 6,
   "rings": {
-   "inner": 0.78,
-   "middle": 0.65,
-   "outer": 0.35
+   "middle": 0.85,
+   "outer": 0.68
   },
-  "note": "Foule dense côté Ka‘bah (à droite), plus clairsemée vers l'extérieur, avec des dalles bien visibles sur l'allée de gauche, et des fidèles qui circulent.",
+  "note": "Foule très dense et compacte côté gauche, bords et côté droit plus lâches avec des dalles visibles, foule qui s'épaissit un peu au fil des images.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -193,6 +192,10 @@
    {
     "min": 431,
     "level": 0.62
+   },
+   {
+    "min": 691,
+    "level": 0.8
    }
   ]
  },
