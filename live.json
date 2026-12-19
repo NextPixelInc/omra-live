@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-19",
-  "min": 325,
-  "level": 0.86,
-  "from": "05:24",
-  "to": "05:25",
+  "min": 331,
+  "level": 0.85,
+  "from": "05:30",
+  "to": "05:31",
   "frames": 6,
   "rings": {
    "inner": 0.9,
-   "middle": 0.86,
+   "middle": 0.85,
    "outer": 0.8
   },
-  "note": "Mataf plein de fidèles en blanc serrés en arcs concentriques autour de la Ka‘bah, avec seulement un étroit passage dégagé à gauche et une foule sombre dense sur",
+  "note": "Mataf plein de fidèles en rangs concentriques serrés autour de la Ka‘bah, avec seulement un couloir dégagé au centre et des bords chargés.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -149,6 +149,10 @@
    {
     "min": 325,
     "level": 0.86
+   },
+   {
+    "min": 331,
+    "level": 0.85
    }
   ]
  },
