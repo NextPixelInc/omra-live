@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-19",
-  "min": 351,
-  "level": 0.87,
-  "from": "05:50",
-  "to": "05:51",
-  "frames": 2,
+  "min": 361,
+  "level": 0.8,
+  "from": "06:00",
+  "to": "06:01",
+  "frames": 6,
   "rings": {
-   "inner": 0.78,
-   "middle": 0.88,
-   "outer": 0.88
+   "inner": 0.85,
+   "middle": 0.82,
+   "outer": 0.75
   },
-  "note": "Mataf plein jusqu'aux bords, fidèles serrés en rangs de prière concentriques autour de la Ka‘bah, seul le pourtour immédiat de la Ka‘bah reste un peu dégagé.",
+  "note": "Prière du Fajr : le Mataf est couvert de fidèles en rangs serrés, seul un couloir dégagé reste à gauche.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -161,6 +161,10 @@
    {
     "min": 351,
     "level": 0.87
+   },
+   {
+    "min": 361,
+    "level": 0.8
    }
   ]
  },
