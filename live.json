@@ -1,77 +1,26 @@
 {
  "now": {
-  "date": "2026-12-22",
-  "min": 1430,
-  "level": 0.72,
-  "from": "23:50",
-  "to": "23:50",
+  "date": "2026-12-23",
+  "min": 0,
+  "level": 0.74,
+  "from": "00:00",
+  "to": "00:00",
   "frames": 6,
   "rings": {
-   "middle": 0.78,
-   "outer": 0.52
+   "inner": 0.86,
+   "middle": 0.76,
+   "outer": 0.58
   },
-  "note": "Mataf dense, bords plus fluides avec quelques groupes assis.",
+  "note": "Mataf dense autour de la Ka‘bah, bords plus lâches avec des zones de dalles visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "points": [
    {
-    "min": 1301,
-    "level": 0.73
-   },
-   {
-    "min": 1315,
-    "level": 0.82
-   },
-   {
-    "min": 1323,
-    "level": 0.72
-   },
-   {
-    "min": 1330,
-    "level": 0.68
-   },
-   {
-    "min": 1341,
-    "level": 0.75
-   },
-   {
-    "min": 1350,
-    "level": 0.82
-   },
-   {
-    "min": 1360,
-    "level": 0.77
-   },
-   {
-    "min": 1370,
-    "level": 0.77
-   },
-   {
-    "min": 1380,
-    "level": 0.77
-   },
-   {
-    "min": 1390,
-    "level": 0.75
-   },
-   {
-    "min": 1400,
-    "level": 0.83
-   },
-   {
-    "min": 1411,
+    "min": 0,
     "level": 0.74
-   },
-   {
-    "min": 1420,
-    "level": 0.76
-   },
-   {
-    "min": 1430,
-    "level": 0.72
    }
   ]
  },
