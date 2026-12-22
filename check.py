@@ -61,22 +61,59 @@ def capture(dir):
     return n
 
 
+class Refus(Exception):
+    """Claude n'a pas analysé les images ; le texte dit pourquoi (limite atteinte, clé refusée…)."""
+
+
+def reason(code, out, err):
+    """Raison d'un échec de `claude -p`, lue dans sa réponse JSON (`result`), sinon dans ce qu'il a écrit. Journal public : ni clé ni adresse e-mail."""
+    try:
+        d = json.loads(out)
+        text = " ".join(str(x) for x in (d.get("api_error_status"), d.get("result") or d.get("subtype")) if x)
+    except (ValueError, AttributeError):
+        text = ""
+    text = re.sub(r"\s+", " ", text or err or out).strip() or "aucun message"
+    text = re.sub(r"sk-[\w-]+", "sk-…", re.sub(r"[\w.+-]+@[\w.-]+", "…@…", text))
+    return f"code {code} : {text[:300]}"
+
+
 def analyse(dir, n):
-    r = subprocess.run(
+    try:
+        r = claude(dir, n)
+    except subprocess.TimeoutExpired:
+        raise Refus("pas de réponse en 5 min")
+    try:
+        if r.returncode == 0:
+            return json.loads(r.stdout)["structured_output"]
+    except (ValueError, KeyError):
+        pass
+    raise Refus(reason(r.returncode, r.stdout, r.stderr))
+
+
+def claude(dir, n):
+    return subprocess.run(
         [tool("claude"), "-p", PROMPT % n, "--model", "sonnet", "--tools", "Read", "--allowedTools", "Read", "--strict-mcp-config", "--disable-slash-commands",
          "--no-session-persistence", "--setting-sources", "project", "--output-format", "json", "--json-schema", json.dumps(SCHEMA)],
-        cwd=dir, capture_output=True, text=True, timeout=300, check=True)
-    return json.loads(r.stdout)["structured_output"]
+        cwd=dir, capture_output=True, text=True, timeout=300)
 
 
 def parse_imams(page, date):
     """Imams du jour à la Mosquée sacrée, lus dans le tableau « Fajr <nom> 5:14 AM Dhuhr <nom> … » ; `None` si le tableau n'y est pas en entier."""
     text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)[\s\S]*?</\1>", "", page))))
-    start = text.find("Fajr Sheikh")
-    text = text[start:].split("Madinah")[0] if start >= 0 else ""  # la page enchaîne sur la mosquée du Prophète
+    # la prière en cours et la suivante portent une étiquette avant le nom (« Fajr Next Sheikh … », « Isha Current Sheikh … », depuis fin nov. 2026)
+    tag = r"(?: (?!Sheikh)[A-Za-z]+)?"
+    first = re.search("Fajr" + tag + " Sheikh", text)
+    if not first:
+        return None
+    # la date écrite juste au-dessus du tableau : une page encore à la veille ne doit pas passer pour celle du jour
+    shown = re.findall(r"\b(\d{1,2} [A-Z][a-z]{2} \d{4})\b", text[max(0, first.start() - 300):first.start()])
+    if shown and shown[-1] != "{0.day} {0:%b %Y}".format(datetime.date.fromisoformat(date)):
+        print("imams : la page montre encore le", shown[-1], flush=True)
+        return None
+    text = text[first.start():].split("Madinah")[0]  # la page enchaîne sur la mosquée du Prophète
     out = {"date": date, "source": "The Gate to Haramain"}
     for key, label in (("fajr", "Fajr"), ("dhuhr", "Dhuhr"), ("asr", "Asr"), ("maghrib", "Maghrib"), ("isha", "Isha")):
-        m = re.findall(label + r" (Sheikh [^0-9]{1,80}?) \d{1,2}:\d{2} [AP]M", text)
+        m = re.findall(label + tag + r" (Sheikh [^0-9]{1,80}?) \d{1,2}:\d{2} [AP]M", text)
         if not m:
             return None
         out[key] = m[0].strip()
@@ -141,13 +178,14 @@ def keep(new, post=None):
         UNSENT.write_text(json.dumps(full[-2000:], ensure_ascii=False))
 
 
-def beat():
-    """Signe de vie envoyé au serveur à chaque passage, relevé réussi ou non : sans lui pendant 25 min, le serveur relance le robot (`watchRobot`)."""
+def beat(error=None):
+    """Signe de vie envoyé au serveur à chaque passage, relevé réussi ou non : sans lui pendant 25 min, le serveur relance le robot (`watchRobot`).
+    Avec `error`, la raison d'un relevé manqué : le serveur la met dans son e-mail d'alerte après une heure sans relevé (`watchReadings`)."""
     key = os.environ.get("CROWD_KEY")
     if not key:
         return
     try:
-        urllib.request.urlopen(urllib.request.Request(SERVER + "/crowd/beat", b"", {"X-Crowd-Key": key}), timeout=15)
+        urllib.request.urlopen(urllib.request.Request(SERVER + "/crowd/beat", json.dumps({"error": error}).encode(), {"Content-Type": "application/json", "X-Crowd-Key": key}), timeout=15)
     except OSError as e:
         print("signe de vie non envoyé,", e, flush=True)
 
@@ -162,7 +200,12 @@ def self_check():
     assert merge(old, dict(a, usable=0, level=None), t, t) is None
     page = "<p>Makkah & Madinah. Fajr 5:14 AM To be led by Sheikh X</p><td>Fajr</td><td>Sheikh Dr. Al-Waleed Al-Shamsan</td><td>5:14 AM</td> Dhuhr Sheikh A Khayyat 12:06 PM Asr Sheikh B Baleelah 3:16 PM Maghrib Sheikh C 5:38 PM Isha Sheikh D 7:08 PM Madinah Fajr Sheikh Autre 5:20 AM"
     assert parse_imams(page, "2026-11-18") == {"date": "2026-11-18", "source": "The Gate to Haramain", "fajr": "Sheikh Dr. Al-Waleed Al-Shamsan", "dhuhr": "Sheikh A Khayyat", "asr": "Sheikh B Baleelah", "maghrib": "Sheikh C", "isha": "Sheikh D"}
-    assert parse_imams("Fajr Sheikh Seul 5:14 AM", "x") is None
+    assert parse_imams("Fajr Sheikh Seul 5:14 AM", "2026-11-18") is None
+    tagged = "22 Dec 2026 Next Prayer Fajr 5:33 AM To be led by Sheikh J Fajr Next Sheikh J 5:33 AM Dhuhr Sheikh T 12:19 PM Asr Sheikh Y 3:23 PM Maghrib Sheikh F 5:44 PM Isha Current Sheikh T 7:14 PM"
+    assert parse_imams(tagged, "2026-12-22")["fajr"] == "Sheikh J" and parse_imams(tagged, "2026-12-22")["isha"] == "Sheikh T"
+    assert parse_imams(tagged, "2026-12-23") is None  # page restée à la veille
+    assert reason(1, '{"is_error":true,"api_error_status":429,"result":"You have hit your limit, a@b.fr"}', "") == "code 1 : 429 You have hit your limit, …@…"
+    assert reason(1, "", "clé sk-ant-abc refusée") == "code 1 : clé sk-… refusée" and reason(1, "", "") == "code 1 : aucun message"
     waiting = dict(m["now"], date="2026-11-12", min=5)
     full, points = batch(m, [waiting, m["now"]])
     assert full == [waiting, m["now"]] and points == [{"date": "2026-11-13", "min": 780, "level": 0.6}]  # le relevé du moment n'est pas envoyé deux fois
@@ -182,8 +225,16 @@ def main():
             end = makkah()
             if n < 3:
                 print(end.strftime("%Y-%m-%d %H:%M"), "direct indisponible :", n, "image(s)", flush=True)
+                if "--dry" not in sys.argv:
+                    beat(f"direct vidéo indisponible ({n} image(s) sur {FRAMES})")
                 return 2  # la boucle de releve.yml compte ces échecs : trois de suite et elle repart sur une autre machine
-            a = analyse(dir, n)
+            try:
+                a = analyse(dir, n)
+            except Refus as e:
+                print(end.strftime("%Y-%m-%d %H:%M"), "analyse refusée par Claude,", e, flush=True)
+                if "--dry" not in sys.argv:
+                    beat(f"analyse refusée par Claude, {e}")
+                return 3
             print(end.strftime("%Y-%m-%d %H:%M"), json.dumps(a, ensure_ascii=False), flush=True)
             if a["usable"] or attempt:
                 break
