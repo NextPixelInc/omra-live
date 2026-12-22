@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-22",
-  "min": 1315,
-  "level": 0.82,
-  "from": "21:54",
-  "to": "21:55",
-  "frames": 3,
+  "min": 1323,
+  "level": 0.72,
+  "from": "22:02",
+  "to": "22:03",
+  "frames": 6,
   "rings": {
    "inner": 0.85,
-   "middle": 0.83,
-   "outer": 0.77
+   "middle": 0.74,
+   "outer": 0.57
   },
-  "note": "Mataf très dense, foule jusqu'aux arcades, bords légèrement plus lâches.",
+  "note": "Mataf dense autour de la Ka‘bah, bords plus lâches avec des zones de dalles visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -25,16 +25,20 @@
    {
     "min": 1315,
     "level": 0.82
+   },
+   {
+    "min": 1323,
+    "level": 0.72
    }
   ]
  },
  "imams": {
-  "date": "2026-11-29",
+  "date": "2026-12-22",
   "source": "The Gate to Haramain",
-  "fajr": "Sheikh Dr. Bandar bin Abdulaziz Baleelah",
-  "dhuhr": "Sheikh Osama bin Abdullah Khayyat",
-  "asr": "Sheikh Abdulrahman Al-Sudais",
-  "maghrib": "Sheikh Dr. Al-Waleed bin Khalid Al-Shamsan",
-  "isha": "Sheikh Prof. Dr. Maher bin Hamad Al-Muaiqly"
+  "fajr": "Sheikh Prof. Dr. Abdullah bin Awad Al-Juhany",
+  "dhuhr": "Sheikh Badr bin Muhammad Al-Turki",
+  "asr": "Sheikh Prof. Dr. Yasser bin Rashid Al-Dosari",
+  "maghrib": "Sheikh Prof. Dr. Faisal bin Jamil Ghazzawi",
+  "isha": "Sheikh Badr bin Muhammad Al-Turki"
  }
 }
