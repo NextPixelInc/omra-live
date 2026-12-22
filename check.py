@@ -108,7 +108,6 @@ def parse_imams(page, date):
     # la date écrite juste au-dessus du tableau : une page encore à la veille ne doit pas passer pour celle du jour
     shown = re.findall(r"\b(\d{1,2} [A-Z][a-z]{2} \d{4})\b", text[max(0, first.start() - 300):first.start()])
     if shown and shown[-1] != "{0.day} {0:%b %Y}".format(datetime.date.fromisoformat(date)):
-        print("imams : la page montre encore le", shown[-1], flush=True)
         return None
     text = text[first.start():].split("Madinah")[0]  # la page enchaîne sur la mosquée du Prophète
     out = {"date": date, "source": "The Gate to Haramain"}
@@ -124,13 +123,20 @@ def imams(old, date):
     """Les imams du jour, relus une fois par jour ; ceux d'hier restent si la page ne répond pas (l'app n'affiche que ceux datés d'aujourd'hui)."""
     if old.get("imams", {}).get("date") == date:
         return old["imams"]
-    try:
-        req = urllib.request.Request(IMAMS, headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"})
-        found = parse_imams(urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore"), date)
-    except OSError as e:
-        print("imams : page indisponible,", e)
-        found = None
-    return found or old.get("imams")
+    # par le serveur de l'app d'abord : le site ne répond pas aux machines de GitHub (constaté le 22 déc. 2026) ; en direct sinon (sans clé, ou serveur en panne)
+    key = os.environ.get("CROWD_KEY")
+    ways = [urllib.request.Request(SERVER + "/crowd/imams-page", headers={"X-Crowd-Key": key})] if key else []
+    ways.append(urllib.request.Request(IMAMS, headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"}))
+    for req in ways:
+        try:
+            page = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "ignore")
+        except OSError as e:
+            print("imams : page indisponible,", e, flush=True)
+            continue
+        found = parse_imams(page, date)
+        print("imams :", "relus" if found else "tableau du jour non trouvé", flush=True)
+        return found or old.get("imams")
+    return old.get("imams")
 
 
 def merge(old, a, start, end):
