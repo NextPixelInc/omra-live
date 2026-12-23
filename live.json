@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-23",
-  "min": 741,
-  "level": 0.45,
-  "from": "12:20",
-  "to": "12:21",
+  "min": 751,
+  "level": 0.62,
+  "from": "12:30",
+  "to": "12:31",
   "frames": 3,
   "rings": {
-   "inner": 0.45,
-   "middle": 0.5,
-   "outer": 0.4
+   "inner": 0.75,
+   "middle": 0.7,
+   "outer": 0.35
   },
-  "note": "Mataf modérément fréquenté, foule répartie autour de la Ka‘bah avec des zones de dalles encore dégagées.",
-  "prayer": false,
+  "note": "Foule dense en rangs autour de la Ka‘bah et près du Maqam Ibrahim, avec un couloir et des bords nettement dégagés.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -301,6 +301,10 @@
    {
     "min": 741,
     "level": 0.45
+   },
+   {
+    "min": 751,
+    "level": 0.62
    }
   ]
  },
