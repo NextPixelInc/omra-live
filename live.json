@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-23",
-  "min": 751,
-  "level": 0.62,
-  "from": "12:30",
-  "to": "12:31",
-  "frames": 3,
+  "min": 765,
+  "level": 0.5,
+  "from": "12:44",
+  "to": "12:45",
+  "frames": 4,
   "rings": {
-   "inner": 0.75,
-   "middle": 0.7,
+   "inner": 0.6,
+   "middle": 0.5,
    "outer": 0.35
   },
-  "note": "Foule dense en rangs autour de la Ka‘bah et près du Maqam Ibrahim, avec un couloir et des bords nettement dégagés.",
-  "prayer": true,
+  "note": "Foule autour de la Ka‘bah, dalles encore visibles et bords plus clairsemés (vue lointaine, en partie masquée par les minarets).",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -305,6 +305,10 @@
    {
     "min": 751,
     "level": 0.62
+   },
+   {
+    "min": 765,
+    "level": 0.5
    }
   ]
  },
