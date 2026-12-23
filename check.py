@@ -223,7 +223,8 @@ def imams(old, now):
     """Les imams du jour des deux mosquées, relus toutes les six heures (toutes les heures tant qu'il manque un nom) ; ceux d'hier restent si rien ne répond (l'app n'affiche que ceux datés d'aujourd'hui)."""
     date, had = now.strftime("%Y-%m-%d"), old.get("imams") or {}
     if had.get("date") == date:
-        full = all(k in had and k in had.get("madinah", {}) for k in PRAYERS)
+        # juste après minuit, le site anglais montre encore la page de la veille : on revient le lire dans l'heure pour comparer
+        full = " + " in had.get("source", "") and all(k in had and k in had.get("madinah", {}) for k in PRAYERS)
         age = now.hour * 60 + now.minute - had.get("at", -9999)
         if age < (360 if full else 60):
             return had
