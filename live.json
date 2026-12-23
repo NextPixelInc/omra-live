@@ -1,17 +1,15 @@
 {
  "now": {
   "date": "2026-12-23",
-  "min": 691,
-  "level": 0.68,
-  "from": "11:30",
-  "to": "11:31",
-  "frames": 6,
+  "min": 701,
+  "level": 0.35,
+  "from": "11:40",
+  "to": "11:41",
+  "frames": 2,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.72,
-   "outer": 0.45
+   "outer": 0.35
   },
-  "note": "Mataf dense autour de la Ka‘bah, bords plus clairsemés avec des dalles visibles.",
+  "note": "Seul un bord du Mataf apparaît : fidèles en groupe lâche, dalles encore bien visibles ; la Ka‘bah est hors champ.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -289,6 +287,10 @@
    {
     "min": 691,
     "level": 0.68
+   },
+   {
+    "min": 701,
+    "level": 0.35
    }
   ]
  },
