@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-23",
-  "min": 921,
-  "level": 0.4,
-  "from": "15:20",
-  "to": "15:21",
-  "frames": 4,
+  "min": 931,
+  "level": 0.55,
+  "from": "15:30",
+  "to": "15:31",
+  "frames": 6,
   "rings": {
-   "inner": 0.5,
-   "middle": 0.35,
-   "outer": 0.4
+   "inner": 0.65,
+   "middle": 0.55,
+   "outer": 0.5
   },
-  "note": "Mataf vu en partie et de loin : foule modérée, dalles bien visibles, bord à l'ombre plus fourni.",
-  "prayer": false,
+  "note": "Fidèles en rangs serrés de part et d'autre de la Ka‘bah, avec de larges zones de dalles dégagées et quelques personnes encore en mouvement.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -361,6 +361,10 @@
    {
     "min": 921,
     "level": 0.4
+   },
+   {
+    "min": 931,
+    "level": 0.55
    }
   ]
  },
