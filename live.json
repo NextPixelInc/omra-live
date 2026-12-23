@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-23",
-  "min": 951,
-  "level": 0.56,
-  "from": "15:50",
-  "to": "15:51",
-  "frames": 4,
+  "min": 961,
+  "level": 0.62,
+  "from": "16:00",
+  "to": "16:01",
+  "frames": 6,
   "rings": {
-   "middle": 0.7,
-   "outer": 0.3
+   "inner": 0.84,
+   "middle": 0.64,
+   "outer": 0.36
   },
-  "note": "Foule dense vers l'intérieur du Mataf, bords nettement dégagés ; la Ka‘bah n'est pas dans le champ.",
+  "note": "Foule dense autour de la Ka‘bah, bords et côté droit nettement plus dégagés.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -372,6 +373,10 @@
    {
     "min": 951,
     "level": 0.56
+   },
+   {
+    "min": 961,
+    "level": 0.62
    }
   ]
  },
