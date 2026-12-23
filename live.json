@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-23",
-  "min": 491,
-  "level": 0.48,
-  "from": "08:10",
-  "to": "08:11",
+  "min": 501,
+  "level": 0.5,
+  "from": "08:20",
+  "to": "08:21",
   "frames": 6,
   "rings": {
-   "inner": 0.7,
+   "inner": 0.72,
    "middle": 0.5,
    "outer": 0.28
   },
-  "note": "Foule concentrée autour de la Ka‘bah, bords clairsemés avec les dalles bien visibles.",
+  "note": "Foule rassemblée autour de la Ka‘bah, bords clairsemés avec les dalles bien visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -213,6 +213,10 @@
    {
     "min": 491,
     "level": 0.48
+   },
+   {
+    "min": 501,
+    "level": 0.5
    }
   ]
  },
