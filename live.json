@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-23",
-  "min": 1071,
-  "level": 0.74,
-  "from": "17:50",
-  "to": "17:51",
+  "min": 1081,
+  "level": 0.8,
+  "from": "18:00",
+  "to": "18:01",
   "frames": 6,
   "rings": {
    "inner": 0.85,
-   "middle": 0.66,
-   "outer": 0.74
+   "middle": 0.84,
+   "outer": 0.73
   },
-  "note": "Rangs de prière serrés autour de la Ka‘bah, avec des passages encore clairs à mi-distance, surtout à gauche.",
+  "note": "Mataf dense en rangs de prière concentriques, quelques passages dégagés sur les bords.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -417,6 +417,10 @@
    {
     "min": 1071,
     "level": 0.74
+   },
+   {
+    "min": 1081,
+    "level": 0.8
    }
   ]
  },
