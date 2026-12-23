@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-23",
-  "min": 350,
+  "min": 361,
   "level": 0.82,
-  "from": "05:50",
-  "to": "05:50",
+  "from": "06:00",
+  "to": "06:01",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.87,
-   "outer": 0.72
+   "inner": 0.83,
+   "middle": 0.83,
+   "outer": 0.8
   },
-  "note": "Mataf très dense en rangs de prière, quelques allées dégagées vers les bords.",
+  "note": "Prière en rangs : Mataf dense autour de la Ka‘bah, vu en partie à travers les arcades.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -156,6 +156,10 @@
    },
    {
     "min": 350,
+    "level": 0.82
+   },
+   {
+    "min": 361,
     "level": 0.82
    }
   ]
