@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-24",
-  "min": 831,
-  "level": 0.55,
-  "from": "13:50",
-  "to": "13:51",
+  "min": 841,
+  "level": 0.63,
+  "from": "14:00",
+  "to": "14:01",
   "frames": 6,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.55,
-   "outer": 0.3
+   "inner": 0.77,
+   "middle": 0.65,
+   "outer": 0.48
   },
-  "note": "Foule dense autour de la Ka‘bah, premiers plans éloignés et bords bien dégagés.",
+  "note": "Foule dense près de la Ka‘bah, plus clairsemée vers les bords où les dalles apparaissent.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -337,6 +337,10 @@
    {
     "min": 831,
     "level": 0.55
+   },
+   {
+    "min": 841,
+    "level": 0.63
    }
   ]
  },
@@ -355,6 +359,6 @@
    "maghrib": "Sheikh Salah Al-Budair",
    "isha": "Sheikh Abdul Mohsen Al-Qasim"
   },
-  "at": 780
+  "at": 840
  }
 }
