@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-24",
-  "min": 1075,
-  "level": 0.83,
-  "from": "17:54",
-  "to": "17:55",
-  "frames": 4,
+  "min": 1081,
+  "level": 0.81,
+  "from": "18:00",
+  "to": "18:01",
+  "frames": 5,
   "rings": {
    "inner": 0.85,
-   "middle": 0.85,
-   "outer": 0.79
+   "middle": 0.84,
+   "outer": 0.72
   },
-  "note": "Mataf très dense en rangs de prière, rempli jusqu'aux bords, avec quelques petits espaces par endroits.",
+  "note": "Mataf dense, fidèles en rangs de prière jusqu'aux abords de la Ka‘bah, quelques zones dégagées sur les bords.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -413,6 +413,10 @@
    {
     "min": 1075,
     "level": 0.83
+   },
+   {
+    "min": 1081,
+    "level": 0.81
    }
   ]
  },
@@ -431,6 +435,6 @@
    "maghrib": "Sheikh Salah Al-Budair",
    "isha": "Sheikh Abdul Mohsen Al-Qasim"
   },
-  "at": 1020
+  "at": 1080
  }
 }
