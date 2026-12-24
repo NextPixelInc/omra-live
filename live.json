@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-24",
-  "min": 931,
-  "level": 0.55,
-  "from": "15:30",
-  "to": "15:31",
-  "frames": 5,
+  "min": 941,
+  "level": 0.58,
+  "from": "15:40",
+  "to": "15:41",
+  "frames": 3,
   "rings": {
-   "inner": 0.82,
-   "middle": 0.45,
-   "outer": 0.55
+   "inner": 0.62,
+   "middle": 0.68,
+   "outer": 0.35
   },
-  "note": "Foule dense et en rangs autour de la Ka‘bah, large bande de dalles dégagée à mi-distance, fidèles installés vers les bords.",
+  "note": "Fidèles en rangs de prière, masse dense devant la Ka‘bah, avec un large secteur à droite et des bords dégagés.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -365,6 +365,10 @@
    {
     "min": 931,
     "level": 0.55
+   },
+   {
+    "min": 941,
+    "level": 0.58
    }
   ]
  },
