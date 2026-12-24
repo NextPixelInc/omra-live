@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-24",
-  "min": 331,
-  "level": 0.72,
-  "from": "05:30",
-  "to": "05:31",
-  "frames": 6,
+  "min": 341,
+  "level": 0.82,
+  "from": "05:40",
+  "to": "05:41",
+  "frames": 3,
   "rings": {
-   "inner": 0.82,
-   "middle": 0.74,
-   "outer": 0.6
+   "inner": 0.85,
+   "middle": 0.83,
+   "outer": 0.78
   },
-  "note": "Mataf dense autour de la Ka‘bah, bords plus lâches avec des zones de dalles visibles.",
-  "prayer": false,
+  "note": "Mataf très dense vu à travers les arches, fidèles tournés vers la Ka‘bah pour la prière du Fajr.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -145,6 +145,10 @@
    {
     "min": 331,
     "level": 0.72
+   },
+   {
+    "min": 341,
+    "level": 0.82
    }
   ]
  },
