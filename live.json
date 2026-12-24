@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-24",
-  "min": 271,
-  "level": 0.8,
-  "from": "04:30",
-  "to": "04:31",
-  "frames": 3,
+  "min": 281,
+  "level": 0.77,
+  "from": "04:40",
+  "to": "04:41",
+  "frames": 6,
   "rings": {
-   "outer": 0.8
+   "inner": 0.83,
+   "middle": 0.82,
+   "outer": 0.62
   },
-  "note": "Seul un bord du Mataf apparaît, très rempli ; la Ka‘bah et le centre sont hors champ.",
+  "note": "Mataf dense autour de la Ka‘bah, bords plus lâches avec quelques zones dégagées.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -123,6 +125,10 @@
    {
     "min": 271,
     "level": 0.8
+   },
+   {
+    "min": 281,
+    "level": 0.77
    }
   ]
  },
