@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-25",
-  "min": 891,
+  "min": 901,
   "level": 0.58,
-  "from": "14:50",
-  "to": "14:51",
+  "from": "15:00",
+  "to": "15:01",
   "frames": 6,
   "rings": {
-   "inner": 0.82,
-   "middle": 0.58,
-   "outer": 0.38
+   "inner": 0.77,
+   "middle": 0.64,
+   "outer": 0.35
   },
-  "note": "Foule compacte autour de la Ka‘bah, plus clairsemée à distance, avec des zones de dalles dégagées vers les bords.",
+  "note": "Foule dense autour de la Ka‘bah, premiers plans et bords nettement plus dégagés.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -365,12 +365,16 @@
    {
     "min": 891,
     "level": 0.58
+   },
+   {
+    "min": 901,
+    "level": 0.58
    }
   ]
  },
  "imams": {
   "date": "2026-12-25",
-  "source": "Présidence des affaires religieuses",
+  "source": "Présidence des affaires religieuses + The Gate to Haramain",
   "fajr": "Sheikh Abdullah Al-Juhany",
   "dhuhr": "Sheikh Usamah Khayyat",
   "asr": "Sheikh Yasser Al-Dosari",
@@ -383,6 +387,6 @@
    "maghrib": "Sheikh Salah Al-Budair",
    "isha": "Sheikh Abdul Mohsen Al-Qasim"
   },
-  "at": 840
+  "at": 900
  }
 }
