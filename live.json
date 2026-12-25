@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-25",
-  "min": 350,
-  "level": 0.83,
-  "from": "05:50",
-  "to": "05:50",
-  "frames": 3,
+  "min": 361,
+  "level": 0.85,
+  "from": "06:00",
+  "to": "06:01",
+  "frames": 6,
   "rings": {
    "inner": 0.85,
-   "middle": 0.85,
-   "outer": 0.8
+   "middle": 0.86,
+   "outer": 0.83
   },
-  "note": "Prière du Fajr : Mataf rempli de rangs concentriques jusqu'aux bords, avec quelques petits espaces libres près des arcades.",
+  "note": "Mataf plein jusqu'aux bords, fidèles alignés en rangs concentriques pour la prière du Fajr.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -157,6 +157,10 @@
    {
     "min": 350,
     "level": 0.83
+   },
+   {
+    "min": 361,
+    "level": 0.85
    }
   ]
  },
@@ -175,6 +179,6 @@
    "maghrib": "Sheikh Salah Al-Budair",
    "isha": "Sheikh Abdul Mohsen Al-Qasim"
   },
-  "at": 300
+  "at": 360
  }
 }
