@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-25",
-  "min": 345,
-  "level": 0.85,
-  "from": "05:44",
-  "to": "05:45",
-  "frames": 6,
+  "min": 350,
+  "level": 0.83,
+  "from": "05:50",
+  "to": "05:50",
+  "frames": 3,
   "rings": {
    "inner": 0.85,
    "middle": 0.85,
-   "outer": 0.82
+   "outer": 0.8
   },
-  "note": "Mataf plein jusqu'aux bords, fidèles en rangs pour la prière du Fajr.",
+  "note": "Prière du Fajr : Mataf rempli de rangs concentriques jusqu'aux bords, avec quelques petits espaces libres près des arcades.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -153,6 +153,10 @@
    {
     "min": 345,
     "level": 0.85
+   },
+   {
+    "min": 350,
+    "level": 0.83
    }
   ]
  },
