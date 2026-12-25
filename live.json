@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-25",
-  "min": 1100,
-  "level": 0.86,
-  "from": "18:20",
-  "to": "18:20",
+  "min": 1115,
+  "level": 0.77,
+  "from": "18:34",
+  "to": "18:35",
   "frames": 6,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.88,
-   "outer": 0.82
+   "inner": 0.87,
+   "middle": 0.82,
+   "outer": 0.66
   },
-  "note": "Mataf très dense et plein jusqu'aux bords, avec des fidèles aussi aux balcons des étages.",
+  "note": "Mataf dense autour de la Ka‘bah, bords plus lâches, surtout du côté gauche de l'image.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -445,6 +445,10 @@
    {
     "min": 1100,
     "level": 0.86
+   },
+   {
+    "min": 1115,
+    "level": 0.77
    }
   ]
  },
