@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-25",
-  "min": 461,
+  "min": 471,
   "level": 0.8,
-  "from": "07:40",
-  "to": "07:41",
+  "from": "07:50",
+  "to": "07:51",
   "frames": 6,
   "rings": {
-   "inner": 0.86,
+   "inner": 0.85,
    "middle": 0.82,
-   "outer": 0.72
+   "outer": 0.75
   },
-  "note": "Mataf très dense jusqu'aux façades, un peu plus lâche au premier plan à droite.",
+  "note": "Mataf très dense, rempli jusqu'aux arcades, avec des bords un peu plus lâches.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -200,6 +200,10 @@
    },
    {
     "min": 461,
+    "level": 0.8
+   },
+   {
+    "min": 471,
     "level": 0.8
    }
   ]
