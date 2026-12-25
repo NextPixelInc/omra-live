@@ -1,18 +1,14 @@
 {
  "now": {
   "date": "2026-12-25",
-  "min": 751,
-  "level": 0.84,
-  "from": "12:30",
-  "to": "12:31",
-  "frames": 6,
-  "rings": {
-   "inner": 0.82,
-   "middle": 0.87,
-   "outer": 0.82
-  },
-  "note": "Mataf très dense jusqu'aux bords pendant le prêche du vendredi, avec une zone dégagée visible derrière la Ka‘bah.",
-  "prayer": true,
+  "min": 761,
+  "level": 0.76,
+  "from": "12:40",
+  "to": "12:41",
+  "frames": 1,
+  "rings": {},
+  "note": "Foule dense en ihram, debout au soleil, sur la portion visible ; Ka‘bah et bords du Mataf hors champ, estimation peu sûre.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -309,6 +305,10 @@
    {
     "min": 751,
     "level": 0.84
+   },
+   {
+    "min": 761,
+    "level": 0.76
    }
   ]
  },
