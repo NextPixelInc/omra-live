@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-25",
-  "min": 941,
-  "level": 0.55,
-  "from": "15:40",
-  "to": "15:41",
+  "min": 955,
+  "level": 0.66,
+  "from": "15:54",
+  "to": "15:55",
   "frames": 6,
   "rings": {
-   "inner": 0.82,
-   "middle": 0.6,
-   "outer": 0.25
+   "inner": 0.84,
+   "middle": 0.66,
+   "outer": 0.54
   },
-  "note": "Prière d'Al-‘Asr : rangs serrés autour de la Ka‘bah, premiers plans et bords largement dégagés.",
-  "prayer": true,
+  "note": "Foule dense autour de la Ka‘bah, plus fluide vers les bords, avec une zone bien dégagée d'un côté.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -385,6 +385,10 @@
    {
     "min": 941,
     "level": 0.55
+   },
+   {
+    "min": 955,
+    "level": 0.66
    }
   ]
  },
