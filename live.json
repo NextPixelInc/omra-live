@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-25",
-  "min": 621,
-  "level": 0.84,
-  "from": "10:20",
-  "to": "10:21",
+  "min": 631,
+  "level": 0.8,
+  "from": "10:30",
+  "to": "10:31",
   "frames": 6,
   "rings": {
-   "inner": 0.87,
-   "middle": 0.85,
-   "outer": 0.8
+   "inner": 0.85,
+   "middle": 0.8,
+   "outer": 0.74
   },
-  "note": "Mataf très dense et plein jusqu'aux bords, avec quelques zones dégagées derrière les barrières.",
+  "note": "Mataf rempli jusqu'aux bords, très dense autour de la Ka‘bah, un peu plus fluide en périphérie.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -265,6 +265,10 @@
    {
     "min": 621,
     "level": 0.84
+   },
+   {
+    "min": 631,
+    "level": 0.8
    }
   ]
  },
