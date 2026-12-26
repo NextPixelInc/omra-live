@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-26",
-  "min": 1251,
-  "level": 0.78,
-  "from": "20:50",
-  "to": "20:51",
+  "min": 1265,
+  "level": 0.8,
+  "from": "21:04",
+  "to": "21:05",
   "frames": 6,
   "rings": {
-   "inner": 0.86,
-   "middle": 0.82,
-   "outer": 0.68
+   "inner": 0.82,
+   "middle": 0.8,
+   "outer": 0.77
   },
-  "note": "Mataf dense autour de la Ka‘bah et à mi-distance, bords plus fluides avec des passages où les dalles restent visibles.",
+  "note": "Mataf dense, vu en partie à travers les arches, avec une foule compacte jusqu'aux zones visibles en bordure.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -485,6 +485,10 @@
    {
     "min": 1251,
     "level": 0.78
+   },
+   {
+    "min": 1265,
+    "level": 0.8
    }
   ]
  },
@@ -503,6 +507,6 @@
    "maghrib": "Sheikh Salah Al-Budair",
    "isha": "Sheikh Abdul Mohsen Al-Qasim"
   },
-  "at": 900
+  "at": 1260
  }
 }
