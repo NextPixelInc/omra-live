@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-26",
-  "min": 1165,
-  "level": 0.8,
-  "from": "19:24",
-  "to": "19:25",
-  "frames": 2,
+  "min": 1171,
+  "level": 0.73,
+  "from": "19:30",
+  "to": "19:31",
+  "frames": 5,
   "rings": {
-   "outer": 0.8
+   "inner": 0.82,
+   "middle": 0.8,
+   "outer": 0.62
   },
-  "note": "Bords du Mataf très remplis, fidèles debout en prière jusqu'au pied des galeries.",
+  "note": "Mataf dense en rangs de prière autour de la Ka‘bah, bords plus dégagés.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -451,6 +453,10 @@
    {
     "min": 1165,
     "level": 0.8
+   },
+   {
+    "min": 1171,
+    "level": 0.73
    }
   ]
  },
