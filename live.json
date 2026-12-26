@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-26",
-  "min": 931,
-  "level": 0.66,
-  "from": "15:30",
-  "to": "15:31",
-  "frames": 4,
+  "min": 941,
+  "level": 0.82,
+  "from": "15:40",
+  "to": "15:41",
+  "frames": 6,
   "rings": {
-   "inner": 0.74,
-   "middle": 0.73,
-   "outer": 0.45
+   "inner": 0.85,
+   "middle": 0.84,
+   "outer": 0.77
   },
-  "note": "Fidèles en rangs serrés autour de la Ka‘bah, bords plus clairsemés et un couloir dégagé devant elle.",
+  "note": "Prière d'al-‘Asr : Mataf rempli de rangs serrés autour de la Ka‘bah, avec quelques petits espaces libres vers les bords.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -361,6 +361,10 @@
    {
     "min": 931,
     "level": 0.66
+   },
+   {
+    "min": 941,
+    "level": 0.82
    }
   ]
  },
