@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-26",
-  "min": 170,
-  "level": 0.71,
-  "from": "02:50",
-  "to": "02:50",
+  "min": 181,
+  "level": 0.68,
+  "from": "03:00",
+  "to": "03:01",
   "frames": 6,
   "rings": {
-   "inner": 0.87,
-   "middle": 0.74,
-   "outer": 0.45
+   "inner": 0.85,
+   "middle": 0.68,
+   "outer": 0.55
   },
-  "note": "Mataf dense autour de la Ka‘bah, bords plus clairsemés avec des dalles visibles.",
+  "note": "Foule dense autour de la Ka‘bah, avec des zones de dalles dégagées plus loin et des bords plus lâches.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -85,12 +85,16 @@
    {
     "min": 170,
     "level": 0.71
+   },
+   {
+    "min": 181,
+    "level": 0.68
    }
   ]
  },
  "imams": {
   "date": "2026-12-26",
-  "source": "Présidence des affaires religieuses",
+  "source": "Présidence des affaires religieuses + The Gate to Haramain",
   "fajr": "Sheikh Abdullah Al-Juhany",
   "dhuhr": "Sheikh Badr Al-Turki",
   "asr": "Sheikh Yasser Al-Dosari",
@@ -103,6 +107,6 @@
    "maghrib": "Sheikh Salah Al-Budair",
    "isha": "Sheikh Abdul Mohsen Al-Qasim"
   },
-  "at": 120
+  "at": 180
  }
 }
