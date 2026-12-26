@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-26",
-  "min": 400,
-  "level": 0.82,
-  "from": "06:40",
-  "to": "06:40",
+  "min": 410,
+  "level": 0.68,
+  "from": "06:50",
+  "to": "06:50",
   "frames": 6,
   "rings": {
-   "inner": 0.85,
-   "middle": 0.83,
-   "outer": 0.78
+   "middle": 0.75,
+   "outer": 0.6
   },
-  "note": "Mataf très dense, rempli presque jusqu'aux bords, légèrement plus lâche près des arcades.",
+  "note": "Vue partielle du Mataf, sans la Ka‘bah : foule dense vers l'intérieur, plus clairsemée près des arcades.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -177,6 +176,10 @@
    {
     "min": 400,
     "level": 0.82
+   },
+   {
+    "min": 410,
+    "level": 0.68
    }
   ]
  },
