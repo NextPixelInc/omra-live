@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-26",
-  "min": 741,
-  "level": 0.56,
-  "from": "12:20",
-  "to": "12:21",
-  "frames": 6,
+  "min": 750,
+  "level": 0.6,
+  "from": "12:30",
+  "to": "12:30",
+  "frames": 3,
   "rings": {
-   "inner": 0.78,
-   "middle": 0.62,
-   "outer": 0.32
+   "middle": 0.65,
+   "outer": 0.52
   },
-  "note": "Foule en rotation, dense près de la Ka‘bah, avec les bords extérieurs bien dégagés.",
-  "prayer": false,
+  "note": "Foule importante sur l'esplanade, avec des passages et des bords encore dégagés ; la Ka‘bah n'est pas visible.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -301,6 +300,10 @@
    {
     "min": 741,
     "level": 0.56
+   },
+   {
+    "min": 750,
+    "level": 0.6
    }
   ]
  },
