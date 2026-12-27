@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-27",
-  "min": 481,
-  "level": 0.5,
-  "from": "08:00",
-  "to": "08:01",
+  "min": 491,
+  "level": 0.43,
+  "from": "08:10",
+  "to": "08:11",
   "frames": 6,
   "rings": {
-   "middle": 0.68,
-   "outer": 0.35
+   "middle": 0.55,
+   "outer": 0.32
   },
-  "note": "Foule dense du côté de la Ka‘bah (hors champ), bords près des arcades nettement plus clairsemés.",
+  "note": "Foule plus serrée vers le centre, bords dégagés avec les dalles bien visibles ; la Ka‘bah est hors champ.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -208,6 +208,10 @@
    {
     "min": 481,
     "level": 0.5
+   },
+   {
+    "min": 491,
+    "level": 0.43
    }
   ]
  },
