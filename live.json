@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-27",
-  "min": 421,
-  "level": 0.4,
-  "from": "07:00",
-  "to": "07:01",
-  "frames": 5,
+  "min": 431,
+  "level": 0.64,
+  "from": "07:10",
+  "to": "07:11",
+  "frames": 6,
   "rings": {
-   "outer": 0.4
+   "inner": 0.82,
+   "middle": 0.68,
+   "outer": 0.44
   },
-  "note": "Seul un bord supposé du Mataf, près des arcades, est visible (sans la Ka‘bah) : foule par groupes, dalles bien apparentes, estimation peu sûre.",
+  "note": "Foule dense autour de la Ka‘bah, plus clairsemée vers les bords où les dalles restent visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -183,6 +185,10 @@
    {
     "min": 421,
     "level": 0.4
+   },
+   {
+    "min": 431,
+    "level": 0.64
    }
   ]
  },
