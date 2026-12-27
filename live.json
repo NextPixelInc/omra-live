@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-27",
-  "min": 1075,
-  "level": 0.88,
-  "from": "17:54",
-  "to": "17:55",
-  "frames": 3,
+  "min": 1081,
+  "level": 0.75,
+  "from": "18:00",
+  "to": "18:01",
+  "frames": 4,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.88,
-   "outer": 0.85
+   "inner": 0.82,
+   "middle": 0.8,
+   "outer": 0.62
   },
-  "note": "Mataf rempli de rangs de prière concentriques jusqu'aux bords, et niveau adjacent très dense.",
+  "note": "Mataf dense en rangs de prière concentriques autour de la Ka‘bah, bords plus lâches avec des passages dégagés.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -429,6 +429,10 @@
    {
     "min": 1075,
     "level": 0.88
+   },
+   {
+    "min": 1081,
+    "level": 0.75
    }
   ]
  },
@@ -447,6 +451,6 @@
    "maghrib": "Sheikh Khalid Al-Muhanna",
    "isha": "Sheikh Ahmad Al-Hudhaify"
   },
-  "at": 1020
+  "at": 1080
  }
 }
