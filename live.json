@@ -1,18 +1,16 @@
 {
  "now": {
   "date": "2026-12-27",
-  "min": 331,
-  "level": 0.83,
-  "from": "05:30",
-  "to": "05:31",
-  "frames": 6,
+  "min": 341,
+  "level": 0.8,
+  "from": "05:40",
+  "to": "05:41",
+  "frames": 3,
   "rings": {
-   "inner": 0.86,
-   "middle": 0.85,
-   "outer": 0.77
+   "outer": 0.8
   },
-  "note": "Mataf plein, fidèles en rangs de prière autour de la Ka‘bah, quelques passages dégagés sur les bords.",
-  "prayer": true,
+  "note": "Bords du Mataf très denses près des arcades, avec un passage dégagé ; la Ka‘bah n’est pas visible.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -149,6 +147,10 @@
    {
     "min": 331,
     "level": 0.83
+   },
+   {
+    "min": 341,
+    "level": 0.8
    }
   ]
  },
