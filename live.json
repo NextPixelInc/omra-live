@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-27",
-  "min": 501,
+  "min": 511,
   "level": 0.5,
-  "from": "08:20",
-  "to": "08:21",
-  "frames": 6,
+  "from": "08:30",
+  "to": "08:31",
+  "frames": 4,
   "rings": {
-   "middle": 0.65,
-   "outer": 0.35
+   "inner": 0.68,
+   "middle": 0.45,
+   "outer": 0.22
   },
-  "note": "Foule compacte au premier plan, bords près des arcades clairsemés avec de larges dalles visibles ; la Ka‘bah est hors champ.",
+  "note": "Foule regroupée autour de la Ka‘bah, bords du Mataf bien dégagés.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -215,6 +216,10 @@
    },
    {
     "min": 501,
+    "level": 0.5
+   },
+   {
+    "min": 511,
     "level": 0.5
    }
   ]
