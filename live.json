@@ -1,16 +1,16 @@
 {
  "now": {
   "date": "2026-12-27",
-  "min": 1034,
-  "level": 0.74,
-  "from": "17:14",
-  "to": "17:14",
-  "frames": 4,
+  "min": 1041,
+  "level": 0.77,
+  "from": "17:20",
+  "to": "17:21",
+  "frames": 5,
   "rings": {
-   "middle": 0.8,
+   "middle": 0.83,
    "outer": 0.7
   },
-  "note": "Mataf dense au premier plan, bords inégaux avec une zone plus clairsemée près des arcades.",
+  "note": "Mataf dense, bords un peu plus lâches avec quelques passages dégagés.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -412,6 +412,10 @@
    {
     "min": 1034,
     "level": 0.74
+   },
+   {
+    "min": 1041,
+    "level": 0.77
    }
   ]
  },
