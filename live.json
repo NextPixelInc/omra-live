@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-27",
-  "min": 820,
-  "level": 0.68,
-  "from": "13:40",
-  "to": "13:40",
-  "frames": 4,
+  "min": 830,
+  "level": 0.64,
+  "from": "13:50",
+  "to": "13:50",
+  "frames": 5,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.7,
-   "outer": 0.55
+   "inner": 0.82,
+   "middle": 0.68,
+   "outer": 0.38
   },
-  "note": "Mataf bien fréquenté, plus dense près de la Ka‘bah, bords plus lâches (vue lointaine et partielle).",
+  "note": "Mataf dense autour de la Ka‘bah, bords plus clairsemés où les dalles restent visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -341,6 +341,10 @@
    {
     "min": 820,
     "level": 0.68
+   },
+   {
+    "min": 830,
+    "level": 0.64
    }
   ]
  },
