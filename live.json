@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-27",
-  "min": 441,
-  "level": 0.65,
-  "from": "07:20",
-  "to": "07:21",
+  "min": 451,
+  "level": 0.55,
+  "from": "07:30",
+  "to": "07:31",
   "frames": 6,
   "rings": {
-   "middle": 0.74,
-   "outer": 0.5
+   "inner": 0.78,
+   "middle": 0.58,
+   "outer": 0.35
   },
-  "note": "Foule dense sur la partie du Mataf visible à gauche, bords plus clairsemés près des arcades ; la Ka‘bah est hors champ.",
+  "note": "Foule dense autour de la Ka‘bah, qui s'éclaircit vers les bords où les dalles restent bien visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -192,6 +193,10 @@
    {
     "min": 441,
     "level": 0.65
+   },
+   {
+    "min": 451,
+    "level": 0.55
    }
   ]
  },
