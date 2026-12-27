@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-27",
-  "min": 760,
-  "level": 0.73,
-  "from": "12:40",
-  "to": "12:40",
+  "min": 770,
+  "level": 0.52,
+  "from": "12:50",
+  "to": "12:50",
   "frames": 6,
   "rings": {
-   "inner": 0.82,
-   "middle": 0.8,
-   "outer": 0.6
+   "inner": 0.62,
+   "middle": 0.52,
+   "outer": 0.42
   },
-  "note": "Prière du Dhuhr en rangs serrés autour de la Ka‘bah, avec des zones dégagées sur certains bords du Mataf.",
-  "prayer": true,
+  "note": "Foule autour de la Ka‘bah, dalles encore visibles et bords plus dégagés par endroits.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -317,6 +317,10 @@
    {
     "min": 760,
     "level": 0.73
+   },
+   {
+    "min": 770,
+    "level": 0.52
    }
   ]
  },
