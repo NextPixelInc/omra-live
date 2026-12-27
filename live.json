@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-27",
-  "min": 730,
-  "level": 0.58,
-  "from": "12:10",
-  "to": "12:10",
+  "min": 740,
+  "level": 0.68,
+  "from": "12:20",
+  "to": "12:20",
   "frames": 6,
   "rings": {
-   "inner": 0.75,
-   "middle": 0.62,
-   "outer": 0.38
+   "inner": 0.74,
+   "middle": 0.71,
+   "outer": 0.52
   },
-  "note": "Foule compacte autour de la Ka‘bah, premiers plans nettement plus dégagés.",
-  "prayer": false,
+  "note": "Fidèles en rangs serrés autour de la Ka‘bah, une zone dégagée à gauche, bords plus lâches où certains marchent encore.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -305,6 +305,10 @@
    {
     "min": 730,
     "level": 0.58
+   },
+   {
+    "min": 740,
+    "level": 0.68
    }
   ]
  },
