@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-27",
-  "min": 931,
-  "level": 0.76,
-  "from": "15:30",
-  "to": "15:31",
-  "frames": 6,
+  "min": 940,
+  "level": 0.64,
+  "from": "15:40",
+  "to": "15:40",
+  "frames": 5,
   "rings": {
-   "inner": 0.9,
+   "inner": 0.76,
    "middle": 0.75,
-   "outer": 0.62
+   "outer": 0.4
   },
-  "note": "Fidèles en rangs serrés autour de la Ka‘bah, avec des passages et certains bords plus dégagés.",
+  "note": "Fidèles en rangs serrés autour de la Ka‘bah, avec un couloir libre au premier plan et des bords en grande partie dégagés.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -377,6 +377,10 @@
    {
     "min": 931,
     "level": 0.76
+   },
+   {
+    "min": 940,
+    "level": 0.64
    }
   ]
  },
