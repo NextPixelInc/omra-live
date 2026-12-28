@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-28",
-  "min": 781,
-  "level": 0.72,
-  "from": "13:00",
-  "to": "13:01",
+  "min": 791,
+  "level": 0.76,
+  "from": "13:10",
+  "to": "13:11",
   "frames": 6,
   "rings": {
-   "inner": 0.87,
-   "middle": 0.8,
-   "outer": 0.55
+   "inner": 0.83,
+   "middle": 0.79,
+   "outer": 0.68
   },
-  "note": "Mataf dense autour de la Ka‘bah, premiers plans plus fluides avec les dalles visibles.",
+  "note": "Mataf dense autour de la Ka‘bah, bords plus lâches avec des dalles visibles au premier plan à droite.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -321,6 +321,10 @@
    {
     "min": 781,
     "level": 0.72
+   },
+   {
+    "min": 791,
+    "level": 0.76
    }
   ]
  },
