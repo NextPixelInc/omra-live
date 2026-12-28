@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-28",
-  "min": 1220,
-  "level": 0.85,
-  "from": "20:20",
-  "to": "20:20",
+  "min": 1235,
+  "level": 0.75,
+  "from": "20:34",
+  "to": "20:35",
   "frames": 1,
   "rings": {
-   "inner": 0.9,
-   "middle": 0.85
+   "inner": 0.75
   },
-  "note": "Foule très dense autour de la Ka‘bah et du Hijr ; les bords du Mataf ne sont pas visibles.",
+  "note": "Foule dense près de la Ka‘bah, vue très partielle ; bords du Mataf non visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -488,6 +487,10 @@
    {
     "min": 1220,
     "level": 0.85
+   },
+   {
+    "min": 1235,
+    "level": 0.75
    }
   ]
  },
