@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-28",
-  "min": 721,
-  "level": 0.73,
-  "from": "12:00",
-  "to": "12:01",
-  "frames": 6,
+  "min": 731,
+  "level": 0.66,
+  "from": "12:10",
+  "to": "12:11",
+  "frames": 3,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.77,
-   "outer": 0.65
+   "inner": 0.76,
+   "middle": 0.6,
+   "outer": 0.66
   },
-  "note": "Mataf dense, premiers plans plus fluides où les dalles apparaissent par endroits.",
+  "note": "Foule dense vers le centre, dalles encore visibles à mi-distance, zones bien remplies sous les arcades.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -297,6 +297,10 @@
    {
     "min": 721,
     "level": 0.73
+   },
+   {
+    "min": 731,
+    "level": 0.66
    }
   ]
  },
