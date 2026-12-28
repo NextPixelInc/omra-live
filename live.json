@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-28",
-  "min": 731,
+  "min": 741,
   "level": 0.66,
-  "from": "12:10",
-  "to": "12:11",
-  "frames": 3,
+  "from": "12:20",
+  "to": "12:21",
+  "frames": 6,
   "rings": {
-   "inner": 0.76,
-   "middle": 0.6,
-   "outer": 0.66
+   "inner": 0.78,
+   "middle": 0.76,
+   "outer": 0.5
   },
-  "note": "Foule dense vers le centre, dalles encore visibles à mi-distance, zones bien remplies sous les arcades.",
-  "prayer": false,
+  "note": "Fidèles en rangs denses autour de la Ka‘bah, premier plan plus clairsemé avec des personnes assises ou en mouvement.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -300,6 +300,10 @@
    },
    {
     "min": 731,
+    "level": 0.66
+   },
+   {
+    "min": 741,
     "level": 0.66
    }
   ]
