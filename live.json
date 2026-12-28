@@ -1,18 +1,17 @@
 {
  "now": {
   "date": "2026-12-28",
-  "min": 1081,
-  "level": 0.83,
-  "from": "18:00",
-  "to": "18:01",
-  "frames": 2,
+  "min": 1091,
+  "level": 0.77,
+  "from": "18:10",
+  "to": "18:11",
+  "frames": 5,
   "rings": {
-   "inner": 0.84,
-   "middle": 0.85,
+   "middle": 0.72,
    "outer": 0.8
   },
-  "note": "Mataf rempli jusqu'aux bords, fidèles alignés en rangs pour la prière.",
-  "prayer": true,
+  "note": "Partie visible du Mataf dense, surtout vers les arcades ; la Ka‘bah est hors champ.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -433,6 +432,10 @@
    {
     "min": 1081,
     "level": 0.83
+   },
+   {
+    "min": 1091,
+    "level": 0.77
    }
   ]
  },
