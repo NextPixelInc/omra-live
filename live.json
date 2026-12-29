@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-29",
-  "min": 1191,
-  "level": 0.76,
-  "from": "19:50",
-  "to": "19:51",
+  "min": 1201,
+  "level": 0.74,
+  "from": "20:00",
+  "to": "20:01",
   "frames": 6,
   "rings": {
-   "inner": 0.86,
+   "inner": 0.87,
    "middle": 0.74,
-   "outer": 0.7
+   "outer": 0.62
   },
-  "note": "Mataf dense, très serré près de la Ka‘bah, un peu plus fluide vers les bords.",
+  "note": "Mataf dense, très serré autour de la Ka‘bah, bords plus lâches avec des dalles visibles.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -473,6 +473,10 @@
    {
     "min": 1191,
     "level": 0.76
+   },
+   {
+    "min": 1201,
+    "level": 0.74
    }
   ]
  },
@@ -491,6 +495,6 @@
    "maghrib": "Sheikh Khalid Al-Muhanna",
    "isha": "Sheikh Ahmad Al-Hudhaify"
   },
-  "at": 1140
+  "at": 1200
  }
 }
