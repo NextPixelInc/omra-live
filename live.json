@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-29",
-  "min": 301,
-  "level": 0.76,
-  "from": "05:00",
-  "to": "05:01",
+  "min": 311,
+  "level": 0.78,
+  "from": "05:10",
+  "to": "05:11",
   "frames": 6,
   "rings": {
    "inner": 0.82,
-   "middle": 0.8,
-   "outer": 0.68
+   "middle": 0.81,
+   "outer": 0.73
   },
-  "note": "Mataf dense autour de la Ka‘bah, avec des bords plus lâches et un couloir courbe dégagé.",
-  "prayer": false,
+  "note": "Mataf dense, fidèles assis ou alignés en rangs concentriques autour de la Ka‘bah, avec quelques couloirs dégagés sur les bords.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -141,6 +141,10 @@
    {
     "min": 301,
     "level": 0.76
+   },
+   {
+    "min": 311,
+    "level": 0.78
    }
   ]
  },
