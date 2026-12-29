@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-29",
-  "min": 341,
-  "level": 0.75,
-  "from": "05:40",
-  "to": "05:41",
-  "frames": 1,
+  "min": 351,
+  "level": 0.83,
+  "from": "05:50",
+  "to": "05:51",
+  "frames": 6,
   "rings": {
    "inner": 0.85,
-   "middle": 0.8,
-   "outer": 0.57
+   "middle": 0.85,
+   "outer": 0.8
   },
-  "note": "Mataf dense autour de la Ka‘bah, bords plus lâches, vu de loin à l'heure de l'adhan du Fajr.",
+  "note": "Mataf rempli jusqu'aux bords, fidèles en rangs concentriques autour de la Ka‘bah pour la prière du Fajr.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -157,6 +157,10 @@
    {
     "min": 341,
     "level": 0.75
+   },
+   {
+    "min": 351,
+    "level": 0.83
    }
   ]
  },
