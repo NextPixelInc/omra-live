@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2026-12-30",
-  "min": 131,
-  "level": 0.76,
-  "from": "02:10",
-  "to": "02:11",
+  "min": 140,
+  "level": 0.77,
+  "from": "02:20",
+  "to": "02:20",
   "frames": 6,
   "rings": {
-   "middle": 0.76,
-   "outer": 0.74
+   "inner": 0.86,
+   "middle": 0.79,
+   "outer": 0.68
   },
-  "note": "Mataf dense et en mouvement, avec une zone plus dégagée au premier plan à gauche ; la Ka‘bah est hors champ.",
+  "note": "Mataf dense autour de la Ka‘bah, plus fluide au premier plan où le sol apparaît par endroits.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -68,6 +69,10 @@
    {
     "min": 131,
     "level": 0.76
+   },
+   {
+    "min": 140,
+    "level": 0.77
    }
   ]
  },
