@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2026-12-30",
-  "min": 1300,
-  "level": 0.5,
-  "from": "21:40",
-  "to": "21:40",
+  "min": 1310,
+  "level": 0.82,
+  "from": "21:50",
+  "to": "21:50",
   "frames": 6,
   "rings": {
-   "outer": 0.5
+   "inner": 0.85,
+   "middle": 0.83,
+   "outer": 0.77
   },
-  "note": "Seul un bord du Mataf est visible, avec une foule par groupes et des dalles encore apparentes ; la Ka‘bah est hors champ.",
+  "note": "Mataf très dense, rempli jusque vers les arcades, avec des bords un peu plus lâches par endroits.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -515,6 +517,10 @@
    {
     "min": 1300,
     "level": 0.5
+   },
+   {
+    "min": 1310,
+    "level": 0.82
    }
   ]
  },
