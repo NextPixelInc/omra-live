@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-31",
-  "min": 755,
-  "level": 0.75,
-  "from": "12:34",
-  "to": "12:35",
+  "min": 760,
+  "level": 0.74,
+  "from": "12:40",
+  "to": "12:40",
   "frames": 6,
   "rings": {
-   "inner": 0.82,
-   "middle": 0.76,
+   "inner": 0.8,
+   "middle": 0.8,
    "outer": 0.66
   },
-  "note": "Mataf dense, fidèles surtout assis sans tourner près de la Ka‘bah, avec des couloirs et des zones dégagées vers les bords.",
+  "note": "Mataf dense en rangs de prière, avec des allées et quelques zones dégagées vers les bords.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -317,6 +317,10 @@
    {
     "min": 755,
     "level": 0.75
+   },
+   {
+    "min": 760,
+    "level": 0.74
    }
   ]
  },
