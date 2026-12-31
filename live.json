@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2026-12-31",
-  "min": 1321,
-  "level": 0.8,
-  "from": "22:00",
-  "to": "22:01",
+  "min": 1340,
+  "level": 0.72,
+  "from": "22:20",
+  "to": "22:20",
   "frames": 6,
   "rings": {
-   "middle": 0.82,
-   "outer": 0.78
+   "outer": 0.72
   },
-  "note": "Mataf dense jusqu'aux bords, avec quelques trouées au premier plan et un couloir dégagé le long de la barrière ; la Ka‘bah est hors champ.",
+  "note": "Bord du Mataf dense près des portiques, avec quelques trouées ; la Ka‘bah n'est pas visible.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -520,6 +519,10 @@
    {
     "min": 1321,
     "level": 0.8
+   },
+   {
+    "min": 1340,
+    "level": 0.72
    }
   ]
  },
