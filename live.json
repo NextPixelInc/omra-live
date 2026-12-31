@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2026-12-31",
-  "min": 730,
-  "level": 0.76,
-  "from": "12:10",
-  "to": "12:10",
+  "min": 740,
+  "level": 0.72,
+  "from": "12:20",
+  "to": "12:20",
   "frames": 6,
   "rings": {
    "inner": 0.8,
-   "middle": 0.75,
-   "outer": 0.76
+   "middle": 0.73,
+   "outer": 0.62
   },
-  "note": "Mataf dense et en mouvement, avec quelques espaces de dalles visibles au premier plan.",
+  "note": "Mataf dense et en mouvement, avec des bords plus fluides et des dalles visibles par endroits.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -309,6 +309,10 @@
    {
     "min": 730,
     "level": 0.76
+   },
+   {
+    "min": 740,
+    "level": 0.72
    }
   ]
  },
