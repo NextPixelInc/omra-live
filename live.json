@@ -1,17 +1,16 @@
 {
  "now": {
   "date": "2026-12-31",
-  "min": 1065,
-  "level": 0.84,
-  "from": "17:44",
-  "to": "17:45",
-  "frames": 5,
+  "min": 1075,
+  "level": 0.78,
+  "from": "17:54",
+  "to": "17:55",
+  "frames": 2,
   "rings": {
-   "inner": 0.86,
-   "middle": 0.85,
+   "middle": 0.78,
    "outer": 0.8
   },
-  "note": "Mataf plein jusqu'aux bords, avec des rangs concentriques bien formés autour de la Ka‘bah.",
+  "note": "Vue partielle du Mataf, dense jusqu'aux bords visibles ; la Ka‘bah est hors champ.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -429,6 +428,10 @@
    {
     "min": 1065,
     "level": 0.84
+   },
+   {
+    "min": 1075,
+    "level": 0.78
    }
   ]
  },
