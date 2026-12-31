@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2026-12-31",
-  "min": 760,
-  "level": 0.74,
-  "from": "12:40",
-  "to": "12:40",
-  "frames": 6,
+  "min": 770,
+  "level": 0.67,
+  "from": "12:50",
+  "to": "12:50",
+  "frames": 5,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.8,
-   "outer": 0.66
+   "inner": 0.72,
+   "middle": 0.68,
+   "outer": 0.62
   },
-  "note": "Mataf dense en rangs de prière, avec des allées et quelques zones dégagées vers les bords.",
-  "prayer": true,
+  "note": "Mataf vu en partie et de loin : foule fournie, quelques zones de dalles visibles vers les bords.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -321,6 +321,10 @@
    {
     "min": 760,
     "level": 0.74
+   },
+   {
+    "min": 770,
+    "level": 0.67
    }
   ]
  },
