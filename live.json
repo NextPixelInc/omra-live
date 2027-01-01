@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2027-01-01",
-  "min": 851,
-  "level": 0.62,
-  "from": "14:10",
-  "to": "14:11",
-  "frames": 5,
+  "min": 861,
+  "level": 0.68,
+  "from": "14:20",
+  "to": "14:21",
+  "frames": 6,
   "rings": {
    "inner": 0.85,
-   "middle": 0.72,
-   "outer": 0.35
+   "middle": 0.75,
+   "outer": 0.45
   },
-  "note": "Foule dense autour de la Ka‘bah, premiers plans plus aérés et bords nettement dégagés.",
+  "note": "Foule dense vers la Ka‘bah, bords et premiers plans nettement plus clairsemés, dalles visibles le long des arcades.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -317,6 +317,10 @@
    {
     "min": 851,
     "level": 0.62
+   },
+   {
+    "min": 861,
+    "level": 0.68
    }
   ]
  },
