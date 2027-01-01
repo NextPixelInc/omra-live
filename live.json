@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2027-01-01",
-  "min": 771,
-  "level": 0.86,
-  "from": "12:50",
-  "to": "12:51",
+  "min": 801,
+  "level": 0.74,
+  "from": "13:20",
+  "to": "13:21",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
-   "middle": 0.9,
-   "outer": 0.82
+   "inner": 0.86,
+   "middle": 0.74,
+   "outer": 0.61
   },
-  "note": "Mataf rempli de rangs serrés jusqu'aux bords, avec un couloir dégagé devant la Ka‘bah et des étages moins compacts.",
-  "prayer": true,
+  "note": "Mataf dense autour de la Ka‘bah, bords plus lâches avec des dalles visibles par endroits.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -293,6 +293,10 @@
    {
     "min": 771,
     "level": 0.86
+   },
+   {
+    "min": 801,
+    "level": 0.74
    }
   ]
  },
