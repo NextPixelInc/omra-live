@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2027-01-01",
-  "min": 301,
+  "min": 310,
   "level": 0.84,
-  "from": "05:00",
-  "to": "05:01",
+  "from": "05:10",
+  "to": "05:10",
   "frames": 6,
   "rings": {
-   "inner": 0.88,
+   "inner": 0.84,
    "middle": 0.86,
-   "outer": 0.79
+   "outer": 0.82
   },
-  "note": "Mataf très dense jusqu'aux barrières, rangs visibles autour de la Ka‘bah, quelques allées et passages dégagés sur les bords.",
+  "note": "Mataf plein jusqu'aux bords, fidèles alignés en rangs de prière, galeries occupées par endroits.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -140,6 +140,10 @@
    },
    {
     "min": 301,
+    "level": 0.84
+   },
+   {
+    "min": 310,
     "level": 0.84
    }
   ]
