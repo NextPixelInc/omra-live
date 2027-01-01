@@ -1,16 +1,17 @@
 {
  "now": {
   "date": "2027-01-01",
-  "min": 1274,
-  "level": 0.76,
-  "from": "21:14",
-  "to": "21:14",
-  "frames": 2,
+  "min": 1280,
+  "level": 0.6,
+  "from": "21:20",
+  "to": "21:20",
+  "frames": 6,
   "rings": {
-   "middle": 0.78,
-   "outer": 0.74
+   "inner": 0.75,
+   "middle": 0.6,
+   "outer": 0.42
   },
-  "note": "Foule dense sur les parties du Mataf visibles à travers les arches, pied de la Ka‘bah en grande partie masqué.",
+  "note": "Foule dense autour de la Ka‘bah, surtout d'un côté, avec des bords plus dégagés.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -468,6 +469,10 @@
    {
     "min": 1274,
     "level": 0.76
+   },
+   {
+    "min": 1280,
+    "level": 0.6
    }
   ]
  },
