@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2027-01-01",
-  "min": 330,
-  "level": 0.82,
-  "from": "05:30",
-  "to": "05:30",
+  "min": 350,
+  "level": 0.83,
+  "from": "05:50",
+  "to": "05:50",
   "frames": 6,
   "rings": {
-   "inner": 0.86,
+   "inner": 0.82,
    "middle": 0.85,
-   "outer": 0.77
+   "outer": 0.8
   },
-  "note": "Mataf dense et plein presque jusqu'aux bords, un peu plus lâche au premier plan à droite.",
-  "prayer": false,
+  "note": "Mataf très dense, rempli jusqu'aux bords, avec des fidèles qui paraissent alignés en rangs pour la prière du Fajr.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -153,6 +153,10 @@
    {
     "min": 330,
     "level": 0.82
+   },
+   {
+    "min": 350,
+    "level": 0.83
    }
   ]
  },
