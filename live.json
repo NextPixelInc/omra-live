@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2027-01-02",
-  "min": 130,
-  "level": 0.58,
-  "from": "02:10",
-  "to": "02:10",
+  "min": 154,
+  "level": 0.64,
+  "from": "02:34",
+  "to": "02:34",
   "frames": 6,
   "rings": {
-   "inner": 0.8,
-   "middle": 0.65,
-   "outer": 0.3
+   "inner": 0.76,
+   "middle": 0.66,
+   "outer": 0.45
   },
-  "note": "Foule compacte autour de la Ka‘bah, premiers plans et bords bien plus dégagés.",
+  "note": "Foule compacte autour de la Ka‘bah, plus fluide vers les bords du Mataf, vu de loin en plongée.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -73,6 +73,10 @@
    {
     "min": 130,
     "level": 0.58
+   },
+   {
+    "min": 154,
+    "level": 0.64
    }
   ]
  },
