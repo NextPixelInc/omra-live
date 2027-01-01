@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2027-01-01",
-  "min": 1065,
+  "min": 1070,
   "level": 0.78,
-  "from": "17:44",
-  "to": "17:45",
-  "frames": 6,
+  "from": "17:50",
+  "to": "17:50",
+  "frames": 5,
   "rings": {
-   "inner": 0.79,
-   "middle": 0.83,
-   "outer": 0.7
+   "inner": 0.82,
+   "middle": 0.82,
+   "outer": 0.72
   },
-  "note": "Mataf dense, rangs concentriques visibles près de la Ka‘bah, quelques dégagements sur les bords.",
+  "note": "Mataf dense, rangs en arcs autour de la Ka‘bah à l'approche de l'adhan du Maghrib, premiers plans un peu plus lâches.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -388,6 +388,10 @@
    },
    {
     "min": 1065,
+    "level": 0.78
+   },
+   {
+    "min": 1070,
     "level": 0.78
    }
   ]
