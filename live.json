@@ -1,16 +1,15 @@
 {
  "now": {
   "date": "2027-01-01",
-  "min": 755,
-  "level": 0.82,
-  "from": "12:34",
-  "to": "12:35",
-  "frames": 1,
+  "min": 761,
+  "level": 0.93,
+  "from": "12:40",
+  "to": "12:41",
+  "frames": 2,
   "rings": {
-   "middle": 0.82,
-   "outer": 0.8
+   "outer": 0.93
   },
-  "note": "Mataf plein jusqu'aux arcades, fidèles installés en rangs pendant le direct du vendredi.",
+  "note": "Pendant le direct du vendredi, bords du Mataf pleins jusqu'aux arcades et étages bondés ; la Ka‘bah n'est pas visible.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -284,6 +283,10 @@
    {
     "min": 755,
     "level": 0.82
+   },
+   {
+    "min": 761,
+    "level": 0.93
    }
   ]
  },
