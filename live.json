@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2027-01-02",
-  "min": 744,
-  "level": 0.5,
-  "from": "12:24",
-  "to": "12:24",
+  "min": 754,
+  "level": 0.64,
+  "from": "12:34",
+  "to": "12:34",
   "frames": 6,
   "rings": {
-   "inner": 0.55,
-   "middle": 0.55,
-   "outer": 0.4
+   "inner": 0.76,
+   "middle": 0.72,
+   "outer": 0.42
   },
-  "note": "Foule autour de la Ka‘bah, avec des zones dégagées au premier plan et sur certains bords.",
-  "prayer": false,
+  "note": "Fidèles massés autour de la Ka‘bah, debout ou assis en rangs pour la prière du Dhuhr, avec des bords dégagés, surtout à gauche.",
+  "prayer": true,
   "source": "direct Quran TV"
  },
  "day": {
@@ -253,6 +253,10 @@
    {
     "min": 744,
     "level": 0.5
+   },
+   {
+    "min": 754,
+    "level": 0.64
    }
   ]
  },
