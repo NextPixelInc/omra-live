@@ -1,18 +1,18 @@
 {
  "now": {
   "date": "2027-01-02",
-  "min": 760,
-  "level": 0.6,
-  "from": "12:40",
-  "to": "12:40",
+  "min": 781,
+  "level": 0.55,
+  "from": "13:00",
+  "to": "13:01",
   "frames": 6,
   "rings": {
-   "inner": 0.68,
-   "middle": 0.72,
-   "outer": 0.4
+   "inner": 0.82,
+   "middle": 0.57,
+   "outer": 0.33
   },
-  "note": "Rangs de prière serrés autour de la Ka‘bah, avec le premier plan et une zone à l'arrière dégagés.",
-  "prayer": true,
+  "note": "Foule dense autour de la Ka‘bah, bords nettement dégagés avec les dalles bien visibles.",
+  "prayer": false,
   "source": "direct Quran TV"
  },
  "day": {
@@ -261,6 +261,10 @@
    {
     "min": 760,
     "level": 0.6
+   },
+   {
+    "min": 781,
+    "level": 0.55
    }
   ]
  },
@@ -279,6 +283,6 @@
    "maghrib": "Sheikh Khalid Al-Muhanna",
    "isha": "Sheikh Ahmad Al-Hudhaify"
   },
-  "at": 720
+  "at": 780
  }
 }
