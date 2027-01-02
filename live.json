@@ -1,17 +1,17 @@
 {
  "now": {
   "date": "2027-01-02",
-  "min": 351,
+  "min": 361,
   "level": 0.82,
-  "from": "05:50",
-  "to": "05:51",
+  "from": "06:00",
+  "to": "06:01",
   "frames": 6,
   "rings": {
-   "inner": 0.83,
-   "middle": 0.85,
-   "outer": 0.79
+   "inner": 0.85,
+   "middle": 0.84,
+   "outer": 0.8
   },
-  "note": "Mataf très dense, fidèles en rangs pour la prière du Fajr, quelques espaces libres au premier plan à droite.",
+  "note": "Mataf rempli de rangs de prière jusqu'aux bords, avec quelques petites zones dégagées.",
   "prayer": true,
   "source": "direct Quran TV"
  },
@@ -117,6 +117,10 @@
    {
     "min": 351,
     "level": 0.82
+   },
+   {
+    "min": 361,
+    "level": 0.82
    }
   ]
  },
@@ -135,6 +139,6 @@
    "maghrib": "Sheikh Khalid Al-Muhanna",
    "isha": "Sheikh Ahmad Al-Hudhaify"
   },
-  "at": 300
+  "at": 360
  }
 }
