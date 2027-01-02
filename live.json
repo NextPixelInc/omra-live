@@ -1,15 +1,17 @@
 {
  "now": {
   "date": "2027-01-02",
-  "min": 170,
-  "level": 0.4,
-  "from": "02:50",
-  "to": "02:50",
-  "frames": 4,
+  "min": 185,
+  "level": 0.68,
+  "from": "03:04",
+  "to": "03:05",
+  "frames": 6,
   "rings": {
-   "outer": 0.4
+   "inner": 0.78,
+   "middle": 0.7,
+   "outer": 0.55
   },
-  "note": "Seul le bord du Mataf est visible : fidèles en groupes, avec de larges dalles dégagées.",
+  "note": "Mataf bien fréquenté, dense autour de la Ka‘bah, bords plus clairsemés.",
   "prayer": false,
   "source": "direct Quran TV"
  },
@@ -79,6 +81,10 @@
    {
     "min": 170,
     "level": 0.4
+   },
+   {
+    "min": 185,
+    "level": 0.68
    }
   ]
  },
@@ -97,6 +103,6 @@
    "maghrib": "Sheikh Khalid Al-Muhanna",
    "isha": "Sheikh Ahmad Al-Hudhaify"
   },
-  "at": 120
+  "at": 180
  }
 }
